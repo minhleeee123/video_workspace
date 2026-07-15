@@ -1,0 +1,4296 @@
+1
+00:00:00,000 --> 00:00:09,000
+Và những thông tin này nếu như các bạn nắm chắc thì chắc chắn là các bạn sẽ có lợi thế rất lớn cho ngày đi đây tại Hà Nội
+
+2
+00:00:09,000 --> 00:00:13,000
+Cho là mọi người nhớ cho một cách nhiệt tình tương tác với là speaker
+
+3
+00:00:21,000 --> 00:00:23,000
+Hôm nay quá đồng dù luôn
+
+4
+00:00:25,000 --> 00:00:28,000
+Tại là 113 rồi, 113 người đã làm được rồi
+
+5
+00:00:28,000 --> 00:00:38,000
+Mọi người nếu như có đồng nội của mình, có team của mình mà chưa thấy mọi người tham dự thì có thể biên cho mọi người vào luôn nha
+
+6
+00:00:46,000 --> 00:00:53,000
+Gì mình thấy cũng rất là nhiều các anh chị, các bạn thí sinh cũng đã bật camera để giao luôn cùng với mọi người
+
+7
+00:00:55,000 --> 00:00:57,000
+Cảm ơn mọi người
+
+8
+00:00:58,000 --> 00:01:19,000
+Mọi người có thể đổi virtual background, giống như của mình phía sau này nè, ở trên đường link mà bạn tự chức có gửi trong phần comment nha
+
+9
+00:01:19,000 --> 00:01:32,000
+Có những nhạng rất là muốn bật cam để giao luôn với mọi người, không tiệt
+
+10
+00:01:32,000 --> 00:01:36,000
+Các bạn có thể giao tiếp thân qua phần comment
+
+11
+00:01:36,000 --> 00:01:47,000
+Chắc là mình muốn check thử tình hình các team, các đội, các bạn có khó khăn gì
+
+12
+00:01:48,000 --> 00:01:58,000
+Khi mình vào community, mình tìm kiếm team này kia
+
+13
+00:01:58,000 --> 00:02:03,000
+Bác bạn có team hết chưa?
+
+14
+00:02:03,000 --> 00:02:14,000
+Có vài bạn mà anh chị cũng chưa tìm một team
+
+15
+00:02:14,000 --> 00:02:25,000
+Bối cuộc xó hôm nay mình sẽ đi qua những phần chia sẻ của speaker và sau đó mình sẽ có những phần các bạn có thể làm
+
+16
+00:02:25,000 --> 00:02:35,000
+Chuyện trên những cái kiến thức đã được chia sẻ với những speaker, mình sẽ chia sẻ cho nên nếu như các bạn chưa có team
+
+17
+00:02:35,000 --> 00:02:43,000
+Hôm nay mình tận dụng những thời gian mà mình làm việc nhóm với nhau để mình kết nối và mình có thể tìm kiếm team dự qua
+
+18
+00:02:43,000 --> 00:02:53,000
+Tôm nay mình sẽ đi qua những phần chia sẻ cho nên nếu các bạn chưa tìm kiếm team dự qua
+
+19
+00:02:53,000 --> 00:03:03,000
+Các bạn có thể giao tiếp thân qua phần comment
+
+20
+00:03:03,000 --> 00:03:13,000
+Các bạn có thể giao tiếp thân qua phần comment
+
+21
+00:03:13,000 --> 00:03:18,000
+Có một số bạn chưa?
+
+22
+00:03:18,000 --> 00:03:26,000
+Chắc là nhờ bạn tổ chức mình pin hoặc chát được link để cho mọi người cho vào community
+
+23
+00:03:27,000 --> 00:03:32,000
+Bình tình nhắn
+
+24
+00:03:32,000 --> 00:03:47,000
+Các bạn tổ chức có gửi đường link cho ai community, community này các bạn có thể cho ai để giao luôn với tất cả mọi người quan tâm tới ai
+
+25
+00:03:47,000 --> 00:03:56,000
+Mình không nhắc thiết là chỉ những bạn mình cho cái community, mình cho cái cuộc thi mới được cho ai community
+
+26
+00:03:56,000 --> 00:04:09,000
+Trên này cũng có rất nhiều anh chị speaker, strong AI và các experts
+
+27
+00:04:09,000 --> 00:04:21,000
+Cái hôm nay 9h lẽ năm mình sẽ bắt đầu, mình còn một phút
+
+28
+00:04:21,000 --> 00:04:40,000
+Các bạn có thể giao tiếp theo, mình không thấy được một tí mọi người có thể cho speaker cho em c
+
+29
+00:04:40,000 --> 00:04:48,000
+Chạy chàng phó tai để mình bắt đầu vào cuộc xót ngày hôm nay
+
+30
+00:04:48,000 --> 00:04:53,000
+Chời tìm, ok, thank you
+
+31
+00:04:53,000 --> 00:05:00,000
+Ok chắc là em xin phép được bắt đầu buổi cuộc xót ngày hôm nay
+
+32
+00:05:00,000 --> 00:05:07,000
+Xin chào các bạn thí sinh, những bạn thán giả của cuộc thi
+
+33
+00:05:07,000 --> 00:05:20,000
+Hôm nay em xin được giới thiệu là mình sẽ tổ chức một buổi cuộc xót có nội dung là AI Native Product Shutterzy và Pilot Pathway
+
+34
+00:05:20,000 --> 00:05:33,000
+Vì bang của chức nhìn nhận sau buổi cuộc xót đầu tiên chia sẻ về UX, UI, Design, Apply AI Native, Design, UX, UI
+
+35
+00:05:33,000 --> 00:05:49,000
+Các bạn tham gia rất là quan tâm đến chỗ này, để làm một sản phẩm, các bạn nhìn vào sẽ là UX, UI, nên phần cũng rất quan trọng
+
+36
+00:05:50,000 --> 00:05:57,000
+Bên cạnh phần UX, UI thì cũng bàn tình chức cũng nhận được một số quan tâm của các bạn thí sinh
+
+37
+00:05:57,000 --> 00:06:07,000
+Các bạn sẽ đến từ nhiều cái domain khác nhau và đa số các bạn sẽ là nhà đến từ engineer
+
+38
+00:06:07,000 --> 00:06:22,000
+Một bản thí sinh là các bạn hãy bị biết ít ưởng, không biết mình sẽ identify problem từ bài toán mà bang tổ chức đưa ra
+
+39
+00:06:22,000 --> 00:06:37,000
+Mình xin được phép mời đến 2 chị speaker, những người đã có kinh nghiệm trong product strategy để đưa cho các bạn các đội thi sinh
+
+40
+00:06:37,000 --> 00:06:54,000
+Những cách nghiệm và những cách quan trị đã từng giải quyết những problem về cuộc thi và các bài toán thực tế trong nghiệm của họ để cho mọi người có một kiếm đầy đủ để mình quốc vào cuộc thi với sự chuẩn bị tốt nhất
+
+41
+00:06:54,000 --> 00:07:00,000
+Chắc là nhờ bạn có chức next slide cho mình luôn
+
+42
+00:07:00,000 --> 00:07:07,000
+Ok, các bạn chưa có team thì đừng là hôm nay sẽ là một cái cơ hội rất là tốt để các bạn tìm kiếm team của mình
+
+43
+00:07:07,000 --> 00:07:11,000
+Ok, mình sẽ đi về agenda của bộ quý quật sót này hôm nay
+
+44
+00:07:11,000 --> 00:07:27,000
+Phong đầu tiên mình nói sẽ là phần chia sẻ về những kinh nghiệm của hai bài speaker và mình sẽ có một phần sau là mình sẽ có những cái bài toán để cho các bạn làm việc nhóm với nhau và để giảm những cái bài toán đó
+
+45
+00:07:57,000 --> 00:08:07,000
+Cảm ơn các bạn đã đón tìm được công bố phần các nhóm bữa giờ cũng quốc là quan tâm với mình rất là nhiều trên community và trên e-mail
+
+46
+00:08:07,000 --> 00:08:15,000
+là cái tiêu chế chấm điểm của ban tổ chức tại ngày đi đây nó sẽ như thế nào
+
+47
+00:08:15,000 --> 00:08:31,000
+Chúng cho phần ban tổ chức sẽ chấm điểm, các đội lũ ý là phần này sẽ nó kinh quan trọng tại vì mình làm ra một sản phẩm mà mình dám theo được những cái expectation
+
+48
+00:08:31,000 --> 00:08:44,000
+Vì bàn giám khảo thì mình sẽ tốt hóa được cái số điểm của những cái phần thi của mình, cho nên là các bộ hãy nhanh chóng có thể mình chú ý tới phần này nha
+
+49
+00:08:44,000 --> 00:08:55,000
+Ok, thì phần đầu tiên như mọi người sẽ thấy cái tiêu chế đầu tiên sẽ là technical implementation và phần engineering depth của giả pháp của mọi người đưa ra
+
+50
+00:08:55,000 --> 00:09:05,000
+thì phần này chím trọng số là 20 điểm, cái tuy chế thứ 2 là native, giống như là cái slogan của chương trình mọi người sẽ thấy là
+
+51
+00:09:05,000 --> 00:09:15,000
+bây ai native, hát ca thong đúng không? Thì phần ai native architect trong giả pháp của mọi người và innovation
+
+52
+00:09:15,000 --> 00:09:29,000
+trong giả pháp của mọi người sẽ chím tới 20 điểm và một phần mà ngày hôm nay là sẽ được, mọi người sẽ được hướng dẫn, mọi người sẽ được chia sẻ những kinh nghiệm từ private spectrum
+
+53
+00:09:29,000 --> 00:09:38,000
+Đó là business viability và pilot pathway thì phần trong nội dung của buổi cuộc sáng nay sẽ chím tới 20 điểm
+
+54
+00:09:38,000 --> 00:09:49,000
+Cho nên là mọi người hãy chú ý cho và đặt tôn hộ để mình có thể nắm được 20 điểm trong phần tiêu chế này luôn nha
+
+55
+00:09:49,000 --> 00:09:58,000
+Và ngoài ra thì có tiêu chế về ai native UX và design thinking thì mình đã cũng đã được y sơ bỏ ở cuộc sốc đầu tiên rồi
+
+56
+00:09:58,000 --> 00:10:06,000
+Và cái tiêu chế thứ 5 là accepting routing just và mình mặc mấy là có bộng non-speaker của mình ngày hôm nay
+
+57
+00:10:06,000 --> 00:10:12,000
+cũng sẽ làm những cái domain và có những cái research liên quan tới accepting routing just
+
+58
+00:10:12,000 --> 00:10:17,000
+Cho nên mọi người cũng có thể hãy những câu hỏi liên quan tới phần này cho vị giã của mình ngày hôm nay nha
+
+59
+00:10:17,000 --> 00:10:27,000
+Rồi cái thị trí cuối cùng là presentation và demo defense ability của mọi người tại phần bít xinh của mọi người
+
+60
+00:10:27,000 --> 00:10:36,000
+Ok, ok, mình thấy trong phần chat thì mọi người đang rất là hiếu hấp, hãy mở có thể mà mình tìm tim và đồng hội tham gia
+
+61
+00:10:36,000 --> 00:10:49,000
+Thì mọi người đừng lo lắng phần cuộc sốc, mọi người sẽ chia các ngạn thành những nhóm chắc nhau và mọi người sẽ có cơ hội để mà mình tìm nhóm qua phần tham gia những quốc tích đó nha
+
+62
+00:10:50,000 --> 00:10:59,000
+Ok, mọi người, yên tâm là mình cứu dao lu, nhiệt tình thì hôm nay mình nghĩ là sau hôm nay thì có rất nhiều ngạn sẽ tìm được nhóm cho mình
+
+63
+00:11:00,000 --> 00:11:11,000
+Ok, thì đầu tiên là mình muốn giới thiệu vị giã đầu tiên, mọi người muốn chàng phó tay để mình chào nó vì nhàng tiên, anh Kien Nguyễn hả?
+
+64
+00:11:12,000 --> 00:11:15,000
+Em xin một chàng phó tay cho anh Kien Nguyễn hả?
+
+65
+00:11:15,000 --> 00:11:17,000
+Em xin một chàng phó tay cho anh Kien Nguyễn hả?
+
+66
+00:11:18,000 --> 00:11:34,000
+Ok, thì anh Kien Nguyễn hiện tại đang làm research scientist tại em beta facebook, mình tốc nghiệp bisde ngành computer science tại University of Southern California
+
+67
+00:11:34,000 --> 00:11:43,000
+Anh Kien Nguyễn thì đoạn phát từng phần gia, rất là nhiều cuộc thi hát thật thân, có nhiều các ngăn vô tức độ khác nhau
+
+68
+00:11:44,000 --> 00:11:54,000
+và anh cũng có một cái research scientist được giải nghi tại Việt Nam, AI-STAR hay không hay là một cái dự án rất là đẹp và ý nghĩa đó là làm thống AI
+
+69
+00:11:55,000 --> 00:12:01,000
+dành cho những người có cái khó khăn năng về ngu nữ, cái xã pháp có những tân hài là trầu nối
+
+70
+00:12:01,000 --> 00:12:09,000
+Ok, anh Kien đã xe hôm nay và giới thiệu cho các nạn, các dã nghe hôm nay của mình được
+
+71
+00:12:10,000 --> 00:12:21,000
+Cảm ơn tưởng, chào mọi người, thì nhớ tưởng giữ thị thịt hiệu mình kênh kênh, mình hiện giờ đang làm research scientist ở em beta làm về privacy preserving framework
+
+72
+00:12:21,000 --> 00:12:39,000
+và trước đây mình cũng xin tiên bế qua nội ca 53, sau đó làm ra trường mình làm VNG vài năm làm recommended system, recommend friends, groups, news, rất là nhiều thứ ở VNG
+
+73
+00:12:39,000 --> 00:12:51,000
+Sau đó mình có sang U.S.C. University of Southern California làm tiền sĩ vài năm và tiếp đẩy thì cũng làm được vài năm ở Meta
+
+74
+00:12:52,000 --> 00:13:00,000
+Cân đây thì mình cũng có tham gia nhiều hơn về đồng startup với một cái dự án là cầu nối
+
+75
+00:13:00,000 --> 00:13:19,000
+Dự án này là dụng để những diện dặm nói cho người quyết tận, những người có thể là họ sinh ra, họ đã mất khó nói, có những người bị tái biến hay là Angela Parkinson, họ cải dọng của họ rất khó nói
+
+76
+00:13:19,000 --> 00:13:30,000
+Dự án của mình là những diện dặm nói cho họ để họ có thể giao tiếp được và cũng rất muốn làm dự án này cho cộng đồng người Việt, cho tiếng Việt
+
+77
+00:13:30,000 --> 00:13:39,000
+Thế nên là nếu như các bạn nào cũng thú hoặc là thấy ai quan tâm, ai cần sử dụng những vô thể, mình cũng rất múi được làm quen
+
+78
+00:13:40,000 --> 00:13:50,000
+Còn hôm nay thì mình được mời đến đây vừa nói chuyện, vừa để chia sẻ kinh nghiệm và cũng để học hỏi từ mọi người
+
+79
+00:13:50,000 --> 00:14:02,000
+Về cái một tiêu chí mình thấy khá là hay, đó là AI Native Architecture and Innovations, nếu các bạn có thể show rubrics cho mọi người xem it
+
+80
+00:14:02,000 --> 00:14:23,000
+Thì đây, cái tiêu chí này nói chung nó sẽ đánh giá là cái khi mà bạn cái project, cái sự án bạn tham gia hackathon này thì nó có được xây dựng xung quanh AI, tự ơn AI có nghĩa là mình dùng AI để xử lý cái giải quyết cái vấn đề đó mà
+
+81
+00:14:23,000 --> 00:14:32,000
+Nếu như nghĩ thì nó rất tự nhiên và cũng có nghĩa là không có cái gì tốt hơn chẳng hạn
+
+82
+00:14:32,000 --> 00:14:45,000
+Và tất cả sẽ là xoay quanh lại AI giúp cho nó giải quyết cái vấn đề để giúp nó hạt động tạo ra giải trị để mà mình sẽ có thể giúp được nhiều người và bán được cho nhiều dây nghiệp
+
+83
+00:14:45,000 --> 00:14:50,000
+Thế thì nhờ tương năng show cake
+
+84
+00:14:50,000 --> 00:14:58,000
+Ok, chắc là thank you cái phần chia sẻ của anh Anh Kiên, mình sẽ show cái phần đấy sau
+
+85
+00:14:58,000 --> 00:15:07,000
+Ok, cảm ơn anh Kiên, cảm ơn anh đã dành thời gian để có mặt và chia sẻ cho các bạn thi sinh cùng chúng ta ngày hôm nay
+
+86
+00:15:07,000 --> 00:15:17,000
+Ngay chắc là em sẽ được giới thiệu dĩnh giả tiếp theo là chị Võng Thí Trần, chị đen là Senior Product Manager tại VN
+
+87
+00:15:17,000 --> 00:15:28,000
+Thì thì cũng đã nất là có nhiều cái kinh nghiệm để có thể đưa 1 cái product từ 1 cái vấn đề ra 1 cái product vận hành có hiệu quả trong thật tế
+
+88
+00:15:28,000 --> 00:15:36,000
+Thì mình cũng rất là mong muốn lấy nghe những cái kinh nghiệm để chị Thy có thể chia sẻ cho các bạn ngày hôm nay
+
+89
+00:15:36,000 --> 00:15:43,000
+Và chị Thy cũng đã tần thăm gia nắm là nhiều khác thăm, mà chị cũng mới chẳng về từ Võng Thí Hát Cát Thôn của Bên VNC của chị
+
+90
+00:15:43,000 --> 00:15:48,000
+Hát lắm chị Thy, chị Thy có thể say hello đến các bạn thi sinh nữa mà
+
+91
+00:15:49,000 --> 00:15:55,000
+Chào mọi người, mình là khi, hiện tại mình đang là Senior Product Manager tại VNC
+
+92
+00:15:55,000 --> 00:16:04,000
+Mình cũng đang làm những cái mạng như là thông phó ám cho thông cốc sở vật thông phó ám cho đôi tác, với cả những sận phận về đầu tư cho user
+
+93
+00:16:04,000 --> 00:16:13,000
+VNC có khoảng 17 đến 18 triệu user, hoặc 1 triệu user hàng ngày, cho nên là cái trích nhiệm của Product Manager hay là những người business marketer
+
+94
+00:16:13,000 --> 00:16:20,000
+Hay là cả những người engineer hàng ngày thì đều rất là lớn, 1 xe sát nhọ thôi thì cũng có thể là ảnh hưởng đến hàng triệu user
+
+95
+00:16:20,000 --> 00:16:27,000
+Thì mình rất mong muốn là mình có thể đem được cái gốc nhìn của 1 người mà không phải là gọi là non-tech
+
+96
+00:16:27,000 --> 00:16:37,000
+Và là cầu nối của giữa engineer với cả business marketer vào để cho support cho mọi người có thêm gốc nhìn mới về business market này, về toadact này
+
+97
+00:16:37,000 --> 00:16:45,000
+Cũng như là hiệu hên được những gốc nhìn khác nhau và làm sao để làm 1 cái cầu nối giữa engineer với cả business marketer ở top
+
+98
+00:16:45,000 --> 00:16:53,000
+Ok, xin cảm ơn chị Thy, mình thấy các bạn rất là hẳn trong cái việc là mình đi tìm team member các bạn
+
+99
+00:16:53,000 --> 00:17:03,000
+Các bạn luôn ấy là mình tìm team member thì mình sẽ nên tìm các bạn có đến từ những cái truy mô khác nhau
+
+100
+00:17:03,000 --> 00:17:15,000
+Như ngày hôm nay thì là 1 cơ hội rất là tốt để mọi người có thể tìm kiếm những cái bạn có làm về product, làm về project management hoặc là làm về business analysis
+
+101
+00:17:15,000 --> 00:17:22,000
+Để mình có thể phương phim được tất cả những cái khí cạnh, những cái tiêu trí đánh giá, lát nhau đánh từ chương trình nhé
+
+102
+00:17:22,000 --> 00:17:28,000
+Ok, chắc là mình sẽ spa đến cái phần chia sẻ của canh trị luôn nhé
+
+103
+00:17:28,000 --> 00:17:42,000
+Gể ý cho mọi người, từ 1 cái bài toán thì mình phải phân tích vấn nề để mình xác định coi là phát hàn của mình là ai, ai sẽ sử dụng cái product của mình
+
+104
+00:17:42,000 --> 00:17:46,000
+Và cái chuyến nhạc mà mình chuyển qua cái product như thế nào
+
+105
+00:17:46,000 --> 00:17:55,000
+Thì hôm nay chắc là phong nhu tiên xin được mời anh Kiên sẽ bắt đầu phần chia sẻ của mình về product strategy
+
+106
+00:17:55,000 --> 00:17:59,000
+Mình là là ai vào những cái chỗ nào thì nó hợp lý
+
+107
+00:17:59,000 --> 00:18:02,000
+Ok, chắc là em nhường xin thóng nhạc cho anh Kiên nhé
+
+108
+00:18:02,000 --> 00:18:13,000
+Ok, thóng tưởng nhớ mình vừa nói bắt nãy thì hôm nay chúng ta mình sẽ nói về phần AI native architecture and innovation
+
+109
+00:18:13,000 --> 00:18:16,000
+tức là rubric number số 2 ở đây
+
+110
+00:18:16,000 --> 00:18:29,000
+Thì mình nghĩ với đặt thù hackathon thì mà các bạn muốn nghĩ sản phẩm và thực hiện sản phẩm đấy rất là nhanh
+
+111
+00:18:29,000 --> 00:18:42,000
+Thì cái áp dụng AI để giải quyết là một thứ gần như mình nghĩ là chắc chắn là mọi người sẽ phải sử dụng
+
+112
+00:18:42,000 --> 00:18:44,000
+Thì mà có thể cảnh tranh được với các đội khác
+
+113
+00:18:44,000 --> 00:19:05,000
+Và nữa là cái tiêu chí này bây giờ thì các gần như tất cả các dự án về công ty nói chung thì đều rất là hướng đến sử dụng AI để giải quyết một cách mới
+
+114
+00:19:05,000 --> 00:19:08,000
+Mới, phần này nhanh hơn, gọn hơn
+
+115
+00:19:08,000 --> 00:19:15,000
+Thì cái tiêu chí này thì mình có thể nhừng lại cho bạn tổ chức nói cú thể hơn là gì
+
+116
+00:19:15,000 --> 00:19:27,000
+Nhưng theo mình được kinh biết thì có nghĩa là các bạn sây dựng sử dụng AI để mà sây dựng sẽ được solution giải pháp cho cái vấn đề đó
+
+117
+00:19:27,000 --> 00:19:34,000
+Và cái solution đó gần như sẽ là sai quanh AI giải quyết nó như thế nào
+
+118
+00:19:34,000 --> 00:19:43,000
+Thì cái solution này nói nhiều hơn về architecture, nhưng còn phần innovation nữa thì xong này mình cũng sẽ nói thêm là
+
+119
+00:19:43,000 --> 00:19:50,000
+Thằng khẩm chính là có những cái problem, có những cái vấn đề mà AI, nếu không có AI thì sẽ không giải quyết được
+
+120
+00:19:50,000 --> 00:19:55,000
+Thì innovation và architecture liên quan đến nhau rất là mặt thiết như vậy
+
+121
+00:19:56,000 --> 00:20:05,000
+Thì lý do mà hôm nay mình cũng muốn chia sẻ thêm về vấn đề này thì
+
+122
+00:20:05,000 --> 00:20:13,000
+Nhưng mình nói là gần như tất cả các dạy công ty hiện giờ thì cái câu hỏi là
+
+123
+00:20:13,000 --> 00:20:20,000
+Nếu không dùng, cái câu hỏi không phải là dùng AI để làm gì nữa mà thực sự là tại sao lại không dùng AI
+
+124
+00:20:20,000 --> 00:20:28,000
+Thậm chí chỉ là dùng AI để mà vết code thôi cũng đã là giải quyết sử dụng AI rồi
+
+125
+00:20:28,000 --> 00:20:39,000
+Thế mình ở Méta là gần 1 năm nay là gần như, dù mình là research scientist là cũng là vết code, vết phần mềm
+
+126
+00:20:39,000 --> 00:20:44,000
+Nhưng gần 1 năm nay rồi gần như mình không động viết 1 giảm code nào
+
+127
+00:20:44,000 --> 00:20:54,000
+Và sử dụng toàn bộ code là AI là vết này, rồi phân tích đánh giá, vấn đề cũng là sử dụng AI luôn
+
+128
+00:20:54,000 --> 00:21:02,000
+Thế nên là mình thấy AI đã thay đổi rất nhiều, mình hy vọng là sau cuộc thi này kể cả các bạn
+
+129
+00:21:02,000 --> 00:21:09,000
+Chưa thật, có thể là hackathon thì cái sản phẩm của cơ ứng trong 2-3 ngày đó thì nó chưa thực thực hoàn thiện
+
+130
+00:21:09,000 --> 00:21:14,000
+Nhưng mà các bạn cũng sẽ cảm thấy được cái việc là khi mà mình có những cái công cụ mới như AI
+
+131
+00:21:14,000 --> 00:21:20,000
+Thì mình có thể giải quyết được những cái vấn đề mới, nó đánh giá, phân tích, giải quyết nó nhanh như thế nào
+
+132
+00:21:20,000 --> 00:21:26,000
+Thế thì hy vọng là các bạn sẽ, về sau các bạn sẽ thấy là, oh mình tham gia cuộc thi như thế rồi
+
+133
+00:21:26,000 --> 00:21:34,000
+Thì sau này mình có cái vấn đề gì, hoặc là mình muốn làm cái gì là có thể trong 2-3 ngày cả các bạn thì tạo ra được một giải pháp gì đấy rất hay hả
+
+134
+00:21:34,000 --> 00:21:45,000
+Thế thì trước khi mà mình nói với AI thì thực sự là có AI không, luôn luôn có
+
+135
+00:21:45,000 --> 00:21:50,000
+Thì mà bạn là mình làm một cái project cụ thể nào thì cũng nên trả lời được 3 cái câu hỏi
+
+136
+00:21:50,000 --> 00:21:56,000
+Một dự ám nào, nếu thực sự mà các bạn muốn dự ám đấy thành công thì luôn luôn nên trả lời 3 cái câu hỏi trên đây
+
+137
+00:21:56,000 --> 00:22:01,000
+Câu hỏi thứ nhất là vấn đề các bạn muốn giải quyết là gì, các bạn muốn làm là gì
+
+138
+00:22:01,000 --> 00:22:11,000
+Câu hỏi thứ 2 là các bạn có thể giải quyết được nó không, và câu hỏi thứ 3 là có ai sẵn sàng trả tiền cho bạn cho cái sản phẩm của bạn không
+
+139
+00:22:11,000 --> 00:22:19,000
+Thì mình có thể thấy ngay, AI ảnh thưởng tất cả những các câu hỏi đây nhưng mà mình có thể thấy ngay là
+
+140
+00:22:19,000 --> 00:22:30,000
+Câu hỏi thứ 2 là câu hỏi quan trọng nhất, thì xin mời next slide thì cái việc mà các bạn có
+
+141
+00:22:30,000 --> 00:22:39,000
+Có một cái vấn đề nào đó, bây giờ cần như là các vấn đề đều có phương ác phương pháp nào để giải quyết rồi
+
+142
+00:22:39,000 --> 00:22:48,000
+Mặc dù có thể tốt hay không tốt nhưng mà giải quyết rồi, khi mà các bạn nghĩ đến là bây giờ mình có vấn đề như thế
+
+143
+00:22:48,000 --> 00:22:57,000
+Một giải quyết đó bằng AI thì các bạn phải tưởng tượng là các bạn sẽ giải pháp của bạn lúc nào cũng phải
+
+144
+00:22:58,000 --> 00:23:10,000
+Tốt hơn rất là nhiều, định nghĩa tốt hơn là gì thì tự thuộc theo cái bạn muốn làm và cái lợi thế cạnh tranh của bạn
+
+145
+00:23:10,000 --> 00:23:15,000
+Cái bạn muốn sử dụng để làm lợi thế cạnh tranh, thế nhưng mà nó phải tốt hơn rất là nhiều
+
+146
+00:23:15,000 --> 00:23:21,000
+Đó, nó tốt hơn bởi vì nó nhanh hơn này, nếu nó không nhanh hơn thì phải là rẻ hơn này
+
+147
+00:23:21,000 --> 00:23:26,000
+Nhanh hơn rẻ hơn thì nó mắc hơn đắt hơn nhưng mà nó chính xác hơn rất là nhiều
+
+148
+00:23:26,000 --> 00:23:37,000
+Đó tức là lúc nào mình cũng phải có được rất là rõ ràng là tại sao mình, tại sao là sản phẩm của mình, giải pháp solution của mình
+
+149
+00:23:37,000 --> 00:23:43,000
+Nó tốt hơn rất nhiều, thường nhất là phải 10 lần sau các solution khác
+
+150
+00:23:43,000 --> 00:23:49,000
+Thì lúc đấy mới dễ đỡ để bước thứ 2 là thuyết phục người ta sử dụng và mua sản phẩm của mình
+
+151
+00:23:49,000 --> 00:23:54,000
+Nếu khi mà các bạn có thể trả lời thấy là ok, tốt hơn rất là nhiều
+
+152
+00:23:54,000 --> 00:24:00,000
+Các bạn có thể thấy là gần như mình có thể coi để là AI này tích
+
+153
+00:24:00,000 --> 00:24:06,000
+Bởi vì AI lúc đấy là gần như là cái core, cái phần code lõi để giải quyết vấn đề
+
+154
+00:24:06,000 --> 00:24:14,000
+Nếu mà nó chỉ sẽ quanh thay đổi, thất một chút phần này phần kia vào thôi
+
+155
+00:24:14,000 --> 00:24:22,000
+Mà không giải quyết vấn đề chính, lúc đấy thường thường chỉ gọi là cái AI feature thôi
+
+156
+00:24:22,000 --> 00:24:25,000
+Không phải là thực sự là AI driven, đây là nơi tiếp product
+
+157
+00:24:25,000 --> 00:24:33,000
+Đây có một cái ví dụ giống như là nếu như trong product là payment gateway
+
+158
+00:24:33,000 --> 00:24:39,000
+Mà nói là ok, ở đây mình có thể sử dụng làm search làm improve
+
+159
+00:24:39,000 --> 00:24:50,000
+Thế khi mà người ta tìm kiếm tốt hơn này, sử dụng AI để mình làm analytics tốt hơn
+
+160
+00:24:50,000 --> 00:24:57,000
+Kiểu kiểu như vậy, thì nó không đánh giả, nó không chức tiếp giải quyết vấn đề code lõi của product đấy
+
+161
+00:24:57,000 --> 00:25:06,000
+Còn lấy ví dụ như một cái khác, ở đây các bạn có thể lấy nhiều ví dụ trên slide này
+
+162
+00:25:06,000 --> 00:25:11,000
+Nhưng mình muốn lấy luôn cái ví dụ mà mình đang làm về nhận diện dọng nói cho người quyết tật chẳng ạ
+
+163
+00:25:11,000 --> 00:25:21,000
+Thì người mà bị mất dọng nói thì khi mà họ không giao tiếp được thì trước đến giờ
+
+164
+00:25:21,000 --> 00:25:29,000
+Thì ở Mỹ hay những nước rất là phát triển Mỹ cho euro thì họ cũng đều phải sử dụng máy tính bảng
+
+165
+00:25:29,000 --> 00:25:38,000
+Thì họ có thể viết này, có thể chọn từ, chọn hình ảnh ở trên tablet, iPad chẳng ạ
+
+166
+00:25:38,000 --> 00:25:50,000
+Bây giờ có rất nhiều vấn đề rồi, thế nhưng mà bây giờ mình muốn nói là khi mà họ không nói rất là khó nghe
+
+167
+00:25:50,000 --> 00:26:00,000
+Thì liệu AI có một phần mềm, một cái phát tri đó để nhận diện được cái dọng nói của họ
+
+168
+00:26:00,000 --> 00:26:10,000
+Thì lúc này khoảng 10 năm trước, hơn 10 năm trước hẳn ạ, thì là gần như AI cũng không nhận diện đâu
+
+169
+00:26:10,000 --> 00:26:20,000
+Thì sau hơn 10 năm thì mọi thứ thay đổi rất là nhiều và đến lúc đấy là cái vấn đề cốt lõi muốn giải quyết là họ muốn giao tiếp
+
+170
+00:26:20,000 --> 00:26:25,000
+Và có rất là nhiều người là họ không thể nào sử dụng được cái máy tính bảng như thế
+
+171
+00:26:25,000 --> 00:26:33,000
+Có những người không có tiền thì mua máy tính bảng, thì và AI là cái để muốn họ giao tiếp trực tiếp
+
+172
+00:26:33,000 --> 00:26:42,000
+Thì tự nhiên họ có thể nói chuyện mà người khác hiểu được thì thực sự mình cũng chưa thể nghĩ ra được một phương à nào khác sử dụng AI cả
+
+173
+00:26:42,000 --> 00:26:48,000
+Thì đấy là thể hiện là AI là phần cốt lõi, công nghệ cốt lõi để giải quyết được vấn đề
+
+174
+00:26:48,000 --> 00:26:53,000
+Mọi người cứ tưởng tượng là vấn đề các bạn giải quyết là gì và gần
+
+175
+00:26:53,000 --> 00:27:04,000
+Nếu mà không có AI thì gần như là chấp nhận những cái hiện tạ hoặc là chấp nhận là những cái vấn đề này thậm chí không có giải quyết
+
+176
+00:27:04,000 --> 00:27:13,000
+Thì đấy là mình đã nói là một AI là thay đổi cho cái giải quyết vấn đề hiện tạ như thế
+
+177
+00:27:13,000 --> 00:27:23,000
+Nhưng mà AI không chỉ giải quyết cái câu hỏi thứ hai là giải quyết vấn đề này, một cái vấn đề cụ như thế nào
+
+178
+00:27:23,000 --> 00:27:33,000
+Mà nó có thể hiện tại AI thay đổi rất là nhiều, đến mức độ là thứ nhất là có những cái vấn đề trước đây chưa có cách giải quyết được
+
+179
+00:27:33,000 --> 00:27:41,000
+Nhận diện tình nói, phía tật thì trước đây mình cũng chưa thấy ai làm cái đọ, chưa thấy sản phẩm đào như thế chẳng hạn
+
+180
+00:27:41,000 --> 00:27:49,000
+Thì đó là giải quyết những cái vấn đề mà chưa được quyết được này
+
+181
+00:27:49,000 --> 00:27:57,000
+AI cho để cho ví dụ như phân tích dữ liệu hay khi mà mình, tức là AI hoàn toàn có thể giúp cho những cái vấn đề cụ
+
+182
+00:27:57,000 --> 00:28:01,000
+Giải quyết những cái vấn đề cụ thực sự là tốt hơn, nhanh hơn, chính xác hơn
+
+183
+00:28:01,000 --> 00:28:05,000
+Cái này là khi mà mình trước đây cũng có nhiều kinh nghiệm về sự ý dọng nói
+
+184
+00:28:05,000 --> 00:28:11,000
+Thế thì khi mà mình bắt đầu train những cái model để mà nhận diện dọng nói
+
+185
+00:28:11,000 --> 00:28:18,000
+Giận lại cũng mới chỉ nhận dện được từ ngay thôi, mình chưa có nhiều dữ liệu dữ liệu thiên, rất hy vọng là có thể làm việc với mọi người để thú lập thêm
+
+186
+00:28:18,000 --> 00:28:24,000
+Nhưng khi mà mình làm những cái đó thì mình cũng không có cái background về sự liệu từng nói
+
+187
+00:28:24,000 --> 00:28:32,000
+Thực sự làm việc với AI như thế, nó giúp cho mình là phân tích và toon
+
+188
+00:28:32,000 --> 00:28:40,000
+Trên những cái model giúp mình rất là nhiều, khi mà mình không có background knowledge, dần dần mình làm việc của nó để mà mình quyên thêm
+
+189
+00:28:40,000 --> 00:28:53,000
+Và nếu như bây giờ cái vấn đề lúc đấy không phải là mình làm vào, tức là cái AI lúc đấy giúp mình học
+
+190
+00:28:53,000 --> 00:29:04,000
+Train mình để mình improve cái model nhận diện dựng nói của mình, và thậm chí với một người cần như không biết gì về sự liệu từng nói, nó giúp mình rất là nhiều
+
+191
+00:29:04,000 --> 00:29:14,000
+Và nữa thứ ba nữa là, tức là AI là hiện tại các bạn có thể thấy là tạo ra new business model
+
+192
+00:29:14,000 --> 00:29:27,000
+New business model thì ở đây có nghĩa là gì, tức là trước đây những thứ này, cái cách kiếm tiền này chưa từng có
+
+193
+00:29:27,000 --> 00:29:38,000
+Mình có thể lấy ví dụ như, không biết là các bạn có bạn nào thử viết một cái app một phần mềm thì đó
+
+194
+00:29:38,000 --> 00:29:49,000
+Nếu trước đây để bảo là các bạn ngồi học viết một cái app và cái app để chạy được trên máy tính thôi, trên điện thoại thôi
+
+195
+00:29:49,000 --> 00:30:02,000
+Chưa cần phải làm nhiều, nhưng mà để một viết được một cái app đó thì các bạn sẽ cần phải ít nhất là nhiều tỏa học và làm việc, làm thử học rất là nhiều thử
+
+196
+00:30:02,000 --> 00:30:09,000
+Với AI thì AI hiện tại là hoàn toàn có thể giúp bạn viết ra được những cái phần mềm đơn giản
+
+197
+00:30:09,000 --> 00:30:14,000
+Thậm chí là nếu các bạn có kinh nghiệm để viết phần mềm rất là phức tạc, các bạn có thể thả mình cũng sử dụng anh ấy viết ra một phần mềm như thế
+
+198
+00:30:14,000 --> 00:30:26,000
+Thì nhưng mà những người chưa biết, chưa thể viết phần mềm, tậm chí bây giờ họ cũng có thể viết phần mềm để giải quyết mấn đề cụ thể trong gia đình của họ thôi chứ
+
+199
+00:30:26,000 --> 00:30:43,000
+Đấy, thì những công ty cung cấp cái tuôn, cái công nghệ để giúp những người không hề viết cốt, có thể viết được cốt, thì những công ty đấy trước đây chưa chức, AI là còn như không hề có
+
+200
+00:30:43,000 --> 00:31:00,000
+Như kể cả là có những cái phần mềm có thể giúp được nhưng mà khi mà thức sự ra được một chỉ việc gõ vài dòng bảo là tôi làm cái này kia sau đó thì tình trình dần
+
+201
+00:31:00,000 --> 00:31:11,000
+Và tự nhiên có một phần mềm làm gì đó thì thực sự trước đây chưa hề có, thì cái đấy là cách kiến tiền hoàn toàn mới, thì thực sự cái đấy là cái rất là lớn
+
+202
+00:31:11,000 --> 00:31:20,000
+Và nếu như một bạn nào ở đây nghĩ là những cái new business model thì mình thấy thực sự rất khâm phục
+
+203
+00:31:21,000 --> 00:31:39,000
+Đến đây thì chắc là mình sẽ tiếp nhường lại, mình nói nhiều về việc là AI, mình nói các bác câu hỏi đó, vấn đề các bạn giải quyết là gì này, vấn đề các bạn có giải quyết được vấn đề đấy không
+
+204
+00:31:39,000 --> 00:31:51,000
+Và thứ 3 là có ai sẵn sàng trả tiền với các bạn không, thì trong 3 câu hỏi đấy mình nói nhiều phần là cái vấn đề các bạn làm gì và các bạn giải quyết vấn đề đấy bằng AI được không
+
+205
+00:31:51,000 --> 00:32:10,000
+Thì tiếp theo đây thì bạn thi sẽ nói nhiều hơn về phần thứ 3 là bây giờ khi mà bạn đã có một cái sản phẩm rồi thì các bạn sẽ nghĩ đến là để em kiến tiền như thế nào, để em pilot nó get customers feedback làm sao để improve đó
+
+206
+00:32:10,000 --> 00:32:13,000
+Thì giờ xin nhừng lại cho thịt
+
+207
+00:32:14,000 --> 00:32:31,000
+Cám phân chia sẻ rất là hay và thú vị của anh Kiên, anh cũng đã có những cái dẫn chứng về cách anh get inspired từ những cái mà anh được quan sát bên súng quanh cuộc sống của anh
+
+208
+00:32:31,000 --> 00:32:44,000
+Anh thấy những cái khó khăn của mọi người để mà anh có thể từ đấy anh có độc lực để làm ra một cái sản phẩm để giải quyết những cái vấn đề đang thực tế và diễn ra trong cuộc sống 2 ngày xung quanh của mình
+
+209
+00:32:44,000 --> 00:33:04,000
+Các bạn thí sinh cũng hay rất là hỏi em là các bạn sẽ không biết là mình sẽ bắt vầu ý tưởng mình từ đầu thì trong ngoài phần chia sẻ của anh Kiên thì mọi người cũng có những cái ý tưởng của mình nó sẽ không đến từ một chỗ nào xa xôi hết
+
+210
+00:33:04,000 --> 00:33:10,000
+Mình sẽ đến từ cái sống xung quanh của mình, những người bạn bè của mình, những người mình gặp mỗi ngày
+
+211
+00:33:10,000 --> 00:33:15,000
+Cho nên là ok mình cứ ngồi mình ngồi nhìn nhận lại coi là xung quanh
+
+212
+00:33:15,000 --> 00:33:23,000
+Mình có những cái vấn đề nó đang diễn ra để mình từ đấy có những cái ý tưởng cho những track mà các bạn tới định trọn
+
+213
+00:33:23,000 --> 00:33:36,000
+Ok và ngoài ra thì phần chia sẻ của anh Kiên cũng chỉ ra là ai ai của mình hiện giờ đã sẵn sàng để giải quyết nhiều vấn đề củ và những vấn đề mới
+
+214
+00:33:36,000 --> 00:33:43,000
+Tuy nhiên thì mình phải ứng dụng nó một cách hợp lý vào giải pháp của mình
+
+215
+00:33:43,000 --> 00:33:51,000
+Tại vì không phải là cái nào vô ngoại ai cũng sẽ hợp lý, cho nên là các bợi cũng lũ ý giúp em cái phần này
+
+216
+00:33:51,000 --> 00:33:57,000
+Ok, cảm ơn phần chia sẻ của anh Kiên và mình sẽ chuyển tiếp tới phần chia sẻ của chị Thy
+
+217
+00:33:57,000 --> 00:34:07,000
+Bây giờ mình đã xác định được một vấn đề rồi, thì bây giờ làm sao để mình tìm ra cái giải pháp để giải quyết cho cái vấn đề đó
+
+218
+00:34:07,000 --> 00:34:16,000
+Và để mình xác định rõ là mình sẽ bán cái giải pháp đó cho ông ấy và tại sao doanh nghiệp phải mua cái giải pháp của chúng ta
+
+219
+00:34:16,000 --> 00:34:20,000
+Em xin mời chị Thy bắt đầu phần chia sẻ của mình
+
+220
+00:34:20,000 --> 00:34:25,000
+Ok, cảm ơn phần chia sẻ rất là hay của anh Kiên, cảm ơn tường
+
+221
+00:34:25,000 --> 00:34:29,000
+Chắc là mình sẽ bắt đầu với tới phần đáng làm, mình nghĩ phần này cũng khá là quan trọng
+
+222
+00:34:29,000 --> 00:34:35,000
+Tại vì là khi mình làm có đắc ạy và mình làm sản phẩm hàng ngày, đôi khi mình bị xa đào vào công việc là
+
+223
+00:34:35,000 --> 00:34:40,000
+Mình đang tối ưu sản phẩm của mình cho user, tức nhiên là phần đó là các tầng quan trọng nhất
+
+224
+00:34:40,000 --> 00:34:45,000
+Nhưng mà ai là người sự dụng sản phẩm của mình, cung cấp với giải pháp của mình, thì đó là đối tác của mình
+
+225
+00:34:45,000 --> 00:34:52,000
+Và những người có thể là những đối tác rất là lớn, ví dụ như siêu thị, ăn ốm này kia, môn này kia chẳng hạn
+
+226
+00:34:52,000 --> 00:34:57,000
+Và những người chấp nhận cho phép và user họ quét phương bức hiến toàn Salove của mình
+
+227
+00:34:57,000 --> 00:35:01,000
+Thì mình cũng có 3 câu hỏi mà mình nghĩ các bạn nên trại lời được
+
+228
+00:35:01,000 --> 00:35:05,000
+Để mà gọi là mình break down xuống cái câu mà, cái câu rất là lớn luôn ạ
+
+229
+00:35:05,000 --> 00:35:08,000
+Là ai sẽ là người sản trại tiền sau cái giải pháp đấy
+
+230
+00:35:08,000 --> 00:35:13,000
+Thì để mà biết được là làm sao để họ sản trại tiền hay không ạ
+
+231
+00:35:13,000 --> 00:35:18,000
+Mình nghĩ là mình, bạn thân mình khi mà làm sản phẩm thì mình trại lời được 3 câu hỏi như thế này
+
+232
+00:35:18,000 --> 00:35:23,000
+Tức là user là ai có sẵn mời là ai, cái sản phẩm này của các bạn ấy
+
+233
+00:35:23,000 --> 00:35:31,000
+Thì nó chèn vào cái điện ngẽ nào trong cái quy trình làm được hàng ngày của khách hàng
+
+234
+00:35:31,000 --> 00:35:34,000
+Còn cái câu thứ 2 mà mình muốn các bạn có thể trại lời đó là
+
+235
+00:35:34,000 --> 00:35:40,000
+Tức là khi mà các bạn pilot, các bạn chạy thuộc sản phẩm của bạn thì mình phải đón được
+
+236
+00:35:40,000 --> 00:35:49,000
+Thật là ít nhất là mình phải kiến được xem tựa là sản phẩm này sẽ ảnh hưởng đến cái hệ thống của khách hàng như thế nào
+
+237
+00:35:49,000 --> 00:35:55,000
+Và mình cần đảm bảo được là họ sẽ gọi là không có 1 cái nỗi lo lắng nào về cái quy trình hiện tại của họ hết
+
+238
+00:35:55,000 --> 00:35:58,000
+Nhưng là sản phẩm không được làm xáo trộn cái quy trình hiện tại vận hình của họ
+
+239
+00:35:58,000 --> 00:36:00,000
+Nhưng mà vẫn đạt được cái hiệu quả nhất địch
+
+240
+00:36:00,000 --> 00:36:03,000
+Và cuối cùng là các bạn chứng minh được cái hiệu quả như thế nào
+
+241
+00:36:03,000 --> 00:36:07,000
+Thì chắc là mình bắt đầu vào câu hỏi đầu tiên
+
+242
+00:36:07,000 --> 00:36:12,000
+Câu này thì mình nghĩ là mọi người cũng sẽ có 1 cái khái niệm ở trong đầu rồi
+
+243
+00:36:12,000 --> 00:36:15,000
+Đó là user của mình là ai và customer của mình là ai
+
+244
+00:36:15,000 --> 00:36:17,000
+Thứ user của mình sẽ xan rồi đúng không ạ?
+
+245
+00:36:17,000 --> 00:36:22,000
+Đó là những người mà họ đang chiệu đựng cái vấn đề mà các bạn đang muốn dạy quyết
+
+246
+00:36:22,000 --> 00:36:27,000
+Ví dụ như là mình muốn làm 1 cái sản phẩm cho giáo dục sạng hạ
+
+247
+00:36:27,000 --> 00:36:31,000
+Thì cái người mà hợp thụ cái dịch phụ giáo dục đấy là học sin đúng không ạ?
+
+248
+00:36:31,000 --> 00:36:35,000
+Nhưng mà cái người chạy tiền cho cái dịch phụ đấy thì là customer của mình là phụ huyn
+
+249
+00:36:35,000 --> 00:36:39,000
+Thì cuối cùng là mình đi pitching sản phẩm cho học sin hay là phụ huyn ạ?
+
+250
+00:36:39,000 --> 00:36:44,000
+Thì mình nghĩ là mình có thể gọi là break down cái vấn đề xuống mà trả lại được câu hỏi như thế
+
+251
+00:36:44,000 --> 00:36:53,000
+Thì để lấy ví dụ cho các bạn là mình có thể là mình đi báo 1 cái sản phẩm thêm toán đi
+
+252
+00:36:53,000 --> 00:36:59,000
+Sau đó mình báo, mình nói 1 đôi tác, sản phẩm này rất là tiện lợi
+
+253
+00:36:59,000 --> 00:37:04,000
+Nó có thể thay thế toàn bộ, cashier ở cửa hàng không cần người đó đứng tính tiên nữa
+
+254
+00:37:04,000 --> 00:37:10,000
+Thì nếu mà mình nói ngay cái câu đó là mình thay thế toàn bộ thì mình sẽ bắt bài ngay đó là
+
+255
+00:37:10,000 --> 00:37:14,000
+Cái quy trình các bạn làm như thế nào và nó đạt được hiệu quả như thế nào
+
+256
+00:37:14,000 --> 00:37:17,000
+Làm sao để tôi chắc chắn là tôi sẽ thay thế toàn bộ, cashier ở cửa hàng được
+
+257
+00:37:17,000 --> 00:37:20,000
+Nếu mà nó có vấn đề gì với thêm phó, thì ai sự lý?
+
+258
+00:37:20,000 --> 00:37:26,000
+Nếu mà nó cái thang yêu cầu 1 cái, vận là cái món hàng khác, món hàng trong cửa hàng thì ai sự lý?
+
+259
+00:37:26,000 --> 00:37:29,000
+Tại vì cashier họ không chỉ làm 1 cái việc tính tiên hay là quyết mã đúng không?
+
+260
+00:37:29,000 --> 00:37:31,000
+Họ làm rất nhiều công việc khác nữa
+
+261
+00:37:31,000 --> 00:37:35,000
+Thì nếu mà mọi người không phân biệt rõ ra là ai là người sử dụng mà ai là khách hàng
+
+262
+00:37:35,000 --> 00:37:38,000
+Thì mọi người có thể là sẽ gặp được những câu hỏi
+
+263
+00:37:38,000 --> 00:37:43,000
+Tại vì là khách hàng của mình sẽ là người nắm rất rõ, cái quy trình là về hàng ngày của mình
+
+264
+00:37:43,000 --> 00:37:45,000
+Mình từng hóa bên ngoài mình nhạy vào
+
+265
+00:37:45,000 --> 00:37:50,000
+Mình không thể làm mà mình nói luôn là mình đòi thay thế của cái quy trình làm về hàng ngày của họ được
+
+266
+00:37:50,000 --> 00:37:55,000
+Mình phải rất rõ ràng là khách hàng của mình là ok là những người sử dụng sản phẩm của mình thôi
+
+267
+00:37:55,000 --> 00:37:59,000
+Người đó có thể là kế toán, người đó có thể là giáo viên
+
+268
+00:37:59,000 --> 00:38:04,000
+Mà vận là im ru cái cái tốc độ làm về hàng ngày của họ, chất lượng làm về hàng ngày của họ
+
+269
+00:38:04,000 --> 00:38:10,000
+Nhưng mà cuối cùng 1 cái người mà quản lý những cái vận là chất lượng làm về hàng ngày đó thì ai?
+
+270
+00:38:10,000 --> 00:38:14,000
+Thế không phải là, chín là bạn thân những người đó luôn, nhưng mà mấy người là những người gọi gấp cao hơn chẳng hạn
+
+271
+00:38:14,000 --> 00:38:17,000
+Mà sẽ sẵn sàng trả tên cho mình và có thể là những người mà
+
+272
+00:38:17,000 --> 00:38:23,000
+Có thể là dừng cái dự án của mình luôn nếu mà nó không đạt được hiệu quả mà mình muốn
+
+273
+00:38:23,000 --> 00:38:27,000
+Thì những người khách hàng ý là mình sẽ chỉ nốt thêm cho phần những người khách hàng thôi
+
+274
+00:38:27,000 --> 00:38:31,000
+Thì họ rất là quan tâm về giá
+
+275
+00:38:31,000 --> 00:38:36,000
+Ví dụ các bạn cung cấp 1 cái sản phẩm gọi là giống với đối tác sản hạn
+
+276
+00:38:36,000 --> 00:38:40,000
+Giống với cái môi sản phẩm hoa trên thị trường, nhưng mà giáo các bạn thấp hơn
+
+277
+00:38:40,000 --> 00:38:43,000
+Mà hiệu quả mang lại nó cũng tương tự hơn thua nhau không bao nhiêu
+
+278
+00:38:43,000 --> 00:38:45,000
+Thì mình có thể là sẵn sàng sử dụng cái sản phẩm của bạn
+
+279
+00:38:45,000 --> 00:38:52,000
+Hoặc là họ sẽ rất quan tâm về kiếp việc đó là các bạn có làm xáo trộm cái quy trình làm về hàng ngày của mình không
+
+280
+00:38:52,000 --> 00:39:03,000
+Ví dụ như là các bạn bảo là cái sản phẩm của bạn sẽ giúp cho cái quy trình của mình là nhân hơn
+
+281
+00:39:03,000 --> 00:39:07,000
+Nhưng mà cụ thể là nhân hơn ở chỗ nào, nên hợp chính cái điểm nào
+
+282
+00:39:07,000 --> 00:39:14,000
+Không thể nào nhân hơn, có thể là 5 bước như hiện tại
+
+283
+00:39:14,000 --> 00:39:18,000
+Ví dụ như một cái case mình đang show trên phần thì đó là 5 bước sẵn hạn
+
+284
+00:39:18,000 --> 00:39:20,000
+Thì không thể nào mà thấy hết toàn bộ cái này được
+
+285
+00:39:20,000 --> 00:39:23,000
+Mình chỉ thay đổi một điểm thôi, đã rất là tốt rồi
+
+286
+00:39:23,000 --> 00:39:27,000
+Và nó sẽ đảm bạo được cái việc là LowRx và High Efficiency
+
+287
+00:39:27,000 --> 00:39:43,000
+Cám mà mình muốn qua tô hội này là mình nên trạng lời được là sản phẩm của các bạn sẽ mang lại giá trị gì cho user
+
+288
+00:39:43,000 --> 00:39:47,000
+Đồng thời là giúp cho khách thảo các bạn là đặt được cái KBI gì thì mặt chinh doanh
+
+289
+00:39:48,000 --> 00:39:52,000
+Cái ý đầu tiên về ký vời đó là phân việt an user và phát sầm mở
+
+290
+00:39:52,000 --> 00:39:59,000
+Và cái ý thứ 2 đó là mình ta bịt đột một cái điểm ngẽ trong cái quy trình hàng ngày của họ để mình pilot
+
+291
+00:39:59,000 --> 00:40:04,000
+Ví dụ đây là 1 cái use kê mình đưa ra là cái quy trình đang ký khách hàng của bên mình đi
+
+292
+00:40:04,000 --> 00:40:07,000
+Ở bên đối tác đi thì mình sẽ có 5 bước
+
+293
+00:40:07,000 --> 00:40:15,000
+Bước đầu tiên là đi sống với hồ sơ, bước thứ 2 là đi gọi là nhập liệu hoặc là check hồ sơ, đọc hồ sơ của khách hàng như thế nào
+
+294
+00:40:15,000 --> 00:40:26,000
+Thì mình đưa cho kênh Rix bánh giá xem thử là cái đối tác này nó có đạt được cái điểm về Rix, hợp lý hay không, nó có đạt bạo an toàn hay không
+
+295
+00:40:26,000 --> 00:40:34,000
+Tiếp theo là mình sẽ đọc cái gọi là đi postit cái hợp đồng và cuối cùng là kết thóa tài khoảng
+
+296
+00:40:35,000 --> 00:40:42,000
+Thì đối với các bạn thì các bạn sẽ muốn thay thấy được bước nào trong những cái 5 bước này
+
+297
+00:40:42,000 --> 00:40:48,000
+Thì các bạn có thể comment nhưng mà mình thì mình đối với mình nhé, bước nào cũng có thể thay thấy được hết
+
+298
+00:40:48,000 --> 00:40:55,000
+Tức là các bạn chọn cái bước nào cũng được tại vì trong bạn thân chính bước đấy nó cũng sẽ có 5 hay là 10 bước khác nữa
+
+299
+00:40:55,000 --> 00:41:03,000
+Ví dụ như trong cái bước bánh điểm để Rix, Rix Scoring, thì đúng là hiện nay có những hệ thống A&A đến Rix rất là tốt rồi
+
+300
+00:41:03,000 --> 00:41:10,000
+Nhưng mà nó phải có data đúng ạ, nó phải có cái data để mà nó so sánh với cái dữ liệu quá khứ
+
+301
+00:41:10,000 --> 00:41:13,000
+Nó so sánh với dữ liệu trên thị trường hiện tại A&A đến Rix
+
+302
+00:41:13,000 --> 00:41:18,000
+Thì các bạn thay thấy được cái bước nào, cái bước data hay là cái bước đánh thôi
+
+303
+00:41:18,000 --> 00:41:24,000
+Thì bản thân những bước này nó cũng có những cái cui trình rất là nhỏ nhỏ ở bên trong thì các bạn càng đi theo vàng tốt
+
+304
+00:41:24,000 --> 00:41:35,000
+Thì mình nghĩ đó là cái cách mà mình xác định được cái điểm ngẽ, mình có thể viên giấy ra là cái cui trình hàng ngày của đối tác đó là nó đang đi theo 5 bước này
+
+305
+00:41:35,000 --> 00:41:39,000
+Từng bước này thì các bạn muốn nhạy vào bước gì đầu tiên, cái là tổng quan khóa trước đã
+
+306
+00:41:39,000 --> 00:41:49,000
+Sau đó thì các bạn khi mà các bạn muốn nhạy vào bước này đầu tiên thì các bạn xác định được là vấn đề của mình là gì, user của mình là ai, customer của mình là ai
+
+307
+00:41:49,000 --> 00:41:54,000
+Rồi các bạn sẽ giải quyết nó như thế nào thì là phần của anh Kien sharing, ngay phần đầu tiên
+
+308
+00:41:54,000 --> 00:42:05,000
+Khi mà các bạn xác định được bước điểm rồi thì mình có thể là đi theo cái mix test, mình biết là mình có cái giải pháp rồi
+
+309
+00:42:05,000 --> 00:42:12,000
+Và mình đi đến cái bước đó là cái giải pháp này nó sẽ được hoài lất như thế nào, thự nhiệm như thế nào cho nó hợp lý
+
+310
+00:42:13,000 --> 00:42:23,000
+Thì mình có thể kể cho bạn một use say là khi mà mình đi bán sản phẩm cho đối tác thì thường thường họ sẽ không hỏi là sản phẩm của bạn thông minh thế nào
+
+311
+00:42:23,000 --> 00:42:29,000
+Hoặc là sản phẩm của bạn có bao nhiêu tính năng mà họ sẽ hỏi là tị lệ success rate của sản phẩm này là bao nhiêu
+
+312
+00:42:29,000 --> 00:42:33,000
+Tại vì nó sẽ hưởng lệnh cui trình bán hàng của đối tác, nếu mà tị lệnh success rate nó thấp
+
+313
+00:42:33,000 --> 00:42:38,000
+Thì coi như là khách thẳng đã đến bước thêm tò ăn rồi nhưng mà họ cũng fail đúng ạ, cho phải làm gì
+
+314
+00:42:38,000 --> 00:42:43,000
+Họ sẽ hỏi là con AI này nó thông minh như thế nào, không họ không hỏi thế
+
+315
+00:42:43,000 --> 00:42:47,000
+Họ sẽ hỏi là thiệt nó có làm xáo trộn cui trình hẳn lại của tôi không
+
+316
+00:42:47,000 --> 00:42:52,000
+Nếu mà có một tính điểm gọi là có một cái lỗi gì nó xảy ra thì tôi phải xử lý như thế nào
+
+317
+00:42:52,000 --> 00:42:57,000
+Tôi phải cho tin vận hình của tôi học lại cái sản phẩm này điều vối lại như thế nào
+
+318
+00:42:57,000 --> 00:43:00,000
+Vì sản phẩm mới bắt bộ là phải truyền linh lại đúng ạ
+
+319
+00:43:00,000 --> 00:43:06,000
+Thì có những câu họ đặt ra về mặt business như vậy, nó không có phải là về cái...
+
+320
+00:43:06,000 --> 00:43:10,000
+Vì gọi là cái hợp thiên về kỹ thuật đâu
+
+321
+00:43:10,000 --> 00:43:13,000
+Thì các bạn phải trả lời được, đoán được những câu họ đấy
+
+322
+00:43:13,000 --> 00:43:16,000
+Họ có thể là sử dụng AI để phản biện lại sản phẩm của bạn
+
+323
+00:43:16,000 --> 00:43:18,000
+Để mà đặt ra những câu họ như vậy thì có thể là mình trả lời trước
+
+324
+00:43:18,000 --> 00:43:22,000
+Vì mình không bị những tình vấn đề khi mà đi phía trên sản phẩm
+
+325
+00:43:22,000 --> 00:43:25,000
+Thì cái pilot roadmap này mình muốn...
+
+326
+00:43:25,000 --> 00:43:29,000
+Rồi mình thường là mình... nếu mà mình làm thực tế thì mình sẽ chia rất nhiều giai đoạn
+
+327
+00:43:29,000 --> 00:43:31,000
+Để mà không ảnh hộng đến user
+
+328
+00:43:31,000 --> 00:43:51,460
+Tại vì mình nói là
+
+329
+00:43:51,460 --> 00:43:53,460
+Tự phù trình của mình vẫn rất là dài
+
+330
+00:43:53,460 --> 00:44:01,460
+Mất dài là vì mình cần đạn bạo được cái tính, ổn định, thăng toàn và era of free as a user
+
+331
+00:44:01,460 --> 00:44:05,460
+Thì mình thường ra là mình chia bao nhiêu cũng được, mình chia theo cái context của mình thôi
+
+332
+00:44:05,460 --> 00:44:08,460
+Cái dự án của mình thôi và cái context của đối tác nữa
+
+333
+00:44:08,460 --> 00:44:11,460
+Thì mình muốn là các bạn focus vào hai điểm
+
+334
+00:44:11,460 --> 00:44:15,460
+Điểm đầu tiên là chính mình được cái khả năng feasibility của sản phẩm
+
+335
+00:44:15,460 --> 00:44:19,460
+Tức là mục đích của cái giai đoạn này đó là
+
+336
+00:44:19,460 --> 00:44:22,460
+Đấy, mình nói là thật ra các bạn chia bao nhiêu cũng được
+
+337
+00:44:22,460 --> 00:44:24,460
+Nhưng mà mỗi giai đoạn nên có một cái mục tiêu khác nhau
+
+338
+00:44:24,460 --> 00:44:27,460
+Thì đây là hai cái mục tiêu mình nghĩ là nên đạn bạo được trong cái giai đoạn pilot
+
+339
+00:44:27,460 --> 00:44:33,460
+Thế là feasibility, tức là gì nó chạy được, nó thượng nghiệm được, nó dùng được
+
+340
+00:44:33,460 --> 00:44:36,460
+Và khi mà nó dùng được và nó thượng nghiệm được rồi
+
+341
+00:44:36,460 --> 00:44:38,460
+Thì mình có thể lấy được một quả cái con số mẫu
+
+342
+00:44:38,460 --> 00:44:42,460
+Để mà lối thiếu với cái quy trình xong xong của đối tác hiện tại sản hạ
+
+343
+00:44:42,460 --> 00:44:46,460
+Nhưng mà nó không ảnh hộng đến quy trình vẫn hành thật sự của đối tác
+
+344
+00:44:46,460 --> 00:44:48,460
+Ví dụ năm bức vừa rồi đúng không?
+
+345
+00:44:48,460 --> 00:44:50,460
+Thì mình sẽ thay một bức thôi, thì nó rất là an toàn
+
+346
+00:44:50,460 --> 00:44:54,460
+Và nó có những cái bức tằng sau để kiểm chứng nữa
+
+347
+00:44:54,460 --> 00:44:56,460
+Sự không hoàn toàn là nó thay và nằm ở cuối
+
+348
+00:44:56,460 --> 00:44:59,460
+Êa nó ra quyết định luôn thì nó rất là nguy hiểm
+
+349
+00:44:59,460 --> 00:45:02,460
+Thì cái mục đích của feasibility đó là thế
+
+350
+00:45:02,460 --> 00:45:05,460
+Đó là chạy thượng nghiệm được và dùng được và đạn bạo được
+
+351
+00:45:05,460 --> 00:45:08,460
+Mấy điều kệ cần để sản phẩm cộng bản chạy được
+
+352
+00:45:08,460 --> 00:45:11,460
+Thì nó sẽ được đạn bạo ở cái môi trường của đối tác
+
+353
+00:45:11,460 --> 00:45:13,460
+Nó chung là mình kể cái này vui thôi
+
+354
+00:45:13,460 --> 00:45:16,460
+Nhưng mà mình từng đi bán một cái sản phẩm là thên toán
+
+355
+00:45:16,460 --> 00:45:19,460
+Cho các nhà xe ở giữa con nhà ấy
+
+356
+00:45:19,460 --> 00:45:23,460
+Ở giữa con nào nó sẽ có nhà xe để xe đi ra đi vào hàng ngày đúng không ạ
+
+357
+00:45:23,460 --> 00:45:26,460
+Thì mình thường nếu mình chặt tên mặt thì sẽ là 50.000-1.000 gì đấy
+
+358
+00:45:26,460 --> 00:45:29,460
+Ví dụ mình đưa từ 500.000 thì nó sẽ bị giao
+
+359
+00:45:29,460 --> 00:45:33,460
+Phải thối tiền rất là lâu xong rồi là phải chờ, phải bị ngẽn, xe chẳng hạn
+
+360
+00:45:33,460 --> 00:45:37,460
+Thì mình đem những cái phong mà mình cảm thấy nó hợp lý
+
+361
+00:45:37,460 --> 00:45:39,460
+Đi bích chín cho đối tác
+
+362
+00:45:39,460 --> 00:45:42,460
+Nhưng mà cuối cùng đối tác bếc lại mình chỉ có một câu thôi là mình đã fail rồi
+
+363
+00:45:42,460 --> 00:45:45,460
+Rồi giữa hầm thì nó không có wifi
+
+364
+00:45:45,460 --> 00:45:48,460
+Không có wifi thì tức là mình sẽ không thêm toán được
+
+365
+00:45:48,460 --> 00:45:52,460
+Và đối tác cũng sẽ không gọi là không...
+
+366
+00:45:52,460 --> 00:45:57,460
+...tuyết nối với cái máy kiểm tra xe để cho xe ra vào được
+
+367
+00:45:57,460 --> 00:46:01,460
+Thì tại vì là mình quên mất là cái sản phẩm của mình
+
+368
+00:46:01,460 --> 00:46:05,460
+Nó sẽ... nó up-line cho cái context của đối tác như thế nào
+
+369
+00:46:05,460 --> 00:46:07,460
+Mình quên mất cái điểm đấy
+
+370
+00:46:07,460 --> 00:46:10,460
+Mình không thể nào mà có một cái sản phẩm gọi là one-side fit on được
+
+371
+00:46:10,460 --> 00:46:12,460
+Đối tác có một cái ngựa cạnh khác nhau
+
+372
+00:46:12,460 --> 00:46:15,460
+Mỗi cái hoàn cạnh và mỗi cái use scale mình muốn bán khác nhau
+
+373
+00:46:15,460 --> 00:46:18,460
+Mình phải để ý được những cái điểm đấy
+
+374
+00:46:18,460 --> 00:46:21,460
+Để không bị fail nhá mọi người, thì đó là feasibility
+
+375
+00:46:21,460 --> 00:46:23,460
+Lái câu họ mình có hai là...
+
+376
+00:46:23,460 --> 00:46:26,460
+Đây là bạn cần làm gì để mà...
+
+377
+00:46:26,460 --> 00:46:30,460
+...sắc định được là cái điều kiện hạ tầng tin quyết của sản phẩm bạn là gì
+
+378
+00:46:30,460 --> 00:46:34,460
+Thì nếu mà các bạn không đạm bạo được cái này, tức là sản phẩm của bạn không sạch được
+
+379
+00:46:34,460 --> 00:46:36,460
+Thì nó sẽ không thành công hay từ ban đầu rồi
+
+380
+00:46:36,460 --> 00:46:38,460
+Điểm thứ hai là...
+
+381
+00:46:38,460 --> 00:46:40,460
+Điểm thứ hai mà mình nghĩ là một cái mục tiêu nó rõ ràng hơn
+
+382
+00:46:40,460 --> 00:46:42,460
+Đó là Scalabipi và Effectiveness
+
+383
+00:46:42,460 --> 00:46:45,460
+Thì cái điểm Effectiveness thì nó khá là dễ đúng ạ
+
+384
+00:46:45,460 --> 00:46:47,460
+Làm sao để chính mình được cái hiệu quả của sản phẩm của các bạn
+
+385
+00:46:47,460 --> 00:46:52,460
+Thì dưới dụ quý trình bây giờ là mất 3-4 ngày để mà hoàn thành dạng hạn
+
+386
+00:46:52,460 --> 00:46:55,460
+Các bạn bạn là mình có thể dạm được 50% thời gian đấy
+
+387
+00:46:55,460 --> 00:46:57,460
+Trong bằng cái sản phẩm AI
+
+388
+00:46:57,460 --> 00:46:59,460
+Thì đó là một cái quân số
+
+389
+00:46:59,460 --> 00:47:01,460
+Chứ mình nên có một cái quân số để chính mình được
+
+390
+00:47:01,460 --> 00:47:03,460
+Và quân số đó nên được
+
+391
+00:47:03,460 --> 00:47:05,460
+Nên được thực tế nè mọi người
+
+392
+00:47:05,460 --> 00:47:07,460
+Nên được stick vào cái context nè mọi người
+
+393
+00:47:07,460 --> 00:47:09,460
+Chứ không phải là một quân số bịa ra
+
+394
+00:47:09,460 --> 00:47:12,460
+Và mình có thể kiểm chứng thực tế để mình biết được cái quân số đấy
+
+395
+00:47:12,460 --> 00:47:14,460
+Ngoài ra thì...
+
+396
+00:47:14,460 --> 00:47:16,460
+Cái Scalabipity là gì?
+
+397
+00:47:16,460 --> 00:47:18,460
+Ví dụ như là...
+
+398
+00:47:20,460 --> 00:47:22,460
+Mình...
+
+399
+00:47:22,460 --> 00:47:24,460
+Ví dụ rất là đơn giản và dễ hiệu thôi
+
+400
+00:47:24,460 --> 00:47:28,460
+Đó là bạn bạo là cái sản phẩm của bạn có thể nhập liệu giúp mình
+
+401
+00:47:28,460 --> 00:47:30,460
+Gọi là 10 hoa đơn 1 ngày sản hạn
+
+402
+00:47:30,460 --> 00:47:33,460
+À, tức là sản phẩm của bạn có thể nhập liệu giúp mình đúng không?
+
+403
+00:47:33,460 --> 00:47:36,460
+Nhưng mà cái công ty của mình bây giờ chỉ có nhập liệu có 10 hoa đơn 1 ngày thôi
+
+404
+00:47:36,460 --> 00:47:38,460
+Mình chỉ cần... mình làm hết cũng được nữa
+
+405
+00:47:38,460 --> 00:47:41,460
+Thì cái sản phẩm của bạn có value không?
+
+406
+00:47:41,460 --> 00:47:43,460
+Thì mình... thật ra đối với mình, mình thấy là không
+
+407
+00:47:43,460 --> 00:47:46,460
+Nhưng mà các bạn có thể bách lại hưởng lại mình là
+
+408
+00:47:46,460 --> 00:47:49,460
+Nếu mà công vi trị xử lý tầm 500 hoa đơn 1 ngày thì sao?
+
+409
+00:47:49,460 --> 00:47:52,460
+Thì cái con AI nó sẽ help là nhiều chị không cần phải tốn tại ngày
+
+410
+00:47:52,460 --> 00:47:54,460
+Để chị làm 500 hoa đơn đấy
+
+411
+00:47:54,460 --> 00:47:56,460
+Thế tức là Scalabity đúng không ạ?
+
+412
+00:47:56,460 --> 00:47:58,460
+Thì cái này có lại một point để các bạn là...
+
+413
+00:47:58,460 --> 00:48:02,460
+Ví chí này với đôi tác, đó là sản phẩm của em có khả năng scale
+
+414
+00:48:02,460 --> 00:48:08,460
+Khi mà cái... cho fix hay là cái số lượng đơn hàng ngày kia cộng của bạn thân
+
+415
+00:48:08,460 --> 00:48:12,460
+Duy nghĩa phá tăng lên, thì AI nó sẽ được ứng dụng rất là tốt
+
+416
+00:48:12,460 --> 00:48:14,460
+Mà làm tốt hơn cả con người bình thường
+
+417
+00:48:14,460 --> 00:48:16,460
+Vịch nhập liệu, việc scan hoa đơn
+
+418
+00:48:16,460 --> 00:48:20,460
+Vịp gọi là... phía toán cuối ngày chẳng hạn
+
+419
+00:48:20,460 --> 00:48:22,460
+Nó sẽ làm và nó có thể làm toàn bộ
+
+420
+00:48:22,460 --> 00:48:25,460
+Và thực ra là bạn thân mình cũng đã gặp một case như thế rồi
+
+421
+00:48:25,460 --> 00:48:27,460
+Một tạm biển là làm, cũng làm SME
+
+422
+00:48:27,460 --> 00:48:29,460
+Và cũng đang làm trong hình truyền thông
+
+423
+00:48:29,460 --> 00:48:33,460
+Thì anh nghĩ là cũng phải xử lý một cái khối lượng hoa đơn
+
+424
+00:48:33,460 --> 00:48:37,460
+Cũng không phải nhiều, không phải là nhiều theo dạng là 500 hoa đơn một ngày đâu
+
+425
+00:48:37,460 --> 00:48:40,460
+Nhưng mà tại vì SME theo dạng scale gia đình hết
+
+426
+00:48:40,460 --> 00:48:43,460
+Cho nên là thường thì anh nghĩ sẽ phải nhập những cái hoa đơn
+
+427
+00:48:43,460 --> 00:48:45,460
+Mà hoa đơn thì không phải là một dạng hoa đơn
+
+428
+00:48:45,460 --> 00:48:47,460
+Nó có rất là nhiều loại hoa đơn
+
+429
+00:48:47,460 --> 00:48:49,460
+Có thể là hoa đơn với tay, có thể là hoa đơn đỏ
+
+430
+00:48:49,460 --> 00:48:51,460
+Chứ có nhiều loại hoa đơn làm
+
+431
+00:48:51,460 --> 00:48:53,460
+Thì anh nghĩ là một cái cuộc low AI đó là
+
+432
+00:48:53,460 --> 00:48:57,460
+Một cái hoa đơn đáy, cái hoa đơn đáy lưu trữ lại ở đâu đấy
+
+433
+00:48:57,460 --> 00:49:00,460
+Và nhập vào cái xe và chỉ cần dùng cái đếp kết tỏáng
+
+434
+00:49:00,460 --> 00:49:04,460
+Quên ngày thôi, thì nó gọi là dạng được cái hiệu suất
+
+435
+00:49:04,460 --> 00:49:06,460
+Tăng được cái hiệu suất cho như hàng ngày rồi
+
+436
+00:49:06,460 --> 00:49:08,460
+Mình có thể spend cái time để làm dư vực khác
+
+437
+00:49:08,460 --> 00:49:12,460
+Không có spend cái time để làm dư vực tụi mụn nữa
+
+438
+00:49:12,460 --> 00:49:16,460
+Và đúng là nó hấp được cho anh nghĩ rất là nhiều
+
+439
+00:49:17,460 --> 00:49:22,460
+Thì cái tiếp theo đó là để làm sao để các bạn
+
+440
+00:49:22,460 --> 00:49:25,460
+Hồi nãy mình có mention cái phần Scala Bt với các cái
+
+441
+00:49:25,460 --> 00:49:27,460
+Effectiveness luôn không
+
+442
+00:49:27,460 --> 00:49:30,460
+Thì làm sao để mọi người sắc định được cái con số nào để
+
+443
+00:49:30,460 --> 00:49:34,460
+Gọi là chứng minh được cái điểm đấy
+
+444
+00:49:34,460 --> 00:49:38,460
+Con số thì mình nghĩ là nó sẽ phụ thuộc
+
+445
+00:49:38,460 --> 00:49:41,460
+Vẫn sẽ phụ thuộc vào cái sản phẩm vật bản đang muốn dạy phút vấn đề gì
+
+446
+00:49:41,460 --> 00:49:44,460
+Và cái vấn đề đấy đang được đo bự cái trị số như thế nào
+
+447
+00:49:44,460 --> 00:49:46,460
+Thở nên stick vào cái vấn đề đó đầu tiên nhá
+
+448
+00:49:46,460 --> 00:49:49,460
+Chứ đừng có tự nghĩ ra cái con số
+
+449
+00:49:49,460 --> 00:49:53,460
+Nó chứ không nên tự nghĩ ra con số mà nên bắt đầu
+
+450
+00:49:53,460 --> 00:49:55,460
+Bởi những con số mà nó đang sử dụng để đo lời cho cái sản phẩm vật nó trước
+
+451
+00:49:55,460 --> 00:49:57,460
+Cho cái quý trình đó trước
+
+452
+00:49:57,460 --> 00:50:00,460
+Thì mình tạm group ra 3 cái trị số ở đây
+
+453
+00:50:00,460 --> 00:50:02,460
+3 cái nhóm ở đây
+
+454
+00:50:02,460 --> 00:50:05,460
+Các bạn có thể gọi là nếu mà không nghĩ ra 1 con số nào
+
+455
+00:50:05,460 --> 00:50:08,460
+Mình có thể scan qua 3 cái group này
+
+456
+00:50:08,460 --> 00:50:10,460
+Chém thận là cái trị số của mình đang nằm ở đâu
+
+457
+00:50:10,460 --> 00:50:14,460
+Ví dụ như là efficiency, tức là mình tích kiệm được bao nhiêu thời gian làm việc này
+
+458
+00:50:14,460 --> 00:50:16,460
+Ví dụ bốc cách hồ sơ chẳng ạ
+
+459
+00:50:16,460 --> 00:50:20,460
+Thì mình thường là mình sẽ phân người làm thụ công thế mất tầm 3 phút mà hồ sơ
+
+460
+00:50:20,460 --> 00:50:23,460
+Nhưng mà AI vào thì chỉ còn 5 dây hay là 5 phút gì đấy
+
+461
+00:50:23,460 --> 00:50:26,460
+Tất nhiên là những cái này nó vẫn phải base trên kết quả bật test
+
+462
+00:50:26,460 --> 00:50:28,460
+Để đo lường được, chứ không phải là ông hơi con số mà mình
+
+463
+00:50:28,460 --> 00:50:31,460
+Mình tự nhiên mình nói nó nên có 1 cái group
+
+464
+00:50:31,460 --> 00:50:34,460
+Vì chính mình được là các bạn nói đúng và nó hiệu quả thật
+
+465
+00:50:34,460 --> 00:50:36,460
+Thì các bạn mới tự tin này các bạn bí dân ấy
+
+466
+00:50:36,460 --> 00:50:40,460
+Bí dân cái hiệu quả của sản phẩm đối với ban tấm hạo được
+
+467
+00:50:40,460 --> 00:50:44,460
+Còn cái nhóm thứ 2 đó là accuracy hoặc là quality
+
+468
+00:50:44,460 --> 00:50:49,460
+Tức là cái chất lượng mà AI nó hơn so với con người là bao nhiêu
+
+469
+00:50:49,460 --> 00:50:51,460
+Giọt được bao nhiêu phần trăm xác của con người
+
+470
+00:50:51,460 --> 00:50:56,460
+Thì gần đây mình cũng có làm 1 cái sản phẩm AI để tư vấn cho đối tác
+
+471
+00:50:56,460 --> 00:51:00,460
+Bình thường là, bình thường có những cái mình có nó rất là hiện nhiên
+
+472
+00:51:00,460 --> 00:51:02,460
+Như được kiếm việc tư vấn cho đối tác sản hạn
+
+473
+00:51:02,460 --> 00:51:04,460
+Thọ có thể họ 1 câu vô thượng vô phạm thẳng ngái
+
+474
+00:51:04,460 --> 00:51:06,460
+Nhưng mà mình cũng phải suy nghĩ là mình chẳng lời
+
+475
+00:51:06,460 --> 00:51:08,460
+Mình tìm tài liệu thì mình chẳng lời
+
+476
+00:51:08,460 --> 00:51:09,460
+Tài liệu thì vô biên
+
+477
+00:51:09,460 --> 00:51:12,460
+Tài liệu nó có thể ở rất là nhiều nơi được store
+
+478
+00:51:12,460 --> 00:51:15,460
+Nhưng mà mình tìm được cái tài liệu đúng tài liệu đấy để mình chẳng lời
+
+479
+00:51:15,460 --> 00:51:17,460
+Cho nó có cái proof cho đối tác
+
+480
+00:51:17,460 --> 00:51:20,460
+Thì lúc đầu mình cứ nghĩ nó là hiện nhiên
+
+481
+00:51:20,460 --> 00:51:23,460
+Cho nên nếu mà nó là hiện nhiên thì nó không còn là vấn đề đúng không
+
+482
+00:51:23,460 --> 00:51:25,460
+Nhưng mà mình cũng tập trung dạy quyết
+
+483
+00:51:25,460 --> 00:51:27,460
+Cho đến khi mình thấy vấn đề đó là
+
+484
+00:51:27,460 --> 00:51:29,460
+Có quá nhiều thứ mà 1 product phải làm
+
+485
+00:51:29,460 --> 00:51:31,460
+Nhưng mà design như là tôi ước cái set separate
+
+486
+00:51:31,460 --> 00:51:36,460
+Như là giảm cái khả năng lỗi cho user hàng ngày sản hạn
+
+487
+00:51:36,460 --> 00:51:38,460
+Nhưng mà mình lại bận là đi tư vấn cho đối tác
+
+488
+00:51:38,460 --> 00:51:40,460
+Và nhiều khi một ngày chỉ có đi tư vấn thôi
+
+489
+00:51:40,460 --> 00:51:42,460
+Thì không nên
+
+490
+00:51:42,460 --> 00:51:44,460
+Đôi khi có những phái nó hiện nhiên như thế
+
+491
+00:51:44,460 --> 00:51:46,460
+Nhưng mình lại không nghĩ nó là vấn đề
+
+492
+00:51:46,460 --> 00:51:48,460
+Thì sau đó mình mới với một anh
+
+493
+00:51:48,460 --> 00:51:51,460
+Là mới làm ra một cái sản phật AI tư vấn
+
+494
+00:51:51,460 --> 00:51:53,460
+Một cái chat ở system bình thường thôi
+
+495
+00:51:53,460 --> 00:51:55,460
+Nó tư vấn cho cái thảng
+
+496
+00:51:55,460 --> 00:51:57,460
+Nhưng mà nó làm thay mình rất là nhiều
+
+497
+00:51:57,460 --> 00:51:59,460
+Từ tiếp việc mà scan và bộ một cái khối lượng data
+
+498
+00:51:59,460 --> 00:52:01,460
+Nóc mần rất là khủng
+
+499
+00:52:01,460 --> 00:52:03,460
+Cho đến cái bước đó là
+
+500
+00:52:03,460 --> 00:52:05,460
+Visualize ra những cái flow
+
+501
+00:52:05,460 --> 00:52:07,460
+Hay là những cái message để mở gựa cho đối tác
+
+502
+00:52:07,460 --> 00:52:09,460
+Một cách rất là lịch sự và chuyên nghiệp
+
+503
+00:52:09,460 --> 00:52:11,460
+Nó hơn cả mình nữa
+
+504
+00:52:11,460 --> 00:52:13,460
+Nhanh hơn cả mình và nó hiệu quả hơn cả mình
+
+505
+00:52:13,460 --> 00:52:15,460
+Đó vừa tích kiệm thời gian cho đối tác
+
+506
+00:52:15,460 --> 00:52:17,460
+Vừa tích kiệm thời gian cho cả mình nữa
+
+507
+00:52:17,460 --> 00:52:19,460
+Và nó chính xác
+
+508
+00:52:19,460 --> 00:52:21,460
+Mình đảm bảo đặc biệt tính chính xác
+
+509
+00:52:21,460 --> 00:52:23,460
+Không tiết lộ những cái data mật của công ty
+
+510
+00:52:23,460 --> 00:52:25,460
+Không tiết lộ những data mật của đối tác
+
+511
+00:52:25,460 --> 00:52:27,460
+Mình đảm bảo được những cái vấn đề đấy
+
+512
+00:52:27,460 --> 00:52:29,460
+Thì mình rất là tự tin với cái sản phẩm của mình
+
+513
+00:52:29,460 --> 00:52:31,460
+Đấy và cuối cùng là về scale là cái hồn ả
+
+514
+00:52:31,460 --> 00:52:33,460
+Mình mention là cái AI của mình
+
+515
+00:52:33,460 --> 00:52:35,460
+Nó sự lý được khối lượng công việc bao nhiêu lần
+
+516
+00:52:35,460 --> 00:52:37,460
+Và không cần tuyện thêm người
+
+517
+00:52:37,460 --> 00:52:39,460
+Đơn giản như là một con chất bót
+
+518
+00:52:39,460 --> 00:52:41,460
+Trăm sóc khách hàng sẽ hạn
+
+519
+00:52:41,460 --> 00:52:43,460
+Ví dụ mình gần đây mình đi hủy cái subscription của
+
+520
+00:52:43,460 --> 00:52:45,460
+Chất GBT đi, thì mình nói chuyện với AI để mình hủy luôn
+
+521
+00:52:45,460 --> 00:52:47,460
+Chứ mình không có nói chuyện với
+
+522
+00:52:47,460 --> 00:52:49,460
+Gợi mèo hay tốc tạp
+
+523
+00:52:49,460 --> 00:52:51,460
+Hay nói chuyện với bộ phận trăm sóc khách hàng nữa
+
+524
+00:52:51,460 --> 00:52:53,460
+Mình sẽ cần nói chuyện với AI để nó sự lý xong rồi
+
+525
+00:52:53,460 --> 00:52:55,460
+Thì một ngày
+
+526
+00:52:55,460 --> 00:52:57,460
+Một ngày là nó có
+
+527
+00:52:57,460 --> 00:52:59,460
+Hằng trăm hàng nghìn tích kịch
+
+528
+00:52:59,460 --> 00:53:01,460
+Hằng chịu tích kịch như thế
+
+529
+00:53:01,460 --> 00:53:03,460
+Và một người trăm sóc khách hàng bình thường
+
+530
+00:53:03,460 --> 00:53:05,460
+Mà phải gọi, phải soa dự phét hàng
+
+531
+00:53:05,460 --> 00:53:07,460
+Phải tìm ra vấn đề ở đâu
+
+532
+00:53:07,460 --> 00:53:09,460
+Phải hỏi những tim khác là kết sử lý như thế nào
+
+533
+00:53:09,460 --> 00:53:11,460
+Thì chắc sắn là khối lượng công việc
+
+534
+00:53:11,460 --> 00:53:13,460
+Nó sẽ một người không thể sự lý được
+
+535
+00:53:13,460 --> 00:53:15,460
+Nhưng mà AI làm được, thì đó là
+
+536
+00:53:15,460 --> 00:53:17,460
+Cái chị sống cuối cùng mà mình nghĩ là các bạn có thể nghĩ ra
+
+537
+00:53:17,460 --> 00:53:19,460
+Mình nghĩ là cái lời khuyên của mình cuối cùng
+
+538
+00:53:19,460 --> 00:53:21,460
+Vẫn là
+
+539
+00:53:21,460 --> 00:53:23,460
+Vì mình cũng là nằm bên vừa business
+
+540
+00:53:23,460 --> 00:53:25,460
+Vừa là
+
+541
+00:53:25,460 --> 00:53:27,460
+Engineer, vừa là mạng product one
+
+542
+00:53:27,460 --> 00:53:29,460
+Cho nên là
+
+543
+00:53:29,460 --> 00:53:31,460
+Mình nghĩ là khi mà các bạn đi pitching
+
+544
+00:53:31,460 --> 00:53:33,460
+Mình nên nói cái nguồn ngữ mà
+
+545
+00:53:33,460 --> 00:53:35,460
+Cái người đối diện của mình họ hiệu được
+
+546
+00:53:35,460 --> 00:53:37,460
+Họ có thể là buyer, họ có thể là engineer
+
+547
+00:53:37,460 --> 00:53:39,460
+Nhưng mà có thể sử dụng nguồn ngữ chung
+
+548
+00:53:39,460 --> 00:53:41,460
+Và đừng có sử dụng cái nguồn ngữ của model
+
+549
+00:53:41,460 --> 00:53:43,460
+Kiểu như là
+
+550
+00:53:43,460 --> 00:53:45,460
+Vậy là cái score của cái model rất là cao
+
+551
+00:53:45,460 --> 00:53:47,460
+99% là cái chẳng hạn
+
+552
+00:53:47,460 --> 00:53:49,460
+Thì những người mà business
+
+553
+00:53:49,460 --> 00:53:51,460
+Mà non-tích thì họ sẽ không hiệu vào
+
+554
+00:53:51,460 --> 00:53:53,460
+Những người họ không quan tâm
+
+555
+00:53:53,460 --> 00:53:55,460
+Họ chỉ quan tâm là sản phẩm của bạn là
+
+556
+00:53:55,460 --> 00:53:57,460
+Rễ quyết được những cái điểm ngẽ
+
+557
+00:53:57,460 --> 00:53:59,460
+Và nó tăng được cái hiệu suất sĩ làm việc hàng ngày thôi
+
+558
+00:53:59,460 --> 00:54:01,460
+Và họ cũng sẽ có thể là
+
+559
+00:54:01,460 --> 00:54:03,460
+Bách lực lại bạn là
+
+560
+00:54:03,460 --> 00:54:05,460
+Chị số này bạn đo lời như thế nào nữa
+
+561
+00:54:05,460 --> 00:54:07,460
+Thì nó rất là bình thường
+
+562
+00:54:07,460 --> 00:54:09,460
+Thì các bạn phải chuẩn bị được những cái tình huống như thế trước
+
+563
+00:54:09,460 --> 00:54:11,460
+Để tránh kinh về là khi pitching rồi
+
+564
+00:54:11,460 --> 00:54:13,460
+Khi bị hỏi thì mình sẽ không có những cái
+
+565
+00:54:13,460 --> 00:54:15,460
+Câu trại lời hoặc là không có những cái giữ kiện
+
+566
+00:54:15,460 --> 00:54:17,460
+Để các bạn trại lời đúng không ạ
+
+567
+00:54:17,460 --> 00:54:19,460
+Thì đấy, cảm ơn mình khuyên là
+
+568
+00:54:19,460 --> 00:54:21,460
+Scen qua 3 câu hỏi và các bạn trả lời hết tất cả
+
+569
+00:54:21,460 --> 00:54:23,460
+Và chuẩn bị hết tất cả
+
+570
+00:54:23,460 --> 00:54:25,460
+Để mà trước khi đi vào cái vòng pitching của các bạn
+
+571
+00:54:29,460 --> 00:54:31,460
+Thì đó là cái phần kết thúc
+
+572
+00:54:31,460 --> 00:54:33,460
+Cái phần strange của mình
+
+573
+00:54:33,460 --> 00:54:35,460
+Thì chỉ có appendix, gọi là cái gì
+
+574
+00:54:35,460 --> 00:54:37,460
+Những discrameer thêm một xíu thôi
+
+575
+00:54:37,460 --> 00:54:39,460
+Thì đó là những cái mình đã tóm gọn lại trong vòng 10-15 phút
+
+576
+00:54:39,460 --> 00:54:41,460
+Cho nên nhục khi nó sẽ không đầy đủ
+
+577
+00:54:41,460 --> 00:54:43,460
+Và mà một cái case
+
+578
+00:54:43,460 --> 00:54:45,460
+Thực tế thì nó sẽ
+
+579
+00:54:45,460 --> 00:54:47,460
+Phải scan qua rất là nhiều khổng ban
+
+580
+00:54:47,460 --> 00:54:49,460
+Thì mình thường phải sẵn vào một tý năng mình làm
+
+581
+00:54:49,460 --> 00:54:51,460
+Lên hút sẽ phải đi qua những cái bộ phận như là
+
+582
+00:54:51,460 --> 00:54:53,460
+Pháp chế, thân thủ, data
+
+583
+00:54:53,460 --> 00:54:55,460
+Rồi vận hành
+
+584
+00:54:55,460 --> 00:54:57,460
+Rồi CS, rồi misinit marketing
+
+585
+00:54:57,460 --> 00:54:59,460
+So sánh với đối thụ như
+
+586
+00:54:59,460 --> 00:55:01,460
+Họ đang làm cái gì
+
+587
+00:55:01,460 --> 00:55:03,460
+Rồi là sản phẩm của mình có cái gì hơn họ hay không
+
+588
+00:55:03,460 --> 00:55:05,460
+Rồi chi phí vận hành
+
+589
+00:55:05,460 --> 00:55:07,460
+Có bị update cái
+
+590
+00:55:07,460 --> 00:55:09,460
+Có bị thay đổi cư trình vận hành hàng ngày hay không
+
+591
+00:55:09,460 --> 00:55:11,460
+Rất nhiều cái mình không mention được
+
+592
+00:55:11,460 --> 00:55:13,460
+Nhưng mà nếu có
+
+593
+00:55:13,460 --> 00:55:15,460
+Thời gian thì các bạn có thể
+
+594
+00:55:15,460 --> 00:55:17,460
+Sự dụng thêm những cái
+
+595
+00:55:17,460 --> 00:55:19,460
+Point đấy để đưa vào bài
+
+596
+00:55:23,460 --> 00:55:25,460
+Cảm ơn phần chia sẻ của chị Thay
+
+597
+00:55:25,460 --> 00:55:27,460
+Cảm ơn phần chia sẻ của ca
+
+598
+00:55:27,460 --> 00:55:29,460
+Chị mọi người cho em xêm một chàng phát tay
+
+599
+00:55:29,460 --> 00:55:31,460
+Rồi là lớn nhìn cho
+
+600
+00:55:31,460 --> 00:55:33,460
+Thay anh chị đơn quà
+
+601
+00:55:37,460 --> 00:55:39,460
+Ok ok
+
+602
+00:55:39,460 --> 00:55:41,460
+Cảm ơn mọi người
+
+603
+00:55:41,460 --> 00:55:43,460
+Ok mọi người thấy phần chia sẻ này như thế nào
+
+604
+00:55:47,460 --> 00:55:49,460
+Mình cũng muốn chia sẻ
+
+605
+00:55:49,460 --> 00:55:51,460
+Một xíu cái cái
+
+606
+00:55:51,460 --> 00:55:53,460
+Chải nghiệm của mình
+
+607
+00:55:53,460 --> 00:55:55,460
+Chương trình lần này của mình
+
+608
+00:55:55,460 --> 00:55:57,460
+Có sự chuẩn bị rất là tốt
+
+609
+00:55:57,460 --> 00:55:59,460
+Cho các bạn thấy xin luôn
+
+610
+00:55:59,460 --> 00:56:01,460
+Mình cũng tham gia nhiều cái cuộc thi hát lá tho
+
+611
+00:56:01,460 --> 00:56:03,460
+Rồi mình không có được
+
+612
+00:56:03,460 --> 00:56:05,460
+Sự chuẩn bị chú đáng như thế này
+
+613
+00:56:05,460 --> 00:56:07,460
+Về mặt những cái kiến thức
+
+614
+00:56:07,460 --> 00:56:09,460
+Mà cần thiết đã trước khi bước vào
+
+615
+00:56:09,460 --> 00:56:11,460
+Cái cuộc thi
+
+616
+00:56:11,460 --> 00:56:13,460
+Cho nên là rất là nhiều cái cuộc thi
+
+617
+00:56:13,460 --> 00:56:15,460
+Mình thua là vì
+
+618
+00:56:15,460 --> 00:56:17,460
+Vì mình là ANCDI
+
+619
+00:56:17,460 --> 00:56:19,460
+Nếu mình mới đi thay, kiểu mình là ANCDI
+
+620
+00:56:19,460 --> 00:56:21,460
+Cho nên là khi mà mình
+
+621
+00:56:21,460 --> 00:56:23,460
+Đang một cách sơ lưu sần gì đó
+
+622
+00:56:23,460 --> 00:56:25,460
+Mình cứ cố gác những cái
+
+623
+00:56:25,460 --> 00:56:27,460
+Thứ kỹ thuật rất là khủng
+
+624
+00:56:27,460 --> 00:56:29,460
+Để mình sâu, mình trình
+
+625
+00:56:29,460 --> 00:56:31,460
+Chí cho nó hoàn tráng
+
+626
+00:56:31,460 --> 00:56:33,460
+Nhưng mà cuối cùng thì
+
+627
+00:56:33,460 --> 00:56:35,460
+Nó lại không đánh chúng vào giống như cái ấy thứ nhất
+
+628
+00:56:35,460 --> 00:56:37,460
+Và anh Kien chia sẻ là
+
+629
+00:56:37,460 --> 00:56:39,460
+Apply AI nhưng mà nó không có đúng
+
+630
+00:56:39,460 --> 00:56:41,460
+Đấy chọn mà apply ai hiệu quả
+
+631
+00:56:41,460 --> 00:56:43,460
+Ai ai nó không phải tỏa sáng
+
+632
+00:56:43,460 --> 00:56:45,460
+Học là
+
+633
+00:56:45,460 --> 00:56:47,460
+Mình chưa hứng sắc định
+
+634
+00:56:47,460 --> 00:56:49,460
+Đúng cái customer của mình
+
+635
+00:56:49,460 --> 00:56:51,460
+Là một cái sản phẩm cho
+
+636
+00:56:51,460 --> 00:56:53,460
+Vụ người nổn dân nhưng mà tôn ngày
+
+637
+00:56:53,460 --> 00:56:55,460
+Nó quá dân dân dân nhưng mà tôn ngày nó quá răng
+
+638
+00:56:55,460 --> 00:56:57,460
+Thì nó lại không phù hộp
+
+639
+00:56:57,460 --> 00:56:59,460
+Vì là ok mình để có thể
+
+640
+00:56:59,460 --> 00:57:01,460
+Gửi một kinh nhắn vào giá lo cho họ tráng hạn
+
+641
+00:57:01,460 --> 00:57:03,460
+Cho nên là cái việc mà mình
+
+642
+00:57:03,460 --> 00:57:05,460
+Sắc định được và mình giống như
+
+643
+00:57:05,460 --> 00:57:07,460
+Nãy có một số cái ví dụ của chị Thy
+
+644
+00:57:07,460 --> 00:57:09,460
+Gần như là các bạn thấy là mình phải
+
+645
+00:57:09,460 --> 00:57:11,460
+Thống trong cái
+
+646
+00:57:11,460 --> 00:57:13,460
+Cái cuộc sống của khắc hàng của mình
+
+647
+00:57:13,460 --> 00:57:15,460
+Khi mà mình sử dụng
+
+648
+00:57:15,460 --> 00:57:17,460
+Cái sản phẩm của mình ra trong thật máy
+
+649
+00:57:17,460 --> 00:57:19,460
+Cảm thấy như thế nào thì lúc đấy
+
+650
+00:57:19,460 --> 00:57:21,460
+Mình phải ra được những cái insight
+
+651
+00:57:21,460 --> 00:57:23,460
+Mình có thể test thử coi cái idea của mình
+
+652
+00:57:23,460 --> 00:57:25,460
+Nó hợp lý chưa
+
+653
+00:57:25,460 --> 00:57:27,460
+Em thấy là rất là nhiều bạn
+
+654
+00:57:27,460 --> 00:57:29,460
+Một nhiều câu hỏi trong
+
+655
+00:57:29,460 --> 00:57:31,460
+Khung chát
+
+656
+00:57:31,460 --> 00:57:33,460
+Em thấy bạn an chương ràng rất là
+
+657
+00:57:33,460 --> 00:57:35,460
+Thì ở trong khung chát
+
+658
+00:57:35,460 --> 00:57:37,460
+Không biết là bạn an chương có thể
+
+659
+00:57:37,460 --> 00:57:39,460
+Một biết mình đều lùn
+
+660
+00:57:39,460 --> 00:57:41,460
+Hàn với ai vị chuyển giả
+
+661
+00:57:41,460 --> 00:57:43,460
+Ok
+
+662
+00:57:43,460 --> 00:57:45,460
+Mình có thể mời bạn an chương
+
+663
+00:57:45,460 --> 00:57:47,460
+Ok, cũng có chị Chị Ninh
+
+664
+00:57:47,460 --> 00:57:49,460
+Bạn an chương
+
+665
+00:57:49,460 --> 00:57:51,460
+Mình có ready không
+
+666
+00:57:51,460 --> 00:57:53,460
+Chắc là em xin phép mọi chị Chị Ninh Nguyễn
+
+667
+00:57:53,460 --> 00:57:55,460
+Chứ chị Ninh có do tay
+
+668
+00:57:55,460 --> 00:57:57,460
+Chắc là nhà bán tổ chức
+
+669
+00:57:57,460 --> 00:57:59,460
+Một biết chùm chị Chị Ninh em chưa nghe được
+
+670
+00:57:59,460 --> 00:58:01,460
+Tí ngu chị Ninh
+
+671
+00:58:01,460 --> 00:58:03,460
+Hello, bây giờ mình mới nói
+
+672
+00:58:03,460 --> 00:58:05,460
+Bạn có nghe được chưa?
+
+673
+00:58:05,460 --> 00:58:07,460
+Dạ rồi
+
+674
+00:58:07,460 --> 00:58:09,460
+Dạ
+
+675
+00:58:09,460 --> 00:58:11,460
+Dạ, đầu kênh xin xin cảm ơn
+
+676
+00:58:11,460 --> 00:58:13,460
+Lát ra speaker Kiên Nguyễn
+
+677
+00:58:13,460 --> 00:58:15,460
+Tuy là mọi người nói rất ngắn
+
+678
+00:58:15,460 --> 00:58:17,460
+Chỉ trong 15 phút thôi
+
+679
+00:58:17,460 --> 00:58:19,460
+Nhưng mà
+
+680
+00:58:19,460 --> 00:58:21,460
+Nó mở ra rất nhiều câu hỏi
+
+681
+00:58:21,460 --> 00:58:23,460
+Cho những người thương xin như mình
+
+682
+00:58:23,460 --> 00:58:25,460
+Thì mọi người
+
+683
+00:58:25,460 --> 00:58:27,460
+Nói những thứ này rất là thực tế
+
+684
+00:58:27,460 --> 00:58:29,460
+Nên
+
+685
+00:58:29,460 --> 00:58:31,460
+Chắc là bây giờ
+
+686
+00:58:31,460 --> 00:58:33,460
+Chỉ là mới bắt đầu chuyện thôi
+
+687
+00:58:33,460 --> 00:58:35,460
+Tức là sau khi về
+
+688
+00:58:35,460 --> 00:58:37,460
+Mình sẽ coi lại
+
+689
+00:58:37,460 --> 00:58:39,460
+Những cái mà mọi người đã mở ra
+
+690
+00:58:39,460 --> 00:58:41,460
+Họ là những sản phẩm của mọi người
+
+691
+00:58:41,460 --> 00:58:43,460
+Cái như là câu nói thật sự mình cũng rất là ngạc nhanh
+
+692
+00:58:43,460 --> 00:58:45,460
+Tại sao
+
+693
+00:58:45,460 --> 00:58:47,460
+Nếu như một người mà không thể nói được
+
+694
+00:58:47,460 --> 00:58:49,460
+Mà ai nó có thể giúp được
+
+695
+00:58:49,460 --> 00:58:51,460
+Thì tất cả
+
+696
+00:58:51,460 --> 00:58:53,460
+Nói chung là mọi người
+
+697
+00:58:53,460 --> 00:58:55,460
+Các diễn dã đó là chỉ có
+
+698
+00:58:55,460 --> 00:58:57,460
+Trong thời gian rất là ngắn
+
+699
+00:58:57,460 --> 00:58:59,460
+Là bắt đầu đã mở
+
+700
+00:58:59,460 --> 00:59:01,460
+Là cho mình những câu hỏi thôi
+
+701
+00:59:01,460 --> 00:59:03,460
+Chắc là mình sẽ điên hệ với lại các diễn dã
+
+702
+00:59:03,460 --> 00:59:05,460
+Sau
+
+703
+00:59:05,460 --> 00:59:07,460
+Để mà hỏi sâu hơn
+
+704
+00:59:07,460 --> 00:59:09,460
+Những vấn đề nhiều
+
+705
+00:59:09,460 --> 00:59:11,460
+Khi mà giải quyết những vấn đề
+
+706
+00:59:11,460 --> 00:59:13,460
+Về bộ ai
+
+707
+00:59:13,460 --> 00:59:15,460
+Thì
+
+708
+00:59:15,460 --> 00:59:17,460
+Sẽ thấy được vấn đề toàn diện
+
+709
+00:59:17,460 --> 00:59:19,460
+Hơn
+
+710
+00:59:19,460 --> 00:59:21,460
+Xin cảm ơn
+
+711
+00:59:23,460 --> 00:59:25,460
+Xin cảm ơn
+
+712
+00:59:25,460 --> 00:59:27,460
+Chị nên hoàn chia sẻ của chị nên
+
+713
+00:59:27,460 --> 00:59:29,460
+Vậy thì
+
+714
+00:59:29,460 --> 00:59:31,460
+Các bạn và các anh chị nào
+
+715
+00:59:31,460 --> 00:59:33,460
+Mình có quan tâm
+
+716
+00:59:33,460 --> 00:59:35,460
+Thế về những tò bếch
+
+717
+00:59:35,460 --> 00:59:37,460
+Các anh chị chia sẻ
+
+718
+00:59:37,460 --> 00:59:39,460
+Và những cái bài
+
+719
+00:59:39,460 --> 00:59:41,460
+Đăng của mình lên trên
+
+720
+00:59:41,460 --> 00:59:43,460
+Tòa Mewtwo SQSO
+
+721
+00:59:43,460 --> 00:59:45,460
+Và hai vị diễn dã sẽ vào
+
+722
+00:59:45,460 --> 00:59:47,460
+Để mình chia sẻ thêm những thông tin cho mọi người
+
+723
+00:59:47,460 --> 00:59:49,460
+Tại vì bụi bột xót
+
+724
+00:59:49,460 --> 00:59:51,460
+Thì mình cũng sẽ không có đủ thời gian
+
+725
+00:59:51,460 --> 00:59:53,460
+Để mình đi hết
+
+726
+00:59:53,460 --> 00:59:55,460
+Ok, các bạn an chương
+
+727
+00:59:55,460 --> 00:59:57,460
+Chúc xíu về comment
+
+728
+00:59:57,460 --> 00:59:59,460
+Có gì chắc nhờ chị Thy
+
+729
+00:59:59,460 --> 01:00:01,460
+Mình sẽ reply
+
+730
+01:00:01,460 --> 01:00:03,460
+Để trả lời cho những câu hỏi của
+
+731
+01:00:03,460 --> 01:00:05,460
+Cái phần chia sẻ của chị
+
+732
+01:00:05,460 --> 01:00:07,460
+Các bạn tổ chức mình
+
+733
+01:00:07,460 --> 01:00:09,460
+move tới
+
+734
+01:00:09,460 --> 01:00:11,460
+Phần slide
+
+735
+01:00:15,460 --> 01:00:17,460
+Ok, thì nãy giờ mọi người đã được
+
+736
+01:00:17,460 --> 01:00:19,460
+Nghĩa ồ, chừng và thiếu
+
+737
+01:00:19,460 --> 01:00:21,460
+Chắc là
+
+738
+01:00:21,460 --> 01:00:23,460
+Mình xin bài đo chức
+
+739
+01:00:23,460 --> 01:00:25,460
+Chẳng bạn chừng và thiếu
+
+740
+01:00:25,460 --> 01:00:27,460
+Có thêm phần
+
+741
+01:00:27,460 --> 01:00:29,460
+Chào lù với
+
+742
+01:00:29,460 --> 01:00:31,460
+Các vị diễn dã
+
+743
+01:00:31,460 --> 01:00:33,460
+Ok, hello bạn chừng và thiếu
+
+744
+01:00:33,460 --> 01:00:35,460
+Ok, bây giờ
+
+745
+01:00:35,460 --> 01:00:37,460
+Bài đo chức
+
+746
+01:00:37,460 --> 01:00:39,460
+Mình bật mix chừng bài hiếu nhờ
+
+747
+01:00:43,460 --> 01:00:45,460
+Ok, chừng nghe
+
+748
+01:00:45,460 --> 01:00:47,460
+Chừng nghe hiếu bài đo chức
+
+749
+01:00:47,460 --> 01:00:49,460
+Mình
+
+750
+01:00:49,460 --> 01:00:51,460
+Bỏ trả cho
+
+751
+01:00:59,460 --> 01:01:01,460
+Ok, bài lỗi một xíu
+
+752
+01:01:03,460 --> 01:01:05,460
+Ok, tốt
+
+753
+01:01:05,460 --> 01:01:07,460
+Chúng tôi
+
+754
+01:01:07,460 --> 01:01:09,460
+Chúng tôi
+
+755
+01:01:09,460 --> 01:01:11,460
+Bài đo chức
+
+756
+01:01:11,460 --> 01:01:13,460
+Mình có thể
+
+757
+01:01:13,460 --> 01:01:15,460
+Để tìm
+
+758
+01:01:15,460 --> 01:01:17,460
+Mình có thể
+
+759
+01:01:17,460 --> 01:01:19,460
+Để tìm
+
+760
+01:01:19,460 --> 01:01:21,460
+Chúng tôi
+
+761
+01:01:21,460 --> 01:01:23,460
+Để tìm
+
+762
+01:01:23,460 --> 01:01:25,460
+Để tìm
+
+763
+01:01:25,460 --> 01:01:27,460
+Để tìm
+
+764
+01:01:27,460 --> 01:01:29,460
+Để tìm
+
+765
+01:01:29,460 --> 01:01:31,460
+Để tìm
+
+766
+01:01:31,460 --> 01:01:33,460
+Bụng có nhiều ý đương hay
+
+767
+01:01:33,460 --> 01:01:35,460
+Nhưng khi chuyển khai l liberation
+
+768
+01:01:35,460 --> 01:01:37,460
+Thì nó sẽ gặp nhiều quý premier
+
+769
+01:01:37,460 --> 01:01:39,460
+Thì, không biết là
+
+770
+01:01:39,460 --> 01:01:41,460
+Kết anh chị có hãy
+
+771
+01:01:41,460 --> 01:01:43,460
+Chiên sẽ thêm về các lý vấn đề
+
+772
+01:01:43,460 --> 01:01:45,460
+Mà mình dùng AI để mình giải quyết
+
+773
+01:01:45,460 --> 01:01:47,460
+Những nỗi đào
+
+774
+01:01:47,460 --> 01:01:49,460
+Những cốt mắt
+
+775
+01:01:49,460 --> 01:01:51,460
+Khi mình bíu sản phẩm thịt tới
+
+776
+01:01:51,460 --> 01:01:53,460
+And đi gặp các thang và cho đổi
+
+777
+01:01:53,460 --> 01:01:55,460
+Bphen của các thang
+
+778
+01:01:57,460 --> 01:01:59,460
+Ok, phần này
+
+779
+01:01:59,460 --> 01:02:02,980
+Ngày, các em xin phép được mà chị Thy được không?
+
+780
+01:02:02,980 --> 01:02:06,980
+Thì chị Thy bán kiên mỗi người cho bạn một vợ ý
+
+781
+01:02:06,980 --> 01:02:09,220
+cho xin phép mà chị Thy trước ạ.
+
+782
+01:02:11,220 --> 01:02:16,099
+Ờ, ok em. Thì thật ra, nãy chị cũng có share đó là
+
+783
+01:02:16,099 --> 01:02:18,099
+vấn đề thì thực ra là nhiều lắm.
+
+784
+01:02:18,099 --> 01:02:21,220
+Nhưng ở đôi kia mình bị xa đà vào cái vợ giải quyết nó hàng ngày
+
+785
+01:02:21,220 --> 01:02:24,019
+nên mình quên mất nó là một cái vấn đề mình có cái giải quyết được.
+
+786
+01:02:24,019 --> 01:02:26,500
+Thì cái quý trình là về hàng ngày,
+
+787
+01:02:26,500 --> 01:02:28,820
+bản thân chị là một quý trình làm,
+
+788
+01:02:28,820 --> 01:02:31,619
+như là mình cần làm 1 cái tát, không có lạc nhiều
+
+789
+01:02:31,619 --> 01:02:34,260
+và ở mỗi tế tát thì nó cần đạo bạo 1 cái chất lượng.
+
+790
+01:02:34,260 --> 01:02:35,460
+Nó phải tốt.
+
+791
+01:02:35,460 --> 01:02:37,940
+Đến khi mà Rona cho khách hàng,
+
+792
+01:02:37,940 --> 01:02:39,139
+cái hàng sẽ không bị ảnh hưởng
+
+793
+01:02:39,139 --> 01:02:42,659
+và khách hàng phải đạt được cái tị lệ suy giải quyết cho cao nhất
+
+794
+01:02:42,659 --> 01:02:44,659
+về cái này cần chị làm.
+
+795
+01:02:44,659 --> 01:02:48,260
+Thì thật ra chị share cái case của chị thôi
+
+796
+01:02:48,260 --> 01:02:50,900
+là ví dụ nha công tử của quý trình hàng ngày đúng không?
+
+797
+01:02:50,900 --> 01:02:53,139
+Thì bây giờ chị có thể list ra được là 10 công việc
+
+798
+01:02:53,460 --> 01:02:56,659
+vừa data monitoring, vừa làm UI UX,
+
+799
+01:02:56,659 --> 01:03:00,500
+vừa nói chuyện với cả Misinix, với cả là engineer
+
+800
+01:03:00,500 --> 01:03:02,659
+hay nói chuyện với data, tin data để mà
+
+801
+01:03:02,659 --> 01:03:06,179
+vợ là visualize được cái console đó lên.
+
+802
+01:03:06,179 --> 01:03:08,579
+Thì những cái về communication chị sẽ không thể thế.
+
+803
+01:03:08,579 --> 01:03:12,259
+Tại vì AI nó không thể thay thế chị trong vì
+
+804
+01:03:12,259 --> 01:03:14,099
+về là communication nó không có context.
+
+805
+01:03:14,099 --> 01:03:17,219
+Nó không có context là tại sao chị là quick make decision như thế này.
+
+806
+01:03:17,219 --> 01:03:20,179
+Nó không có context là chị cần visualize data lên như thế nào.
+
+807
+01:03:20,500 --> 01:03:23,940
+Nó không có context là sản phẩm này cũng có những cái
+
+808
+01:03:23,940 --> 01:03:26,659
+tính năng gì mà mình có thể truyền thông ra cho user được.
+
+809
+01:03:26,659 --> 01:03:29,379
+Nấy, thì những cái về communication chị sẽ bạo con một bên,
+
+810
+01:03:29,379 --> 01:03:32,099
+chị sẽ chị tự gọi là thay thế những cái công việc mà
+
+811
+01:03:32,099 --> 01:03:36,419
+nó làm tốt hơn với AI thôi, ví dụ nha data.
+
+812
+01:03:36,419 --> 01:03:41,539
+Tại vì chị ngồi vidcode, SQL hay Python gì đến một ngày.
+
+813
+01:03:41,539 --> 01:03:44,259
+Bất một ngày để ra một đồng một cái dashboard,
+
+814
+01:03:44,259 --> 01:03:46,259
+thì bây giờ chị đưa data viết
+
+815
+01:03:46,820 --> 01:03:53,300
+là những cái đầu tiên chị em vào, chị improve.
+
+816
+01:03:53,300 --> 01:03:55,300
+Thứ 2 đó là UI-US sẵn hạn.
+
+817
+01:03:55,300 --> 01:03:59,380
+Bây giờ có những túng AI nó làm UI-US tốt đúng không?
+
+818
+01:03:59,380 --> 01:04:00,620
+Rất là nó vẫn chưa thay thế đâu,
+
+819
+01:04:00,620 --> 01:04:04,260
+tại vì lúc mà chị làm thì chị dùng được thay thế ở cái bước đó là
+
+820
+01:04:04,260 --> 01:04:06,100
+như chị nói I'm breakdown xuống sâu hơn,
+
+821
+01:04:06,100 --> 01:04:10,020
+nó làm UI hàng ngày, bước đầu tiên chị phải làm gì trước.
+
+822
+01:04:10,020 --> 01:04:12,020
+Chị phải xem qua những cái đối tác trước.
+
+823
+01:04:12,020 --> 01:04:13,940
+Sau đó chị sẽ xem qua được là
+
+824
+01:04:14,019 --> 01:04:16,900
+chị sẽ cần làm cái bước gì trong những cái flow này.
+
+825
+01:04:16,900 --> 01:04:19,940
+Sau đó chị sẽ vẽ wireframe là nút này đã đặt đâu,
+
+826
+01:04:19,940 --> 01:04:22,340
+nút kênh đã đặt đâu, user cần thấy thông tin gì.
+
+827
+01:04:22,340 --> 01:04:24,340
+Sau đó thì mới đi đến cái bước cuối cùng là làm đẹp nó.
+
+828
+01:04:24,340 --> 01:04:27,300
+Sau đó mới đến cái bước đó là đưa cho designer,
+
+829
+01:04:27,300 --> 01:04:30,099
+làm lại up-line lại cái bộ design system.
+
+830
+01:04:30,099 --> 01:04:32,099
+Thì nó có phải 5-6 bước đúng không?
+
+831
+01:04:32,099 --> 01:04:34,099
+Thì AI nó sẽ xay thấy được cái bước nào.
+
+832
+01:04:34,099 --> 01:04:36,099
+Đó là cái bước đó là lên wireframe.
+
+833
+01:04:36,099 --> 01:04:37,780
+Theo những cái mà chị mong muốn,
+
+834
+01:04:37,780 --> 01:04:40,099
+lúc đó chị đã tìm hiệu được đối tác làm cái gì thôi.
+
+835
+01:04:40,099 --> 01:04:42,099
+Chị đã tìm hiệu được là
+
+836
+01:04:42,099 --> 01:04:46,420
+cái cái mà flow 5 bước chị đang cần là cái gì rồi.
+
+837
+01:04:46,420 --> 01:04:48,420
+Chị chỉ cần prompt cho AI thôi.
+
+838
+01:04:48,420 --> 01:04:51,299
+Đó là vẽ xa tuần 5 bước này, mỗi bước này hãy cần những cái thông tin gì.
+
+839
+01:04:51,299 --> 01:04:53,860
+Đó là cuối cùng này chị làm những cái bước còn lại.
+
+840
+01:04:53,860 --> 01:04:57,299
+Đó là trao đội với designer, giải thích về cái idea của mình này kia.
+
+841
+01:04:57,299 --> 01:05:00,339
+Thì là cái kết mà chị gửi cho em
+
+842
+01:05:00,339 --> 01:05:02,579
+để mà em có thể tìm cái vấn đề mà em sẽ quyết.
+
+843
+01:05:04,179 --> 01:05:06,659
+Em cảm vận chị Thi.
+
+844
+01:05:06,739 --> 01:05:11,619
+Không biết là phần giả lời của chị Thi có giải đáp được thất mắc của yếu dừa.
+
+845
+01:05:11,619 --> 01:05:12,420
+Dạ.
+
+846
+01:05:12,420 --> 01:05:14,420
+Nói chút chế xé thật luôn.
+
+847
+01:05:14,420 --> 01:05:19,219
+Hình chỉ là trước giờ là đa dấu là em tự handle full start.
+
+848
+01:05:19,219 --> 01:05:24,819
+Cái dự gán đến quan đến tài về lĩnh vực nông hiệp công hiệp cao.
+
+849
+01:05:24,819 --> 01:05:28,899
+Em đang là kỹ sư điện tờ viên thông.
+
+850
+01:05:28,899 --> 01:05:32,579
+Thì nó sẽ đến quan về hạt quen và shop quen.
+
+851
+01:05:33,539 --> 01:05:39,940
+Trước giờ em cũng tìm kiếm đồng đội nhiều nhưng chưa có đồng đội phù hợp.
+
+852
+01:05:39,940 --> 01:05:47,139
+Đến lấy cuộc thi hát tho, em cũng muốn tìm tiệm để chiến đấu tiếp.
+
+853
+01:05:48,659 --> 01:05:50,500
+Ok, Hiếu.
+
+854
+01:05:50,500 --> 01:05:57,299
+Bạn nào mình có muốn quan câm và cho team cùng với Hiếu thì mình có thể contact Hiếu.
+
+855
+01:05:57,300 --> 01:06:05,300
+Hiếu có thể mình đăng một ngày đăng trên community sau buổi hôm nay.
+
+856
+01:06:05,300 --> 01:06:08,260
+Để các bạn có thể liên lạc được với Hiếu.
+
+857
+01:06:08,260 --> 01:06:10,260
+Ok, cảm ơn Hiếu.
+
+858
+01:06:10,260 --> 01:06:13,700
+Để em sắp xếp tại vì em ở trong Sài Gòn.
+
+859
+01:06:13,700 --> 01:06:19,300
+Nếu mà không gạt lịch thì em sẽ bay ra Hà Nội để tham gia cùng với mọi người.
+
+860
+01:06:19,300 --> 01:06:21,300
+Ok, ok.
+
+861
+01:06:21,300 --> 01:06:25,300
+Ok, rất là mong được gặp Hiếu ở buổi đi đây ở ngoài Hà Nội nha.
+
+862
+01:06:25,300 --> 01:06:30,260
+Và mình cũng có một chương trình hỗ trợ chi phí cho những bạn ở sài gòn đó Hiếu.
+
+863
+01:06:30,260 --> 01:06:33,300
+Hiếu có thể mình tìm tiệm là mình so.
+
+864
+01:06:33,300 --> 01:06:35,300
+Ok, cảm ơn Hiếu.
+
+865
+01:06:35,300 --> 01:06:40,260
+Hiện tại thì mình thấy có nhiều câu hỏi chắc là mỗi anh chị dĩnh giả mình chạy đáp một câu.
+
+866
+01:06:40,260 --> 01:06:42,260
+Chắc là em mời bạn ở đây.
+
+867
+01:06:42,260 --> 01:06:48,260
+Nói xin lỗi cho mình hỏi tiếp liễn giả bảo thi một câu được không ạ?
+
+868
+01:06:48,260 --> 01:06:54,260
+Chắc là trên thực tế ở công ty bạn hiện tại thì sử dụng công cụ AI gì.
+
+869
+01:06:54,260 --> 01:06:58,260
+Để dự lý các quý vị thực tế.
+
+870
+01:06:58,260 --> 01:07:00,260
+Em chào chị ạ.
+
+871
+01:07:00,260 --> 01:07:06,260
+Thực tế thì bạn thân em thì chắc là dùng đến 3-4 chô chứ không phải là chị giới hạn ở một chô.
+
+872
+01:07:06,260 --> 01:07:08,260
+Tại vì mỗi cái nó có một cái điện bệnh khác nhau.
+
+873
+01:07:08,260 --> 01:07:18,260
+Ví dụ như hiện tại thì em sẽ dùng cloth để mà gọi là brainstorm, logical thinking phận biện cho em hàng ngày.
+
+874
+01:07:18,260 --> 01:07:21,260
+Vì em thấy nó kết kết phận biện của nó khá là tốt.
+
+875
+01:07:21,260 --> 01:07:23,260
+Và cloth-din nữa.
+
+876
+01:07:23,260 --> 01:07:26,260
+Hoặc là chimina thì em sẽ dùng đến vik-content.
+
+877
+01:07:26,260 --> 01:07:30,260
+Còn chắc gbt thì em sẽ dùng đến generate như thế này.
+
+878
+01:07:30,260 --> 01:07:32,260
+Một xí tư là mỗi cái nó có một cái đặc điểm khác nhau.
+
+879
+01:07:32,260 --> 01:07:34,260
+Kể cả trong cloth thì em cũng sẽ dùng những tính năng khác nhau.
+
+880
+01:07:34,260 --> 01:07:38,260
+Ví dụ cloth thì nó sẽ có những tính năng như là project để mà lưu với ngữ phảnh.
+
+881
+01:07:38,260 --> 01:07:41,260
+Nó có tính năng là cloth để mà cloth-din,
+
+882
+01:07:41,260 --> 01:07:43,260
+mau về phần là việc quốc lâu hàng ngày.
+
+883
+01:07:43,260 --> 01:07:45,260
+Nó có tính năng design,
+
+884
+01:07:45,260 --> 01:07:48,260
+thì nó sẽ tùy vào điện mệnh của từng thu.
+
+885
+01:07:48,260 --> 01:07:51,260
+Nhưng mà đúng là nó sẽ hơi,
+
+886
+01:07:51,260 --> 01:07:54,260
+gọi là em cũng sẽ hiểu cái vấn đề về chi phí của mọi người đang gặp.
+
+887
+01:07:54,260 --> 01:08:02,260
+Vì bây giờ cái mặt là so free với cả là thu pro thì nó sẽ chênh lịch nhau khá lớn luôn ạ.
+
+888
+01:08:02,260 --> 01:08:05,260
+Vì nên là em sẽ kiếm cách đó là,
+
+889
+01:08:05,260 --> 01:08:07,260
+bầu tiên em sẽ vẫn sử dụng bạn free trước,
+
+890
+01:08:07,260 --> 01:08:09,260
+tự nhiên mình có thể tối ưu như thế nào.
+
+891
+01:08:09,260 --> 01:08:12,260
+Vì sau đó mình nghĩ mình có thể làm được nhiều việc nhất về tệ tru nào,
+
+892
+01:08:12,260 --> 01:08:14,260
+thì mình phải đi chuyện dịch sang cái tương mỏ luôn,
+
+893
+01:08:14,260 --> 01:08:16,260
+để mà chị cần tối chi phí cho một tru thôi.
+
+894
+01:08:16,260 --> 01:08:18,260
+Thì đó hơi kết em làm.
+
+895
+01:08:18,260 --> 01:08:19,260
+Vâng.
+
+896
+01:08:19,260 --> 01:08:21,260
+Nhưng mình hỏi thêm một câu nữa là,
+
+897
+01:08:21,260 --> 01:08:23,260
+còn vấn đề bão mật thì như thế nào?
+
+898
+01:08:23,260 --> 01:08:28,260
+Khi vừa bạn sử dụng những câu hỏi trong công ty của bạn
+
+899
+01:08:28,260 --> 01:08:32,260
+mà bạn sử dụng những khúc tuân đó thì bạn làm sao để bão mật?
+
+900
+01:08:32,260 --> 01:08:37,260
+Bạn thực ra nó tùy vào cái tâm text sụ từng công ty.
+
+901
+01:08:37,260 --> 01:08:41,260
+Ví dụ nếu mà cái tru đó chỉ chạy ở local,
+
+902
+01:08:41,260 --> 01:08:44,260
+trên máy thôi thì nó sẽ không bị rõ rị data ra ngoài.
+
+903
+01:08:44,260 --> 01:08:47,260
+Ví dụ như em, khi mà đi cốt đinh chẳng hạn,
+
+904
+01:08:47,260 --> 01:08:49,260
+em sẽ connect với cái bộ,
+
+905
+01:08:49,260 --> 01:08:51,260
+gọi là knowledge lưu trên máy,
+
+906
+01:08:51,260 --> 01:08:55,260
+và em chạy một cái gọi là anti-gravity của Google,
+
+907
+01:08:55,260 --> 01:08:57,260
+thì nó sẽ không bị rõ rị ra ngoài.
+
+908
+01:08:57,260 --> 01:09:01,260
+Thì nó sẽ vẫn tùy vào cái chase phụ từng công ty nữa.
+
+909
+01:09:01,260 --> 01:09:04,260
+Thực ra cái này em không tiện nữa sẽ ai.
+
+910
+01:09:04,260 --> 01:09:08,260
+Nên là em nghĩ là chỉ có thể gọi là
+
+911
+01:09:08,260 --> 01:09:11,260
+để mà đảm bạo đối với vấn đề bão mật thì có những tiêu chuẩn chung.
+
+912
+01:09:11,260 --> 01:09:13,260
+Mình đảm bạo đến tiêu chuẩn chung của nó trước,
+
+913
+01:09:13,260 --> 01:09:16,260
+thì sau đó hãy tiêm đến việc là custom ma cho từng máy,
+
+914
+01:09:16,260 --> 01:09:18,260
+cái hữu cạnh của công ty như thế nào.
+
+915
+01:09:20,260 --> 01:09:22,260
+Cám ơn bà.
+
+916
+01:09:22,260 --> 01:09:24,260
+Cảm ơn chị.
+
+917
+01:09:24,260 --> 01:09:25,260
+Cảm ơn chị.
+
+918
+01:09:25,260 --> 01:09:27,260
+Cảm ơn chị thêm. Cảm ơn các bạn hỏi.
+
+919
+01:09:27,260 --> 01:09:30,260
+Văn thức chức mình sẽ không có đổ bổ thời gian,
+
+920
+01:09:30,260 --> 01:09:33,260
+nhưng mà em xin phép bài tiếp bạn ít thôi.
+
+921
+01:09:33,260 --> 01:09:35,260
+Thấy bạn vô tay đã giờ,
+
+922
+01:09:35,260 --> 01:09:38,260
+chắc là mình hỏi, hỏi, hỏi nhanh nhá.
+
+923
+01:09:38,260 --> 01:09:41,260
+Và mình sẽ có phần kia này phía sau.
+
+924
+01:09:41,260 --> 01:09:43,260
+Chắc là các bạn có thể phá hỏi gì mình sẽ đặt.
+
+925
+01:09:43,260 --> 01:09:45,260
+Cảm ơn các thầy cô ban tổ chức.
+
+926
+01:09:45,260 --> 01:09:47,260
+Em xin 2 phút ạ.
+
+927
+01:09:47,260 --> 01:09:49,260
+Em có 2 cô muốn hỏi.
+
+928
+01:09:49,260 --> 01:09:51,260
+Vừa lấy trên mặt hình thoáng qua,
+
+929
+01:09:51,260 --> 01:09:53,260
+em có thấy có 2 cái vấn đề problem ấy.
+
+930
+01:09:53,260 --> 01:09:55,260
+Thì em hiểu như thế này có đúng không ạ?
+
+931
+01:09:55,260 --> 01:09:58,260
+Và từ cái vấn đề đó thì em liên quan đến việc
+
+932
+01:09:58,260 --> 01:10:00,260
+mà em hỏi tiếp theo trong cuộc thi.
+
+933
+01:10:00,260 --> 01:10:03,260
+Vấn đề thứ nhất là em thấy cái bài toán 1,
+
+934
+01:10:03,260 --> 01:10:05,260
+vấn problem 1 thì nó nói về cái quản
+
+935
+01:10:05,260 --> 01:10:07,260
+ní nội trình học tập tại Trung Tâm ABC.
+
+936
+01:10:07,260 --> 01:10:09,260
+Cái vấn đề của nó đây em thấy đó là
+
+937
+01:10:09,260 --> 01:10:11,260
+thiếu với sự giám sát, thời gian thực,
+
+938
+01:10:11,260 --> 01:10:13,260
+re-tam monitoring.
+
+939
+01:10:13,260 --> 01:10:15,260
+Thế thì việc phân tích dữ liệu ở đây
+
+940
+01:10:15,260 --> 01:10:18,260
+với 1.200 học viên với 8 cơ sở đấy.
+
+941
+01:10:18,260 --> 01:10:20,260
+Lối liên quan hình trình độ mục tiêu khác nhau
+
+942
+01:10:20,260 --> 01:10:22,260
+thì em có 1 số hướng giải quyết thế này,
+
+943
+01:10:22,260 --> 01:10:24,260
+thì có đúng là cái cách hiểu của em hay không?
+
+944
+01:10:24,260 --> 01:10:26,260
+Một nãy...
+
+945
+01:10:26,260 --> 01:10:28,260
+Em xin phép chị, tại tiền mình sẽ có phần practice.
+
+946
+01:10:28,260 --> 01:10:31,260
+Mình sẽ ngồi phân tích cái vấn đề
+
+947
+01:10:31,260 --> 01:10:34,260
+và mình có thể phân tích cho là cái
+
+948
+01:10:34,260 --> 01:10:36,260
+trẻ pháp của mình như thế nào.
+
+949
+01:10:36,260 --> 01:10:38,260
+Thì mình có thể...
+
+950
+01:10:38,260 --> 01:10:41,260
+Em sẽ dành riêng cho phần để chị có thể chia sẻ cái cách
+
+951
+01:10:41,260 --> 01:10:43,260
+mà chị hiểu và cái trẻ pháp của chị
+
+952
+01:10:43,260 --> 01:10:45,260
+ở cái phần sau để mình practice.
+
+953
+01:10:45,260 --> 01:10:48,260
+Vậy thì em xin hỏi câu hỏi thứ 2 ạ.
+
+954
+01:10:48,260 --> 01:10:51,260
+Vì vừa rồi em thấy 2 cái bài toán
+
+955
+01:10:51,260 --> 01:10:53,260
+và rồi đấy nó liên quan đến cái
+
+956
+01:10:53,260 --> 01:10:55,260
+chuyển đổi từ ra quyết định dựa trên cảm tính
+
+957
+01:10:55,260 --> 01:10:57,260
+và chuyển sang cái quyết định dựa trên cơ sở dứ liệu
+
+958
+01:10:57,260 --> 01:10:59,260
+thì em là một giáo viên.
+
+959
+01:10:59,260 --> 01:11:02,260
+Tuy nhiên là em học được rất là ít về công nghệ thôi.
+
+960
+01:11:02,260 --> 01:11:06,260
+Nhưng mà em thấy rằng nếu như tham gia của thi tới này
+
+961
+01:11:06,260 --> 01:11:09,260
+mà em chỉ có 1 vốn rất nhỏ,
+
+962
+01:11:09,260 --> 01:11:11,260
+đó là cái liềm đam mê, sự tự học,
+
+963
+01:11:11,260 --> 01:11:13,260
+sự quyết tâm, lỗ lực
+
+964
+01:11:13,260 --> 01:11:15,260
+và cũng mong muốn chia sẻ cái gì
+
+965
+01:11:15,260 --> 01:11:18,260
+mà mình đã làm được với bạn bè.
+
+966
+01:11:18,260 --> 01:11:22,260
+Thì nếu như em không biết về code nhiều lắm
+
+967
+01:11:22,260 --> 01:11:25,260
+nhưng mà em cũng có thể vít code dựa trên công nghệ AI
+
+968
+01:11:25,260 --> 01:11:27,260
+để tạo ra những sản phẩm học tập,
+
+969
+01:11:27,260 --> 01:11:30,260
+thì liệu rằng em có thể tìm được đồng đội
+
+970
+01:11:30,260 --> 01:11:33,260
+hoặc là tham gia vào đồng đội nào
+
+971
+01:11:33,260 --> 01:11:36,260
+ở đâu tìm nào được hay không ạ?
+
+972
+01:11:36,260 --> 01:11:42,260
+Chắc em chả lời xưa là cái cuộc thi mật
+
+973
+01:11:42,260 --> 01:11:45,260
+là bệnh óc bệnh cho tất cả bọn người
+
+974
+01:11:45,260 --> 01:11:50,260
+và bệnh hồi nãy không xấu và ngạc đói là bệnh đáng tìm tiêm kìa.
+
+975
+01:11:50,260 --> 01:11:53,260
+Ok, thì hôm nay em nghĩ là những phần
+
+976
+01:11:53,260 --> 01:11:55,260
+lát nữa mình sẽ breakdown room ra
+
+977
+01:11:55,260 --> 01:11:59,260
+thì chị cũng có thể làm quen với những đạn trong team
+
+978
+01:11:59,260 --> 01:12:01,260
+lát nữa mà được sai vào tim chị
+
+979
+01:12:01,260 --> 01:12:03,260
+để mình xem coi là
+
+980
+01:12:03,260 --> 01:12:06,260
+mình có tìm được những đồng đội nào không
+
+981
+01:12:06,260 --> 01:12:09,260
+hoặc là chị có thể đăng những cái bài đăng trên community.
+
+982
+01:12:09,260 --> 01:12:12,260
+Chương trình là nó là view link cho tất cả mọi người
+
+983
+01:12:12,260 --> 01:12:14,260
+từ những đồ man khác nhau và em thấy trên community.
+
+984
+01:12:14,260 --> 01:12:18,260
+Cũng rất là đa dạng những cái các bạn thí sinh,
+
+985
+01:12:18,260 --> 01:12:20,260
+chị thí sinh đến từ rất là nhiều cái lĩnh và khác nhau.
+
+986
+01:12:20,260 --> 01:12:22,260
+Cũng đó là một cái điều rất là thú vị của người ta.
+
+987
+01:12:22,260 --> 01:12:24,260
+Cho nên hôm sau hỏi cho tìm tiêm rất là nhiều,
+
+988
+01:12:24,260 --> 01:12:26,260
+chị cứ yên con cho chị.
+
+989
+01:12:26,260 --> 01:12:28,260
+Vâng, xin cảm ơn thầy ạ.
+
+990
+01:12:28,260 --> 01:12:30,260
+Ok, cảm ơn.
+
+991
+01:12:30,260 --> 01:12:34,260
+Ok, chắc là mình sẽ move nhanh qua tới phần practice nhá.
+
+992
+01:12:37,260 --> 01:12:43,260
+Ok, thì mình đã được các hai vị diễn dã
+
+993
+01:12:43,260 --> 01:12:46,260
+đã chia sẻ những cái cách thức mà mình có thể phân tích
+
+994
+01:12:46,260 --> 01:12:49,260
+một cái vấn đề và cái tư duy về product mình,
+
+995
+01:12:49,260 --> 01:12:52,260
+cái chiến lược mình sẽ đi làm product như thế nào.
+
+996
+01:12:52,260 --> 01:12:57,260
+Thì bây giờ là phần mà mọi người sẽ dùng những kiến thức nghĩ giờ
+
+997
+01:12:57,260 --> 01:13:00,260
+mà mọi người được thông học để mình practice luôn, đúng không?
+
+998
+01:13:00,260 --> 01:13:06,260
+Bây giờ mình sẽ có loài cái đi tập để mọi người có thể practice.
+
+999
+01:13:06,260 --> 01:13:10,260
+Cái bài thứ nhất là sẽ về một cái trung tâm tiên ANBC
+
+1000
+01:13:10,260 --> 01:13:12,260
+có khoảng 1.000 ngay trong học viên đang theo học
+
+1001
+01:13:12,260 --> 01:13:14,260
+tại cám cận sở khác nhau.
+
+1002
+01:13:14,260 --> 01:13:16,260
+Mỗi học viên sẽ có một lộ trình học viên,
+
+1003
+01:13:16,260 --> 01:13:20,260
+bao gồm những kiếu tối như là trình lộ, học tiêu, lệnh phòng, tháng nhau.
+
+1004
+01:13:20,260 --> 01:13:25,260
+Nhưng mà giáo viên thì chỉ cánh giá cái tiếng mộ qua cái bài kiểm trau cuối khóa
+
+1005
+01:13:25,260 --> 01:13:29,260
+cho nên là mình sẽ không có biết từ các học viên nào đang theo kịp
+
+1006
+01:13:29,260 --> 01:13:33,260
+hoặc là ai đang bị tuộc lại ở cái khúc mà giữa khóa
+
+1007
+01:13:33,260 --> 01:13:38,260
+để mà mình có thể đưa ra những cái sự can thiệp kịp thời cho các bạn.
+
+1008
+01:13:38,260 --> 01:13:41,260
+Thì mọi người đó là cái vấn đề thứ nhất.
+
+1009
+01:13:41,260 --> 01:13:44,260
+OK, cái vấn đề thứ 2 là một cái hợp tác xã,
+
+1010
+01:13:44,260 --> 01:13:48,260
+đông sản ở Tây Nguyên có 150 hội dân trong cà phê.
+
+1011
+01:13:48,260 --> 01:13:52,260
+Mỗi họ tự quyết định thời điểm thu hành và bán hàng riêng lạc.
+
+1012
+01:13:52,260 --> 01:13:56,260
+Nhưng mà vì không có chung tinh chung về cái giá thị trường
+
+1013
+01:13:56,260 --> 01:13:59,260
+hay là cái chất lượng bầu vụ theo cái thời diện thật
+
+1014
+01:13:59,260 --> 01:14:03,260
+cho nên là nhiều họ phải đáng giá thấp hơn thị trường
+
+1015
+01:14:03,260 --> 01:14:09,260
+10-15% hoặc là thu hoặc sai cái thời điểm làm giảm cái chất lượng của hạt.
+
+1016
+01:14:09,260 --> 01:14:15,260
+Thì đó là 2 cái vấn đề mà mọi người sẽ tự lựa chọn.
+
+1017
+01:14:15,260 --> 01:14:22,260
+Bây giờ, các tổ chức sẽ chia ra các nhóm để cho mọi người làm việc với nhau
+
+1018
+01:14:22,260 --> 01:14:24,260
+để mà giải quyết 2 cái vấn đề này,
+
+1019
+01:14:24,260 --> 01:14:27,260
+Wailing Miro.
+
+1020
+01:14:27,260 --> 01:14:32,260
+OK, chắc là nhờ chương trình gửi cái linh Miro cho các bạn luôn nha.
+
+1021
+01:14:32,260 --> 01:14:36,260
+Thì mình sẽ break down cái rung rung này của mình thành bộ tim 6 ngạc
+
+1022
+01:14:36,260 --> 01:14:41,260
+và mọi người sẽ phải đi discuss với nhau để mà đưa ra được 4 cái vấn đề.
+
+1023
+01:14:41,260 --> 01:14:46,260
+Ngay tổ chức mình show dùm em cái linh Miro để em thương dẫn cho mọi người loài.
+
+1024
+01:14:57,260 --> 01:15:03,260
+OK, 2 cái topic đó mọi người có, sơn không ạ?
+
+1025
+01:15:03,260 --> 01:15:08,260
+OK, như mọi người thấy ở đây thì chắc cũng có nhiều bạn vào cái linh Miro rồi.
+
+1026
+01:15:08,260 --> 01:15:13,260
+Thì mình sẽ làm cho cái nhóm của mình, ví dụ như là mình chia vào nhóm 1,
+
+1027
+01:15:13,260 --> 01:15:16,260
+mình làm ở trong cái bảng của cái nhóm 1.
+
+1028
+01:15:16,260 --> 01:15:20,260
+Và như mọi người thấy mình sẽ có 4 cái sticker ở đây,
+
+1029
+01:15:20,260 --> 01:15:26,260
+là 4 cái mà các bạn phải đi phân tích từ cái đề bài mà các bạn lựa chọn.
+
+1030
+01:15:26,260 --> 01:15:32,260
+Thứ nhất là các bạn phải phân tích cái vấn đề cốt lỏ cái tổ chức mệ toán
+
+1031
+01:15:32,260 --> 01:15:36,260
+được đều ra là gì? Đâu là vấn đề cốt lỏi của nó.
+
+1032
+01:15:36,260 --> 01:15:44,260
+Thứ 2 là các bạn phải đều ra được cái solution cho cái vấn đề đấy.
+
+1033
+01:15:44,260 --> 01:15:50,260
+Và cái execution là các bạn sẽ thực thi cái dễ pháp của các bạn
+
+1034
+01:15:50,260 --> 01:15:52,260
+trong thực tế như thế nào.
+
+1035
+01:15:52,260 --> 01:15:58,260
+Và cuối cùng thì các bạn phải thuyết phục được 2 vị sticker của chúng ta
+
+1036
+01:15:58,260 --> 01:16:02,260
+và là cái solution của các bạn sẽ đem lại value như thế nào
+
+1037
+01:16:02,260 --> 01:16:05,260
+cho cái bài toán được đều.
+
+1038
+01:16:05,260 --> 01:16:10,260
+Ok, không biết mọi người đã clear về cái cách thức mình sẽ làm phân tích chưa.
+
+1039
+01:16:10,260 --> 01:16:14,260
+Thì bắt đầu mình sẽ track down room 1 các random
+
+1040
+01:16:14,260 --> 01:16:17,260
+và mọi người cũng có thể tận dụng cái tôn làm việc nhóm này
+
+1041
+01:16:17,260 --> 01:16:19,260
+để mình có thể các bạn chứ có team,
+
+1042
+01:16:19,260 --> 01:16:26,260
+mình có thể tìm team ở trong những cái practice session như thế này luôn nhé.
+
+1043
+01:16:26,260 --> 01:16:29,260
+Mọi người sẽ pick the sticker note,
+
+1044
+01:16:29,260 --> 01:16:32,260
+mọi người kéo vào trong phần nhóm của mình nha.
+
+1045
+01:16:32,260 --> 01:16:35,260
+Ok, chắc là mình chưa có team cho nên mọi người tờ tờ mọi người kéo vào.
+
+1046
+01:16:35,260 --> 01:16:36,260
+Mình chưa có team cụ thể,
+
+1047
+01:16:36,260 --> 01:16:38,260
+cho nên là mọi người cứ bình tĩnh,
+
+1048
+01:16:38,260 --> 01:16:42,260
+mình sẽ chia team và mọi người sẽ làm đúng trên phương vật team của mình nha.
+
+1049
+01:16:42,260 --> 01:16:45,260
+Ok, vậy chắc em xin phép được mời ban tối chức.
+
+1050
+01:16:45,260 --> 01:16:55,260
+Và có 1 note nữa là mọi người sẽ có khoảng 20 phút để mọi người
+
+1051
+01:16:55,260 --> 01:16:57,260
+brainstorm mình.
+
+1052
+01:16:57,260 --> 01:17:06,260
+Ok, và sau đó thì mình sẽ có 5 phút để mình trình vầy cho 2 vị speaker
+
+1053
+01:17:06,260 --> 01:17:10,260
+để hỗ trợ sửa feedback cho những cái idea của mọi người.
+
+1054
+01:17:10,260 --> 01:17:13,260
+Chứ mình chỉ có 5 phút để biết xin thôi nha.
+
+1055
+01:17:13,260 --> 01:17:16,260
+Rồi, ông biết là có mọi người nào.
+
+1056
+01:17:16,260 --> 01:17:23,260
+Ok, các bạn mình đang chói ở Facebook thì mình nhanh chóng.
+
+1057
+01:17:23,260 --> 01:17:30,260
+Mình chói vào Zoom tại vì phim live stream trên Facebook mình sẽ end tại đây.
+
+1058
+01:17:30,260 --> 01:17:34,260
+Rất là cảm ơn các bạn trên Facebook mình đã tham dự và mình nhanh chóng
+
+1059
+01:17:34,260 --> 01:17:37,260
+mình move qua Zoom để mình cho cho cái practice nha.
+
+1060
+01:17:37,260 --> 01:17:39,260
+Ok, rất là đông các bạn,
+
+1061
+01:17:39,260 --> 01:17:41,260
+mấy bạn nhau mirror rồi, mirror board.
+
+1062
+01:17:41,260 --> 01:17:44,260
+Ok, trong 20 phút có được cho đổi.
+
+1063
+01:17:44,260 --> 01:17:47,260
+Mình sẽ có những speaker và những cái phợ,
+
+1064
+01:17:47,260 --> 01:17:50,260
+những cái anh chị board writer để vào những cái nhóm để hỗ trợ mọi người nha.
+
+1065
+01:17:54,260 --> 01:17:57,260
+Ok, chắc là em sẽ vết nhờ các tổ chức mình,
+
+1066
+01:17:57,260 --> 01:17:59,260
+chim mirror board cho các loại bắt đầu làm việc.
+
+1067
+01:17:59,260 --> 01:18:05,260
+Và chúc các ngàn lý mình sẽ dành được giải thưởng của chương trình nha.
+
+1068
+01:18:05,260 --> 01:18:10,260
+Những loại nào mà xong phong mình review và được ánh giá cao
+
+1069
+01:18:10,260 --> 01:18:11,260
+tự hai chị speaker,
+
+1070
+01:18:11,260 --> 01:18:13,260
+mình sẽ dành được rất nhiều thải thưởng.
+
+1071
+01:18:13,260 --> 01:18:16,260
+Chứ nên là nếu các loại mình hoàn thành tốt cái bài tập này
+
+1072
+01:18:16,260 --> 01:18:20,260
+như là một phần để mình khỏi động cho những cái bài toán
+
+1073
+01:18:20,260 --> 01:18:23,260
+mình sẽ gặp vào trong ngày đi đây.
+
+1074
+01:18:23,260 --> 01:18:26,260
+Ok, bạn đã được chim mirror rồi.
+

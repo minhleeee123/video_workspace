@@ -1,0 +1,7968 @@
+1
+00:00:00,000 --> 00:00:04,919
+Bạn tuổi trước xin được chào mừng tất cả các bạn đã đến với chội workshop
+
+2
+00:00:04,919 --> 00:00:06,719
+và lần này là workshop lần thứ 4,
+
+3
+00:00:06,719 --> 00:00:10,880
+một cột móc vua cùng quan trọng của hành trình phát triển sản phẩm AI của chúng ta.
+
+4
+00:00:10,880 --> 00:00:16,120
+Các bạn có thể cho một số íc ảnh lên trên để bùng nổi hức buổi tối ngày hôm nay được không ạ?
+
+5
+00:00:17,320 --> 00:00:18,879
+Wow, rất là nhiều rồi!
+
+6
+00:00:19,280 --> 00:00:22,039
+Và trước khi mà chương trình bắt đầu,
+
+7
+00:00:22,039 --> 00:00:26,560
+thì Hà Phương rất là vui khi mà được đồng hành cùng với buổi tối ngày hôm nay.
+
+8
+00:00:26,559 --> 00:00:30,479
+Và mình xin phép là mời thức các bạn cả diễn dã này.
+
+9
+00:00:30,479 --> 00:00:34,960
+Và bán tổ chức cũng như các bạn tham gia hơn 80 bạn.
+
+10
+00:00:34,960 --> 00:00:39,039
+Chúng ta sẽ bật cam lên và thay background để đội mũi của media
+
+11
+00:00:39,039 --> 00:00:41,920
+có thể sẵn sàng chụp một vứ ảnh nhá, mọi người nhá!
+
+12
+00:00:45,200 --> 00:00:46,200
+Ok!
+
+13
+00:00:49,920 --> 00:00:51,200
+Ờ, mọi người ơi!
+
+14
+00:00:51,200 --> 00:00:57,280
+Mọi người cũng đừng quên rằng là ở trong khung chát,
+
+15
+00:00:57,280 --> 00:01:00,920
+thì bán tổ chức cũng đã gửi cho các bạn là
+
+16
+00:01:00,920 --> 00:01:05,920
+Linh tham gia, cộng đồng community, cũng như là Linh fanpage.
+
+17
+00:01:05,920 --> 00:01:09,439
+Thì các bạn hãy tham gia vào community, cũng như là
+
+18
+00:01:09,439 --> 00:01:12,640
+đang kỳ theo dõi fanpage để chúng mình có thể
+
+19
+00:01:12,640 --> 00:01:16,040
+đừng có bỏ lỡ bất cứ một điều gì nhá của chương trình.
+
+20
+00:01:17,240 --> 00:01:18,079
+Ok!
+
+21
+00:01:18,079 --> 00:01:20,640
+Và thưa các bạn!
+
+22
+00:01:21,200 --> 00:01:23,200
+Chúng ta sẽ cùng trước khi bắt đầu vào chương trình,
+
+23
+00:01:23,200 --> 00:01:26,359
+thì chúng ta sẽ cùng nhau nhìn lại chặn đường vừa rồi.
+
+24
+00:01:26,359 --> 00:01:29,879
+Thì chúng mình cũng đã đi qua 3 cái trạm kiến thức vô cùng là
+
+25
+00:01:29,879 --> 00:01:32,600
+đặc biệt cũng như là tuyệt vời của chương trình của chúng ta.
+
+26
+00:01:32,600 --> 00:01:35,719
+Tại gô shop đầu tiên, thì chúng mình cũng đã biết cách
+
+27
+00:01:35,719 --> 00:01:40,680
+để có thể ưm mầm những ý thưởng sơ khai thành thiết kế sản phẩm của AI.
+
+28
+00:01:40,680 --> 00:01:44,400
+Để gô shop thứ 2, thì các bạn đã được trang bị thêm
+
+29
+00:01:44,400 --> 00:01:48,960
+những cái kiến thức cũng như là chiến lược và cách thuyết phục người dùng rồi.
+
+30
+00:01:49,000 --> 00:01:51,599
+Và gần đây nhất là gô shop thứ 3,
+
+31
+00:01:51,599 --> 00:01:54,719
+thì chúng ta cũng đã biết biết biết những ý tưởng đó
+
+32
+00:01:54,719 --> 00:01:58,879
+để trở thành một cái prototype trạch rất là xịn do rồi, đúng không nào?
+
+33
+00:01:58,879 --> 00:02:03,719
+Nhưng mà một cái prototype mà trạch được trên loc hos
+
+34
+00:02:03,719 --> 00:02:06,560
+vẫn chưa được coi là một cái sản phẩm thực thụ đâu.
+
+35
+00:02:06,560 --> 00:02:10,359
+Và đó cũng chính là lý do mà chúng ta có buổi gô shop thứ 4 lần này.
+
+36
+00:02:10,359 --> 00:02:12,959
+Đó có má tên là Ship to Production.
+
+37
+00:02:12,959 --> 00:02:14,599
+Chắc là cái này các bạn cũng đã biết
+
+38
+00:02:14,599 --> 00:02:17,680
+ở trong những cái email mà chúng mình gửi rồi, đúng không nào?
+
+39
+00:02:17,680 --> 00:02:22,120
+Và bộ hóng hóng hóng hôm nay thì chắc chắn rằng là sẽ giúp cho các bạn
+
+40
+00:02:22,120 --> 00:02:25,280
+có một cái 2-zooi đưa cái sản phẩm ra thị trường thực tế
+
+41
+00:02:25,280 --> 00:02:31,120
+với diễn dạc đến từ FBT AI Factory và AI for Vietnam.
+
+42
+00:02:31,120 --> 00:02:33,280
+Đây cũng là một cái yêu cầu bắt buộc
+
+43
+00:02:33,280 --> 00:02:37,159
+đối với tất cả các đội thi mà muốn lục sản phẩm trong cuộc thi lần này.
+
+44
+00:02:37,159 --> 00:02:41,920
+Và khi mà các bạn vượt qua và cũng như là các bạn hiểu rõ
+
+45
+00:02:41,920 --> 00:02:45,200
+về những cái định nghĩa cũng như là những cái chia sẻ của diễn dạc
+
+46
+00:02:45,199 --> 00:02:47,879
+trong buổi ngày hôm nay thì chúng ta mới có đủ hành trang
+
+47
+00:02:47,879 --> 00:02:52,759
+để bắt đầu cho 2 quốc shop cuối cùng vào buổi tuần thấp tới.
+
+48
+00:02:52,759 --> 00:02:56,679
+Và chúng ta không để trở lâu hơn nữa thì ngày hôm nay chúng ta sẽ cùng
+
+49
+00:02:56,679 --> 00:03:00,319
+vỗ tay qua mặt đình thật là lớn để chào đón anh Dương Quang Tiến
+
+50
+00:03:00,319 --> 00:03:03,379
+đến từ FBT AI Factory và sẽ bắt đầu
+
+51
+00:03:03,379 --> 00:03:05,039
+phần chia sẻ của chúng ta ngày hôm nay.
+
+52
+00:03:05,039 --> 00:03:08,879
+Bây giờ thì xin được chuyển lời lại cho anh Tiến.
+
+53
+00:03:08,879 --> 00:03:11,120
+Chắc là cái workshop 4 này
+
+54
+00:03:11,120 --> 00:03:14,239
+thì mọi người sẽ quan tâm đến phần deployment
+
+55
+00:03:14,640 --> 00:03:18,000
+và deployment thì ở đây là deployment sản phẩm của mọi người.
+
+56
+00:03:18,000 --> 00:03:20,159
+Thì chúng mình là một bên
+
+57
+00:03:20,159 --> 00:03:22,200
+hương cấp về hạ tầng.
+
+58
+00:03:22,200 --> 00:03:23,200
+Đói đơn giản là như vậy.
+
+59
+00:03:23,200 --> 00:03:25,719
+Có nghĩa là hạ tầng ở đây là cụ thể là hạ tầng cloud
+
+60
+00:03:25,719 --> 00:03:29,280
+và sau vâng một chút đi là hạ tầng GPU cloud.
+
+61
+00:03:29,280 --> 00:03:32,680
+Có nghĩa là mọi người sẽ có những cái máy chạm
+
+62
+00:03:32,680 --> 00:03:34,080
+mọi người sẽ có những cái instance
+
+63
+00:03:34,080 --> 00:03:38,280
+mà có thể host được mô hình AI từ nhỏ đến lớn.
+
+64
+00:03:38,280 --> 00:03:40,879
+Nhỏ ở đây là các mô hình như kiểu sư lý ảnh
+
+65
+00:03:40,919 --> 00:03:43,840
+khoảng tầm một vài GIGABY
+
+66
+00:03:43,840 --> 00:03:45,840
+bộ nhớ.
+
+67
+00:03:45,840 --> 00:03:49,759
+Nặng hơn thì mình có những mô hình
+
+68
+00:03:49,759 --> 00:03:52,719
+mà thập trí nó lên đến gần 1 trillion token
+
+69
+00:03:52,719 --> 00:03:57,519
+hoặc là khoảng tầm hơn 700 tỉnh tham số
+
+70
+00:03:57,519 --> 00:03:59,120
+là những mô hình muốn gửi lớn.
+
+71
+00:03:59,120 --> 00:04:01,719
+Bên hạ tầng mình mình phục vụ
+
+72
+00:04:01,719 --> 00:04:04,479
+các nhu cầu deploy sản phẩm
+
+73
+00:04:04,479 --> 00:04:06,919
+mà nó có một cái scale lớn
+
+74
+00:04:06,919 --> 00:04:09,120
+như là yêu cầu về hạ tầng AI.
+
+75
+00:04:09,520 --> 00:04:12,520
+Mình là tiên.
+
+76
+00:04:12,520 --> 00:04:14,000
+Xin chào mọi người.
+
+77
+00:04:14,000 --> 00:04:16,160
+Phần trình bay của mình ngày vôm nay
+
+78
+00:04:16,160 --> 00:04:18,639
+sẽ đưa ra một vài vấn đề
+
+79
+00:04:18,639 --> 00:04:21,000
+chủ yếu là nó sẽ về bốn phần đi.
+
+80
+00:04:21,000 --> 00:04:24,480
+Chắc là vợ opening vừa chúng ta xong rồi
+
+81
+00:04:24,480 --> 00:04:27,840
+mọi người đã sẵn sàng lắm chỗ để nghe
+
+82
+00:04:27,840 --> 00:04:30,040
+thì cái câu chuyện của mình mình sẽ nói
+
+83
+00:04:30,040 --> 00:04:31,639
+về câu chuyện shift to production
+
+84
+00:04:31,639 --> 00:04:33,680
+là mình sẽ đưa ra một vài vấn đề
+
+85
+00:04:33,680 --> 00:04:35,439
+sau đấy thì giải quyết thế nào
+
+86
+00:04:35,439 --> 00:04:37,759
+và thực trạng ở ngoài kia là doanh nghiệp
+
+87
+00:04:37,759 --> 00:04:42,240
+và các sản phẩm thực tế là họ làm kiểu như thế nào.
+
+88
+00:04:42,240 --> 00:04:44,480
+Có lẽ là nhiều anh em ở trong này cũng là depth
+
+89
+00:04:44,480 --> 00:04:46,639
+và cũng đã đi làm công ty
+
+90
+00:04:46,639 --> 00:04:49,680
+hoặc là nhiều bạn anh em xinh viên đang học.
+
+91
+00:04:49,680 --> 00:04:53,759
+Các câu chuyện mình sẽ đi từ level
+
+92
+00:04:53,759 --> 00:04:55,759
+mà nó mới nó lớn dạng
+
+93
+00:04:55,759 --> 00:04:58,039
+cho đến level mà nó phức tạm một chút
+
+94
+00:04:58,039 --> 00:05:01,319
+là đi đến deploy sản phẩm cho các gây nghiệp lớn.
+
+95
+00:05:01,319 --> 00:05:05,519
+Cái scale của mình nó sẽ đi từ nhỏ đến lớn.
+
+96
+00:05:05,560 --> 00:05:09,039
+Và mình sẽ có một phần mình giới thiệu
+
+97
+00:05:09,039 --> 00:05:11,919
+là trong quá trình mà phát triển sản phẩm
+
+98
+00:05:11,919 --> 00:05:16,159
+thì chúng ta thường sẽ gặp cái vấn đề gì trong lúc mà phát triển.
+
+99
+00:05:16,159 --> 00:05:18,959
+Có nghĩa là không chỉ là phần deploy, click lên là xong được
+
+100
+00:05:18,959 --> 00:05:21,959
+mà deployment ở đấy nó là một vòng đồn.
+
+101
+00:05:21,959 --> 00:05:25,039
+Nó là một vòng sản phẩm mình update, update, liên tục.
+
+102
+00:05:25,039 --> 00:05:26,560
+Các bạn sẽ liên tục với code.
+
+103
+00:05:26,560 --> 00:05:28,560
+Và khi mà trong lúc code thì hiện tại
+
+104
+00:05:28,560 --> 00:05:31,439
+các đứa chắc là anh em dùng code engine khá là nhiều
+
+105
+00:05:31,439 --> 00:05:36,719
+hally cursor, wind serve, antigravity, draw code chẳng hạn.
+
+106
+00:05:36,719 --> 00:05:40,480
+Thật ngữ nhiều lúc thì người ta gọi là vai code ding
+
+107
+00:05:40,480 --> 00:05:43,680
+hoặc là gì đó, agentic code ding, whatever.
+
+108
+00:05:43,680 --> 00:05:46,160
+Mình ở đây thì mình sẽ chia sẻ cái case là
+
+109
+00:05:46,160 --> 00:05:48,959
+khi mà mình ngồi code, mình ngồi phát triển sản phẩm
+
+110
+00:05:48,959 --> 00:05:52,120
+như các workshops trước và các bạn cũng có thực tập thử hành
+
+111
+00:05:52,120 --> 00:05:54,959
+thì sẽ gặp những vấn đề như hết token
+
+112
+00:05:54,959 --> 00:05:59,600
+hoặc là sẽ cần những cái AI
+
+113
+00:05:59,600 --> 00:06:02,480
+những cái mô hình quân lưỡi lớn mà có thể kẻo cài cắm vào trong
+
+114
+00:06:02,480 --> 00:06:03,360
+cái trình code của bạn.
+
+115
+00:06:03,360 --> 00:06:05,360
+Hoặc là không chỉ là trình code ding mà AI engine
+
+116
+00:06:05,360 --> 00:06:08,560
+mà các bạn đép ra những con AI engine phụ vụ trong
+
+117
+00:06:08,560 --> 00:06:09,960
+một cái mục đích cụ thể gì đấy,
+
+118
+00:06:09,960 --> 00:06:12,560
+thì cái lõi AI đấy, cái mô hình quân lưỡi lớn đấy
+
+119
+00:06:12,560 --> 00:06:16,320
+nó sẽ làm thế nào để nó tiết kịa, làm thế nào để nó hợp lị.
+
+120
+00:06:16,320 --> 00:06:20,080
+Và nó quan trọng hơn là nó phụ vụ cho cái tập khách hàng nào
+
+121
+00:06:20,080 --> 00:06:22,080
+thì nên dùng cái gì.
+
+122
+00:06:22,080 --> 00:06:24,560
+Thì đấy là cái phần hands-on mình sẽ nói về nó một chút.
+
+123
+00:06:24,560 --> 00:06:27,280
+Và cuối cùng thì mình sẽ đi ra hoáp lại,
+
+124
+00:06:27,359 --> 00:06:29,959
+có một cái loại dành khá là nhiều thời gian,
+
+125
+00:06:29,959 --> 00:06:32,159
+15 phút để các bạn hỏi và trả lời.
+
+126
+00:06:32,159 --> 00:06:36,000
+Tâm bộ các câu hỏi của các bạn thì nếu mà giáo dụng mà mình
+
+127
+00:06:36,000 --> 00:06:38,000
+không trả lời hết ấy thì sẽ có tim của mình,
+
+128
+00:06:38,000 --> 00:06:40,879
+một người anh chị em trong tim của mình cũng tham gia support.
+
+129
+00:06:40,879 --> 00:06:45,519
+Và nếu mà có quá nhiều câu hỏi không trả lời hết nữa đi
+
+130
+00:06:45,519 --> 00:06:47,519
+thì các bạn cứ gửi lại cho mình vào một cái,
+
+131
+00:06:47,519 --> 00:06:50,159
+có thể là bên mình sẽ gửi cho các bạn một cái form.
+
+132
+00:06:50,159 --> 00:06:52,959
+Nếu mà anh em quan tâm thì có thể click vào và đặt câu hỏi
+
+133
+00:06:52,959 --> 00:06:54,479
+cũng như là đưa ra các yêu cập.
+
+134
+00:06:54,479 --> 00:06:57,199
+Thôi thôi mình bắt đầu.
+
+135
+00:06:57,199 --> 00:07:01,519
+Cái phần của mình thì thứ nhất là mình sẽ đưa ra...
+
+136
+00:07:01,519 --> 00:07:06,000
+Đây thì the headline này là opening date thì mình...
+
+137
+00:07:06,000 --> 00:07:08,639
+Chắc là mọi người đi qua 3 buổi đầu tiên rồi,
+
+138
+00:07:08,639 --> 00:07:10,159
+hiện tại đang ở buổi 4,
+
+139
+00:07:10,159 --> 00:07:12,560
+thì bên mình có thể là bên mình cũng cấp hã tầng.
+
+140
+00:07:12,560 --> 00:07:15,519
+Và bên mình đưa ra các giải pháp về hã tầng lắng nào
+
+141
+00:07:15,519 --> 00:07:20,800
+để đưa cái solution, các cái tàn bộ phần công nghệ của mọi người,
+
+142
+00:07:20,800 --> 00:07:24,079
+tàn bộ cái giải pháp của mọi người mà thực sự nó đi đến người dùng.
+
+143
+00:07:24,079 --> 00:07:26,879
+Và cụ thể hơn là thời đại hiện nay,
+
+144
+00:07:26,959 --> 00:07:30,079
+thì chắc là anh em sẽ deploy sản phẩm về liên quan đến AI rất nhiều.
+
+145
+00:07:30,079 --> 00:07:34,719
+Thì bên mình sẽ đưa hã tầng AI ra để mọi người tiếp nối
+
+146
+00:07:34,719 --> 00:07:38,560
+con như là để cho mọi người tự công cụ để có thể phục vụ được khách hàng thực tế.
+
+147
+00:07:38,560 --> 00:07:40,719
+Đó, thì nó...
+
+148
+00:07:40,719 --> 00:07:42,240
+Đấy là cái nhập vụ của mọi mình.
+
+149
+00:07:42,240 --> 00:07:45,040
+Và cái phần chia sẻ của mình thì cũng sẽ em liên quan.
+
+150
+00:07:45,040 --> 00:07:46,240
+Ok.
+
+151
+00:07:46,240 --> 00:07:47,839
+Ờ...
+
+152
+00:07:47,839 --> 00:07:51,680
+Đây, thì có một cái thông điệp là
+
+153
+00:07:51,680 --> 00:07:53,759
+khi mà mọi người đép ra một cái localhost,
+
+154
+00:07:53,759 --> 00:07:55,680
+chắc là anh em biết về localhost,
+
+155
+00:07:55,759 --> 00:07:57,680
+hơn mở bọt 8.000 thì đấy,
+
+156
+00:07:57,680 --> 00:07:59,360
+mở ra xong chạy chạy.
+
+157
+00:07:59,360 --> 00:08:03,040
+Thì ok nhiều lúc trong những cái ý tưởng của mình ấy,
+
+158
+00:08:03,040 --> 00:08:05,840
+chung nó sẽ ok lúc đấy, khi lúc ý tưởng của mình thì ok rồi.
+
+159
+00:08:05,840 --> 00:08:08,160
+Chạy được localhost rồi, bật lên được rồi.
+
+160
+00:08:08,160 --> 00:08:10,319
+Bấm bấm rồi,
+
+161
+00:08:10,319 --> 00:08:13,680
+workflow của mọi người thành công, input output ok,
+
+162
+00:08:13,680 --> 00:08:15,519
+không bấm tý nào, non-link.
+
+163
+00:08:15,519 --> 00:08:20,240
+Thì từ cái localhost đấy thì nó còn rất là xa nữa để
+
+164
+00:08:20,319 --> 00:08:25,519
+phục vụ đỡ đến size là còn tầm vài trăm hay vài nhiêu thét hàng trực hạm.
+
+165
+00:08:25,519 --> 00:08:28,800
+Khi mà mọi người đi phục vụ sản phẩm thì
+
+166
+00:08:28,800 --> 00:08:31,920
+thì sẽ hay bị họ những cái câu họt liên quan đến lại.
+
+167
+00:08:31,920 --> 00:08:34,960
+Bà nhiều users tổng cộng,
+
+168
+00:08:34,960 --> 00:08:37,200
+rồi bao nhiêu active users,
+
+169
+00:08:37,200 --> 00:08:40,240
+trong số lượng active users đấy thì sẽ có bao nhiêu users
+
+170
+00:08:40,240 --> 00:08:44,960
+là gọi cùng request cùng một lúc, concurrent user hay là concurrent request.
+
+171
+00:08:44,960 --> 00:08:48,720
+Response time như thế nào, hay là
+
+172
+00:08:48,800 --> 00:08:51,639
+trong lý ai thì các mọi người lớn quan tâm đến giả dụng
+
+173
+00:08:51,639 --> 00:08:55,200
+time to first token có nghĩa là khi mọi người nhắn với contact IP gì hạm,
+
+174
+00:08:55,200 --> 00:08:58,720
+thì nó trả về một stream text, text đã liên tục đẩy về.
+
+175
+00:08:58,720 --> 00:09:04,080
+Mấy cái dòng text đầu tiên được trạm để mọi người nhìn thấy,
+
+176
+00:09:04,080 --> 00:09:07,279
+thời gian nó gọi là time to first token đi,
+
+177
+00:09:07,279 --> 00:09:09,200
+quan tâm đến tham số đợi,
+
+178
+00:09:09,200 --> 00:09:13,279
+nó sẽ bị hỏi về tham số rất nhiều khi mà phụ khách hàng thường tế.
+
+179
+00:09:13,279 --> 00:09:17,040
+Từ việc mọi người đem xong localhost,
+
+180
+00:09:17,120 --> 00:09:21,919
+đến lúc thực sự sản phẩm phụ khách hàng chưa nói đến việc lợi những này không nhé.
+
+181
+00:09:21,919 --> 00:09:27,519
+Thì đó, nó là một quãng đường cũng khá là gian năng.
+
+182
+00:09:27,519 --> 00:09:31,759
+Thì có vài cách ở đây, có vài cái level mà mọi người phụ khụ giả dụng như là
+
+183
+00:09:31,759 --> 00:09:35,120
+cái sizing của mọi người là bao nhiêu khách hàng,
+
+184
+00:09:35,120 --> 00:09:36,399
+bao nhiêu active users,
+
+185
+00:09:36,399 --> 00:09:39,039
+bao nhiêu concurrent users, bao nhiêu concurrent request,
+
+186
+00:09:39,039 --> 00:09:42,399
+thì nó lại tương ứng với một kiểu deploy deal.
+
+187
+00:09:42,399 --> 00:09:46,240
+Trên gọi là deploy link public lên đấy,
+
+188
+00:09:46,320 --> 00:09:48,240
+thì nó sẽ có những kiểu riêng của nó.
+
+189
+00:09:48,240 --> 00:09:51,840
+Không phải là lúc nào sản phẩm của mọi người mà scale, scale lớn ngay từ đầu ấy,
+
+190
+00:09:51,840 --> 00:09:53,120
+nó cũng là quan trọng.
+
+191
+00:09:53,120 --> 00:09:56,320
+Giờ đúng như là sản phẩm của mọi người phụ khụ ít khách hàng thôi,
+
+192
+00:09:56,320 --> 00:09:58,639
+thì nó lại scale kiểu khác, nó lại deploy kiểu khác,
+
+193
+00:09:58,639 --> 00:10:01,600
+mà nhiều khách hàng thì nó lại mục kiểu khác.
+
+194
+00:10:01,600 --> 00:10:03,919
+Thông điểm mà mình muốn đưa ra ở đây là
+
+195
+00:10:03,919 --> 00:10:06,560
+mình sẽ nói về cái quãng đường là mọi người deploy sản phẩm,
+
+196
+00:10:06,560 --> 00:10:08,480
+từ khi chạy trên máy,
+
+197
+00:10:08,480 --> 00:10:11,360
+đến lúc cho mọi người gọi vào chạy đường,
+
+198
+00:10:11,360 --> 00:10:15,120
+và đưa ra một kết quả thế đấy cho mọi người,
+
+199
+00:10:15,200 --> 00:10:16,720
+thì nó là như thế nào.
+
+200
+00:10:18,879 --> 00:10:23,039
+Mình hiện tại thì mình đang làm developer community manager ở bên AI Factory.
+
+201
+00:10:23,039 --> 00:10:26,480
+Mình sẽ quan phát triển về cộng đồng developer.
+
+202
+00:10:26,480 --> 00:10:27,279
+Ok.
+
+203
+00:10:28,240 --> 00:10:30,560
+Mình đưa ra các cái vấn đề như sau,
+
+204
+00:10:30,560 --> 00:10:32,720
+mình vào luôn cái phần technical đi.
+
+205
+00:10:32,720 --> 00:10:36,080
+Chắc là vừa nãy mình nói qua rồi,
+
+206
+00:10:36,080 --> 00:10:39,279
+từ lúc mọi người prototype, mọi người work,
+
+207
+00:10:39,279 --> 00:10:40,480
+nó hoạt động đi.
+
+208
+00:10:40,480 --> 00:10:43,680
+Cho đến lúc thực sự mà phụ khụ khách hàng,
+
+209
+00:10:44,319 --> 00:10:46,319
+thì nó là một cái quãng đường rất là...
+
+210
+00:10:46,879 --> 00:10:47,839
+cũng rất là dám nam,
+
+211
+00:10:47,839 --> 00:10:51,279
+đặc biệt là đối với một vài những nhóm ngành
+
+212
+00:10:51,759 --> 00:10:53,639
+mà yêu cầu cao,
+
+213
+00:10:54,079 --> 00:10:56,199
+giả dụt của như là thứ nhất là nhóm cành,
+
+214
+00:10:56,199 --> 00:10:58,039
+nhóm ngành liên quan đến healthcare,
+
+215
+00:10:58,039 --> 00:11:00,079
+hay là BFSI, banking,
+
+216
+00:11:00,079 --> 00:11:02,399
+hay là finance hay là insurance.
+
+217
+00:11:02,839 --> 00:11:05,719
+Các nhóm ngành mà có những cái dữ liệu rất là dạy cảm,
+
+218
+00:11:05,719 --> 00:11:08,159
+và khi mà lộ ra một phát là toàn bộ sản phẩm của bạn,
+
+219
+00:11:08,159 --> 00:11:08,959
+có như là đi tóc,
+
+220
+00:11:08,959 --> 00:11:10,919
+toàn bộ cái solution của bạn là
+
+221
+00:11:10,919 --> 00:11:11,959
+không thể mặt động được,
+
+222
+00:11:12,000 --> 00:11:13,639
+bởi vì lộ banking,
+
+223
+00:11:13,639 --> 00:11:17,240
+lộ giữ liệu liên quan đến ngân hàng hay là tín dụng,
+
+224
+00:11:17,240 --> 00:11:19,240
+thì nó rất là nguy hiểm,
+
+225
+00:11:19,240 --> 00:11:20,639
+nó gây thiệt hại rất là lớn,
+
+226
+00:11:20,639 --> 00:11:23,160
+và với các lĩnh vực này,
+
+227
+00:11:23,160 --> 00:11:24,759
+thì yêu cầu về security,
+
+228
+00:11:24,759 --> 00:11:26,320
+yêu cầu về isolation,
+
+229
+00:11:26,320 --> 00:11:27,960
+có nghĩa là cần có những hã tầng,
+
+230
+00:11:27,960 --> 00:11:30,680
+cần có những cái truy cập riêng biệt
+
+231
+00:11:30,680 --> 00:11:32,800
+đẳng bảo về mỏ mật,
+
+232
+00:11:32,800 --> 00:11:34,200
+những những yêu cầu rất cao,
+
+233
+00:11:34,200 --> 00:11:35,680
+và những cái solution,
+
+234
+00:11:35,680 --> 00:11:37,080
+những cái dại pháp của các bạn
+
+235
+00:11:37,080 --> 00:11:40,400
+khi mà dây phục vụ các cái khách hàng trong lĩnh vực này,
+
+236
+00:11:40,879 --> 00:11:41,879
+là phải rất cẩn thận,
+
+237
+00:11:41,879 --> 00:11:44,399
+và rất quan tâm rất là nhiều,
+
+238
+00:11:44,399 --> 00:11:48,159
+họ sẽ có yêu cầu rất cao về phần triển khai,
+
+239
+00:11:48,159 --> 00:11:49,120
+phần deployment,
+
+240
+00:11:49,120 --> 00:11:50,120
+đó.
+
+241
+00:11:50,120 --> 00:11:52,279
+Vì cái thứ 2 nữa là gần đây,
+
+242
+00:11:52,279 --> 00:11:53,240
+ở Việt Nam đi,
+
+243
+00:11:53,240 --> 00:11:54,639
+dạo dụ như là startup của mọi người,
+
+244
+00:11:54,639 --> 00:11:55,840
+trước khi mà go global,
+
+245
+00:11:55,840 --> 00:11:57,639
+trước khi mà ra nước ngoài,
+
+246
+00:11:57,639 --> 00:11:59,319
+thì mọi người sẽ ở Việt Nam trước đi,
+
+247
+00:11:59,319 --> 00:12:00,639
+hoạt động ở Việt Nam được ok,
+
+248
+00:12:00,639 --> 00:12:02,120
+sang sau đấy mọi người sẽ nhân đến nước ngoài,
+
+249
+00:12:02,120 --> 00:12:04,319
+thì ở mối một nước,
+
+250
+00:12:04,319 --> 00:12:06,240
+thường là ở các nước,
+
+251
+00:12:06,240 --> 00:12:09,679
+mà các nước có hoạt động công nghệ nhiều đi,
+
+252
+00:12:10,120 --> 00:12:11,599
+thì họ,
+
+253
+00:12:11,599 --> 00:12:14,719
+các cái khách hàng mà mình nói ở cái tập đầu tiên này,
+
+254
+00:12:14,719 --> 00:12:16,079
+bfsi này,
+
+255
+00:12:16,079 --> 00:12:17,599
+banking, nân hàng,
+
+256
+00:12:17,599 --> 00:12:18,879
+tài chính hướng thứ,
+
+257
+00:12:18,879 --> 00:12:20,959
+họ sẽ có một cái yêu cầu là
+
+258
+00:12:20,959 --> 00:12:24,439
+tàn bộ dữ liệu của họ và khách hàng,
+
+259
+00:12:24,439 --> 00:12:26,239
+nhưng không chỉ của họ mà khách hàng,
+
+260
+00:12:26,239 --> 00:12:28,679
+tàn bộ cái sản phẩm của các bạn,
+
+261
+00:12:28,679 --> 00:12:31,279
+không được tất cả,
+
+262
+00:12:31,279 --> 00:12:32,399
+tất cả các dữ liệu của bạn,
+
+263
+00:12:32,399 --> 00:12:33,239
+một cái câu chát,
+
+264
+00:12:33,239 --> 00:12:35,399
+một câu problem gì đấy đi,
+
+265
+00:12:35,399 --> 00:12:37,439
+là không bao giờ được dùng chát GPT,
+
+266
+00:12:37,439 --> 00:12:38,240
+hay là cloud,
+
+267
+00:12:38,279 --> 00:12:40,279
+hay là Gemini gì hết,
+
+268
+00:12:40,279 --> 00:12:41,919
+tàn bộ dữ liệu mình phải
+
+269
+00:12:41,919 --> 00:12:44,080
+stay ở trong biên giới nước,
+
+270
+00:12:44,080 --> 00:12:45,960
+không chỉ là Việt Nam giả dữ các bạn ở xinh,
+
+271
+00:12:45,960 --> 00:12:47,039
+hay các bạn ở đâu cũng vậy,
+
+272
+00:12:47,039 --> 00:12:48,680
+làm cho các cái domain này,
+
+273
+00:12:48,680 --> 00:12:50,799
+là các dữ liệu là không được gửi sang Mỹ,
+
+274
+00:12:50,799 --> 00:12:53,840
+không được gửi sang chát GPT hay cloud gì hết,
+
+275
+00:12:53,840 --> 00:12:56,000
+và đó là luật pháp,
+
+276
+00:12:56,000 --> 00:12:58,200
+khi mà mọi người phát triển sản phẩm và phục vụ
+
+277
+00:12:58,200 --> 00:12:59,759
+cho các khách hàng đi,
+
+278
+00:12:59,759 --> 00:13:01,360
+thì họ sẽ yêu cầu cái vấn đề này,
+
+279
+00:13:01,360 --> 00:13:03,680
+bảo vận dữ liệu của họ là tối thượng,
+
+280
+00:13:03,680 --> 00:13:04,840
+đó,
+
+281
+00:13:04,840 --> 00:13:05,960
+đấy là vấn đề thứ 2,
+
+282
+00:13:05,960 --> 00:13:06,960
+và vấn đề thứ 3,
+
+283
+00:13:07,000 --> 00:13:08,680
+là trong cái vòng đời phát triển mọi người,
+
+284
+00:13:08,680 --> 00:13:10,080
+mọi người sẽ code rất nhiều,
+
+285
+00:13:10,080 --> 00:13:11,000
+mọi người sẽ deploy,
+
+286
+00:13:11,000 --> 00:13:11,840
+mọi người sẽ code rất nhiều,
+
+287
+00:13:11,840 --> 00:13:13,879
+và bây giờ khả năng là anh em dùng AI cũng nhiều,
+
+288
+00:13:13,879 --> 00:13:15,360
+vì thực tế mình cũng vậy,
+
+289
+00:13:15,360 --> 00:13:17,240
+thống trước đây thì mình cũng không muốn dùng AI
+
+290
+00:13:17,240 --> 00:13:18,120
+trong công việc của mình lắm,
+
+291
+00:13:18,120 --> 00:13:20,639
+bởi vì ngày xưa thứ nhất có nhiều lý do,
+
+292
+00:13:20,639 --> 00:13:22,720
+thứ nhất là AI cũng chưa được hoàn thiện lắm,
+
+293
+00:13:22,720 --> 00:13:26,080
+cho nên là kết quả nhìn nó mình thấy cũng hứa khó chịu.
+
+294
+00:13:26,080 --> 00:13:27,960
+Vì cái thứ 2 nữa là
+
+295
+00:13:27,960 --> 00:13:30,480
+mình là người đi từ kiểu AI cổ điểm,
+
+296
+00:13:30,480 --> 00:13:33,639
+cho nên là với những mô hình quân ngữ lớn thì
+
+297
+00:13:33,639 --> 00:13:36,080
+thì đơn giản là cái vu cá nhân mình không thích thôi,
+
+298
+00:13:36,120 --> 00:13:38,320
+chắc là mình nghĩ là cũng nhiều người
+
+299
+00:13:38,320 --> 00:13:41,639
+ấu school thì sẽ không sử dụng AI quá nhiều,
+
+300
+00:13:41,639 --> 00:13:42,759
+hoặc là không tin với AI,
+
+301
+00:13:42,759 --> 00:13:44,400
+nhưng mà gần đây thì cái năng xuất
+
+302
+00:13:44,400 --> 00:13:47,440
+làm việc của mình ấy khi mà mình sử dụng nhiều hơn
+
+303
+00:13:47,440 --> 00:13:49,000
+trong khoảng 1-2 năm nay đi,
+
+304
+00:13:49,000 --> 00:13:50,080
+thì nó rất là khác,
+
+305
+00:13:50,080 --> 00:13:52,360
+và khả năng là bây giờ các công ty,
+
+306
+00:13:52,360 --> 00:13:54,040
+đặc biệt là các công ty công nghệ
+
+307
+00:13:54,040 --> 00:13:58,400
+sẽ có cái yêu cầu của mọi người kể cả trong job,
+
+308
+00:13:58,400 --> 00:14:01,120
+là sẽ có yêu cầu người sử dụng thành khả,
+
+309
+00:14:01,120 --> 00:14:02,520
+code agent,
+
+310
+00:14:02,520 --> 00:14:04,040
+nó hay là ví dụ như là Clog,
+
+311
+00:14:04,040 --> 00:14:05,360
+hay là cursor,
+
+312
+00:14:05,399 --> 00:14:07,879
+hay là anti gravity,
+
+313
+00:14:07,879 --> 00:14:08,879
+tầm bộ những kỷ nhỏ,
+
+314
+00:14:08,879 --> 00:14:11,080
+Kiro, the open code các thứ,
+
+315
+00:14:11,080 --> 00:14:12,519
+thì trong ví dụ phát triển sản phẩm,
+
+316
+00:14:12,519 --> 00:14:15,600
+và thì mọi người không thể thiếu được là người luôn luôn,
+
+317
+00:14:15,600 --> 00:14:16,560
+cái vòng code,
+
+318
+00:14:16,560 --> 00:14:17,159
+deploy, code,
+
+319
+00:14:17,159 --> 00:14:18,240
+deploy,
+
+320
+00:14:18,240 --> 00:14:25,320
+thì mình làm thế nào để mà cái chú trình đấy mà mình burn túc cần 1 cái hợp lý,
+
+321
+00:14:25,320 --> 00:14:27,080
+có nghĩa là
+
+322
+00:14:27,080 --> 00:14:29,039
+khi mà anh em lép sản phẩm đi,
+
+323
+00:14:29,039 --> 00:14:31,920
+thì dùng AI đi là dạ dụng đi dùng Clog đi,
+
+324
+00:14:31,920 --> 00:14:33,920
+là prompt prompt prompt 1 lúc,
+
+325
+00:14:33,959 --> 00:14:35,159
+mà mình dùng,
+
+326
+00:14:35,159 --> 00:14:36,599
+không cần thật là nó sẽ ra,
+
+327
+00:14:36,599 --> 00:14:39,399
+mình cần 5-6 tiếng để hãn hết 1 session,
+
+328
+00:14:39,399 --> 00:14:41,719
+hoặc là dùng hết quota của tổn,
+
+329
+00:14:41,719 --> 00:14:45,120
+nếu mọi người không hợp lý prompt bằng tiếng việt nhiều,
+
+330
+00:14:45,120 --> 00:14:47,839
+prompt prompt kiểu quá là
+
+331
+00:14:47,839 --> 00:14:51,519
+sơ sai đi thì khiến là con AI nó lại phải cơ lối lại ý kiến của mình nhiều,
+
+332
+00:14:51,519 --> 00:14:52,199
+ví dụ thế,
+
+333
+00:14:52,199 --> 00:14:53,919
+thì cái token của mọi người bị hết,
+
+334
+00:14:53,919 --> 00:14:56,279
+và khi mà hết rồi thì chẳng lại ngồi chơi,
+
+335
+00:14:56,279 --> 00:14:57,279
+mọi người lại nạp tiếp,
+
+336
+00:14:57,279 --> 00:14:58,599
+như thế thì nó rất là tốn,
+
+337
+00:14:58,599 --> 00:15:00,719
+kể cả về là làm việc theo team,
+
+338
+00:15:00,719 --> 00:15:02,000
+làm việc theo cá nhân đi,
+
+339
+00:15:02,000 --> 00:15:03,599
+thì cái vấn đề về token,
+
+340
+00:15:03,639 --> 00:15:05,519
+cái vấn đề khá là năng dạng,
+
+341
+00:15:05,519 --> 00:15:07,240
+gần đây có rất nhiều khách hàng,
+
+342
+00:15:07,240 --> 00:15:08,040
+rất là nhiều bên,
+
+343
+00:15:08,040 --> 00:15:10,879
+cung tắc với bên FAT AI Factory của mình,
+
+344
+00:15:10,879 --> 00:15:13,320
+để tìm cách giải quyết cho vấn đề này,
+
+345
+00:15:13,320 --> 00:15:15,759
+thì mình sẽ đưa ra một vài cái demo,
+
+346
+00:15:15,759 --> 00:15:17,960
+để anh em có thể là,
+
+347
+00:15:17,960 --> 00:15:20,560
+trong cuộc thi hay là không trong cuộc thi phát triển bất kiểm sản phận nào,
+
+348
+00:15:20,560 --> 00:15:21,920
+mọi người dùng Backcourt,
+
+349
+00:15:21,920 --> 00:15:24,159
+thì mọi người dùng hợp lý hơn,
+
+350
+00:15:24,159 --> 00:15:27,279
+mà mọi người có thêm 1 lượng chọn gọi từ AI Factory,
+
+351
+00:15:27,279 --> 00:15:29,560
+chúng mình trong cơ cung cấp token thì mọi người dùng,
+
+352
+00:15:29,560 --> 00:15:30,320
+thì đó,
+
+353
+00:15:30,320 --> 00:15:32,960
+thì đấy là các cái vấn đề mình để ra,
+
+354
+00:15:33,879 --> 00:15:36,720
+mình sẽ, chắc là mình sẽ đi 1 lượt.
+
+355
+00:15:37,360 --> 00:15:39,920
+Ok, khi mà deploy đi,
+
+356
+00:15:40,600 --> 00:15:42,960
+thì thứ nhất là mình giải quyết 2 cái vấn đề là,
+
+357
+00:15:42,960 --> 00:15:44,920
+các cái vấn đề liên quan đến deploy mình chẳng,
+
+358
+00:15:44,920 --> 00:15:47,120
+là về scale là số lượng khách hàng,
+
+359
+00:15:47,120 --> 00:15:49,960
+nó liên quan đến các kỹ yêu cầu thứ nhất là độ bỏ mật,
+
+360
+00:15:49,960 --> 00:15:51,200
+thứ 2 là số lượng khách hàng,
+
+361
+00:15:51,200 --> 00:15:55,560
+thứ 3 nữa là cái chi phí hosting,
+
+362
+00:15:56,000 --> 00:15:57,680
+khi mà deploy là một thù tệ,
+
+363
+00:15:57,680 --> 00:16:01,720
+mình được nghe từ 3 thổ chức là,
+
+364
+00:16:02,360 --> 00:16:04,600
+các hôm trước là mọi người đã demo xong những cái,
+
+365
+00:16:04,600 --> 00:16:08,840
+mọi người đã thực hành và demo xong các cái solution của mọi người,
+
+366
+00:16:08,840 --> 00:16:09,800
+trên localhost,
+
+367
+00:16:10,240 --> 00:16:14,840
+và hiện tại nó làm thế nào, có 1 câu hỏi là làm thế nào để bưng nó lên trên mặc,
+
+368
+00:16:14,840 --> 00:16:17,320
+bưng nó lên public để có user,
+
+369
+00:16:17,320 --> 00:16:19,320
+ít nhất là anh em ở bạc ngoài đi,
+
+370
+00:16:19,320 --> 00:16:21,000
+có thể sử dụng được.
+
+371
+00:16:21,759 --> 00:16:24,920
+Thì đấy là, mình sẽ để ra 1 slide,
+
+372
+00:16:24,920 --> 00:16:26,200
+có cái level như sau,
+
+373
+00:16:26,200 --> 00:16:27,600
+chia ra bar level đi,
+
+374
+00:16:27,600 --> 00:16:28,639
+thì thứ nhất là,
+
+375
+00:16:29,120 --> 00:16:31,879
+bar quad channel có nghĩa là mọi người đơn giản là,
+
+376
+00:16:31,879 --> 00:16:34,159
+mọi người muốn thử cho bằng tâm,
+
+377
+00:16:34,159 --> 00:16:35,799
+dưới 1-20 người đi,
+
+378
+00:16:35,799 --> 00:16:38,360
+là chạy vào mà không cắt cái đảng nó không quá nhiều,
+
+379
+00:16:39,000 --> 00:16:42,120
+thì mình có thể dùng rock hoặc là chill scale hay gì đấy,
+
+380
+00:16:42,120 --> 00:16:45,360
+thì cái yêu điểm của độ này là rất là nhanh,
+
+381
+00:16:45,360 --> 00:16:47,960
+rất dễ, nó rất là dễ và bật lên là,
+
+382
+00:16:47,960 --> 00:16:50,159
+ok, không cần phải config quá nhiều,
+
+383
+00:16:50,159 --> 00:16:51,000
+mọi người,
+
+384
+00:16:51,879 --> 00:16:54,120
+nghĩa là cứ open ra thôi,
+
+385
+00:16:54,120 --> 00:16:55,279
+mình có thể free luôn,
+
+386
+00:16:55,279 --> 00:16:57,759
+nó không cần phải trả phí hay gì hết,
+
+387
+00:16:57,799 --> 00:16:59,480
+nó giống như những tool free,
+
+388
+00:16:59,480 --> 00:17:02,279
+thì ở đây là tool nail và open ra qua để,
+
+389
+00:17:02,279 --> 00:17:03,279
+có như là,
+
+390
+00:17:03,919 --> 00:17:09,039
+cho các kết đối ở bên ngoài và reverse về cái máy của mình,
+
+391
+00:17:09,039 --> 00:17:10,079
+và ok,
+
+392
+00:17:10,079 --> 00:17:11,200
+good to go,
+
+393
+00:17:11,200 --> 00:17:14,920
+thì cái con với các config thì nó rất là đơn giản,
+
+394
+00:17:14,920 --> 00:17:17,200
+nhưng mà tuy nhiên thì thứ nhất là không trả phí mà,
+
+395
+00:17:17,200 --> 00:17:18,200
+cho nên là,
+
+396
+00:17:18,200 --> 00:17:20,240
+url nó sẽ kiểu,
+
+397
+00:17:20,240 --> 00:17:20,960
+không cố định,
+
+398
+00:17:20,960 --> 00:17:22,480
+có nghĩa là giờ tụi mình mọi người đơn giản,
+
+399
+00:17:22,480 --> 00:17:23,839
+mọi người thử rock đi,
+
+400
+00:17:23,839 --> 00:17:25,039
+and rock đi,
+
+401
+00:17:25,039 --> 00:17:28,119
+thì mỗi một lần hay là giờ tắt service đi bật lại,
+
+402
+00:17:29,119 --> 00:17:31,079
+thì nó sẽ nhảy ra một cái url khác,
+
+403
+00:17:31,559 --> 00:17:33,359
+và cái url nó rất là xấu,
+
+404
+00:17:33,359 --> 00:17:34,519
+nó sẽ kiểu,
+
+405
+00:17:35,039 --> 00:17:36,519
+một con vật hay là cái tên thì đấy,
+
+406
+00:17:36,519 --> 00:17:38,159
+mọi người dùng thì sẽ hiểu thôi,
+
+407
+00:17:38,159 --> 00:17:39,279
+là cái url rất là xấu,
+
+408
+00:17:39,279 --> 00:17:40,799
+mỗi lần nó sẽ là một kiểu,
+
+409
+00:17:40,799 --> 00:17:41,799
+thế thì,
+
+410
+00:17:41,799 --> 00:17:42,759
+đấy là,
+
+411
+00:17:42,759 --> 00:17:44,680
+dạo tụi nhả mỗi một lần mọi người,
+
+412
+00:17:45,319 --> 00:17:45,879
+đi ploy,
+
+413
+00:17:45,879 --> 00:17:47,440
+mọi người có một cái version mới gì đấy,
+
+414
+00:17:47,440 --> 00:17:48,599
+mọi người tắt đi,
+
+415
+00:17:48,599 --> 00:17:49,000
+tắt đi,
+
+416
+00:17:49,000 --> 00:17:50,879
+xong lại bật lại với cái thằng ấy lên,
+
+417
+00:17:51,280 --> 00:17:55,360
+còn lại phải gửi một cái link mới lên cho các user đắc tét của mình,
+
+418
+00:17:55,360 --> 00:17:58,600
+thì về bản chất là cái level 1 này là chỉ dùng để tét thôi,
+
+419
+00:18:00,280 --> 00:18:00,920
+đó,
+
+420
+00:18:00,920 --> 00:18:02,120
+không dùng production được,
+
+421
+00:18:03,040 --> 00:18:04,000
+nhưng mà nó tiện,
+
+422
+00:18:04,000 --> 00:18:04,720
+nó nhanh,
+
+423
+00:18:05,760 --> 00:18:07,600
+mở ra là sẽ có bên nhả,
+
+424
+00:18:07,600 --> 00:18:09,640
+tóm lại là user nó rất là dễ dàng để gọi vào,
+
+425
+00:18:09,640 --> 00:18:11,320
+và mình không tốn nhiều công,
+
+426
+00:18:12,720 --> 00:18:13,840
+cái thứ nhất là,
+
+427
+00:18:14,920 --> 00:18:16,360
+url thay đổi nhiều,
+
+428
+00:18:16,360 --> 00:18:19,640
+với cái thứ 2 nữa là mọi người ở local đi,
+
+429
+00:18:19,640 --> 00:18:21,360
+mọi người sẽ,
+
+430
+00:18:21,360 --> 00:18:22,320
+khi mà mở ngroup,
+
+431
+00:18:22,320 --> 00:18:23,759
+hay là theo scale giải,
+
+432
+00:18:23,759 --> 00:18:25,960
+thì sẽ phụ thuộc trực tiếp một cái máy lột cổ,
+
+433
+00:18:25,960 --> 00:18:27,040
+có nghĩa là,
+
+434
+00:18:27,040 --> 00:18:28,800
+nếu mà mọi người tưởng tượng đơn giản,
+
+435
+00:18:28,800 --> 00:18:30,759
+nếu mà bất điện là có những mất hết,
+
+436
+00:18:30,759 --> 00:18:32,040
+không ai dùng được nữa cả,
+
+437
+00:18:32,040 --> 00:18:35,960
+và cái thứ 3 nữa là mỗi ngày nó chỉ cho 3 nhiều url free thôi,
+
+438
+00:18:35,960 --> 00:18:36,480
+còn là,
+
+439
+00:18:36,480 --> 00:18:37,560
+và dưới hạm đi bang thông,
+
+440
+00:18:37,560 --> 00:18:38,880
+kiểu 3 nhiều make up by,
+
+441
+00:18:38,880 --> 00:18:39,920
+một chiên dây trần hạm,
+
+442
+00:18:39,920 --> 00:18:41,680
+quá là không được,
+
+443
+00:18:41,680 --> 00:18:42,200
+đó,
+
+444
+00:18:42,200 --> 00:18:44,320
+và về bỏ mật thì cũng dùng,
+
+445
+00:18:44,320 --> 00:18:45,640
+đến level 2 đi,
+
+446
+00:18:45,640 --> 00:18:47,960
+thì khi mà áp của mọi người bắt đầu là có
+
+447
+00:18:47,960 --> 00:18:49,040
+phanen back end rồi,
+
+448
+00:18:49,079 --> 00:18:50,879
+thì mình có thể dùng các cái bin hosting free,
+
+449
+00:18:50,879 --> 00:18:52,359
+cho verb cell, verb cell thì chắc là,
+
+450
+00:18:52,359 --> 00:18:53,240
+anh em cũng đã,
+
+451
+00:18:53,240 --> 00:18:55,440
+nếu mà tìm dọc thì cũng đã nghe,
+
+452
+00:18:55,440 --> 00:18:56,159
+đó,
+
+453
+00:18:56,159 --> 00:18:57,960
+nhưng mà về bản thấp thì,
+
+454
+00:18:57,960 --> 00:18:59,359
+verb cell row way,
+
+455
+00:18:59,359 --> 00:19:02,319
+nó sẽ là hoạt động theo kiểu là,
+
+456
+00:19:02,319 --> 00:19:03,799
+là co-start,
+
+457
+00:19:03,799 --> 00:19:05,639
+có nghĩa là các cái nền tản free này,
+
+458
+00:19:05,639 --> 00:19:07,399
+người ta có như là người ta sẽ ớt ra cho,
+
+459
+00:19:07,399 --> 00:19:09,720
+cho mọi người một cái máy,
+
+460
+00:19:09,720 --> 00:19:12,000
+và cái máy đây có thể là không cố định máy này mấy kiểu,
+
+461
+00:19:12,000 --> 00:19:15,440
+thì khi mà cái solution của mọi người bắt đầu là có user gọi đến đi,
+
+462
+00:19:15,440 --> 00:19:16,559
+thì bắt đầu là cái con máy đấy,
+
+463
+00:19:16,559 --> 00:19:18,480
+mọi người cứ tưởng tượng là bắt đầu nó mới được thực thi,
+
+464
+00:19:18,519 --> 00:19:20,200
+nó mới được bật lên đấy,
+
+465
+00:19:20,200 --> 00:19:23,200
+là service nó sẽ hoạt động theo kiểu là serverless,
+
+466
+00:19:23,200 --> 00:19:24,519
+nó sẽ đột bật lên,
+
+467
+00:19:24,519 --> 00:19:25,920
+và cái thời gian mà bật lên,
+
+468
+00:19:25,920 --> 00:19:26,799
+phải đậm máy,
+
+469
+00:19:26,799 --> 00:19:28,240
+phải cấp phát,
+
+470
+00:19:28,240 --> 00:19:30,279
+tành nguyên rồi,
+
+471
+00:19:30,279 --> 00:19:31,839
+bật cái app của mọi người,
+
+472
+00:19:31,839 --> 00:19:34,079
+nhưng mà để cái app mọi người chạy thì nó cũng phải mất một lát đúng không,
+
+473
+00:19:34,079 --> 00:19:35,160
+mọi người chạy docker,
+
+474
+00:19:35,160 --> 00:19:36,360
+cả cái mét hay gì đấy,
+
+475
+00:19:36,360 --> 00:19:39,599
+thì sẽ mất công init toàn bộ tất cả các loại service lên,
+
+476
+00:19:39,599 --> 00:19:42,160
+và mất một khoảng thời gian cũng khá là nhiều đấy,
+
+477
+00:19:42,160 --> 00:19:45,519
+nhẹ nhàng là khoảng tầm 30 giây còn không còn phải lâu hơn,
+
+478
+00:19:45,519 --> 00:19:48,160
+đặc biệt là các cái solution liên quan hệ DIY đi,
+
+479
+00:19:48,200 --> 00:19:52,200
+mà tự host DIY ở máy thì sẽ rất là lâu,
+
+480
+00:19:53,720 --> 00:19:54,400
+đó,
+
+481
+00:19:54,400 --> 00:19:56,920
+về dưới làn,
+
+482
+00:19:58,720 --> 00:20:01,720
+dưới hạn của cái thằng này thì nó đếch như mình vừa đó,
+
+483
+00:20:01,720 --> 00:20:03,120
+rất là nhiều dưới hạn đi,
+
+484
+00:20:03,120 --> 00:20:04,560
+và kể cả là,
+
+485
+00:20:05,279 --> 00:20:07,120
+nó cũng sẽ dưới hạn mình về băng thông,
+
+486
+00:20:07,120 --> 00:20:09,680
+cũng như là về kiếm chúc,
+
+487
+00:20:12,120 --> 00:20:12,880
+ok,
+
+488
+00:20:13,240 --> 00:20:17,200
+với cái đến cái thứ 3,
+
+489
+00:20:17,240 --> 00:20:20,240
+thì là cái thứ 3 thì là bên AI factory của mình là,
+
+490
+00:20:20,759 --> 00:20:21,799
+là bên cung cấp đi,
+
+491
+00:20:22,160 --> 00:20:23,120
+thì vừa,
+
+492
+00:20:23,360 --> 00:20:26,240
+bọn này sẽ cấp cho mọi người cái VPS,
+
+493
+00:20:26,240 --> 00:20:28,559
+và sẽ có thể ảnh cấp mọi người cho VPS,
+
+494
+00:20:28,559 --> 00:20:30,200
+và mọi người toàn biết,
+
+495
+00:20:30,200 --> 00:20:31,759
+ở cái level nó hơi khó một chút,
+
+496
+00:20:31,759 --> 00:20:33,440
+level này thì sẽ là level mà,
+
+497
+00:20:33,759 --> 00:20:35,680
+bắt đầu là mọi người có thể kiếm tiền,
+
+498
+00:20:35,960 --> 00:20:40,880
+và khi mà mọi người kiếm tiền được từ application mọi người thì mọi người cũng sẽ phải bỏ ra cái chi phí gì đấy đúng không,
+
+499
+00:20:40,880 --> 00:20:41,840
+có nghĩa là để,
+
+500
+00:20:41,840 --> 00:20:42,880
+thóa là chi phí đầu tư,
+
+501
+00:20:43,640 --> 00:20:44,680
+thì khi mà thuê,
+
+502
+00:20:45,279 --> 00:20:46,880
+VPS thuê instance,
+
+503
+00:20:47,000 --> 00:20:48,560
+đặc biệt là AI instance,
+
+504
+00:20:48,800 --> 00:20:50,400
+thì sẽ mất một cái số lượng cost,
+
+505
+00:20:51,120 --> 00:20:52,680
+mà mọi người sẽ quản bí cost này,
+
+506
+00:20:52,680 --> 00:20:54,000
+và không chỉ quản lý về cost,
+
+507
+00:20:54,000 --> 00:20:57,320
+là toàn bộ các thứ như là cài cắm rồi,
+
+508
+00:20:57,560 --> 00:20:58,960
+setup về,
+
+509
+00:21:00,240 --> 00:21:02,240
+proxy rồi,
+
+510
+00:21:02,760 --> 00:21:05,080
+allow ai truy cập từ những đồ mê,
+
+511
+00:21:05,080 --> 00:21:06,800
+có thể là truy cập từ đồm,
+
+512
+00:21:06,800 --> 00:21:09,080
+từ chỗ máy của mình vào những đồ mê nào,
+
+513
+00:21:09,080 --> 00:21:11,560
+hay là allow những đồ mê nào truy cập vào máy của mình,
+
+514
+00:21:12,120 --> 00:21:15,120
+toàn bộ các cái config đấy là mọi người sẽ phải tự xử lý hết,
+
+515
+00:21:15,120 --> 00:21:16,120
+mọi người tự config,
+
+516
+00:21:16,599 --> 00:21:17,599
+cần biết,
+
+517
+00:21:18,479 --> 00:21:19,479
+khá là nhiều,
+
+518
+00:21:20,119 --> 00:21:22,839
+thường là anh em dev op thì sẽ ưa những cái sản phật như thế này,
+
+519
+00:21:22,839 --> 00:21:24,839
+à sẽ ưa những cái solution như thế này,
+
+520
+00:21:25,039 --> 00:21:26,519
+đó, và,
+
+521
+00:21:27,279 --> 00:21:29,599
+mọi người sẽ phải để ý về chi phí,
+
+522
+00:21:29,599 --> 00:21:32,239
+vì đặc biệt là hạ tầng về AI đi,
+
+523
+00:21:32,239 --> 00:21:33,359
+thì sẽ,
+
+524
+00:21:33,599 --> 00:21:35,719
+chi phí nó sẽ không rẻ được,
+
+525
+00:21:36,759 --> 00:21:37,559
+bên mình thì không đắt,
+
+526
+00:21:37,559 --> 00:21:38,599
+nhưng mà sẽ không rẻ được,
+
+527
+00:21:39,359 --> 00:21:40,359
+thì,
+
+528
+00:21:41,079 --> 00:21:43,799
+thêm nữa là cái việc setup thì nó mất thời gian,
+
+529
+00:21:43,799 --> 00:21:44,799
+và,
+
+530
+00:21:45,440 --> 00:21:49,559
+mọi người sẽ phải tự quan tâm về phần scale hay là domain,
+
+531
+00:21:49,559 --> 00:21:52,359
+thì đến cái tầm này thì về trả phí rồi đi,
+
+532
+00:21:52,359 --> 00:21:54,759
+cho nên là về domain là mọi người có thể kiểu,
+
+533
+00:21:54,759 --> 00:21:57,519
+tìm domain dev rồi sẽ giữ 1 cái domain đấy,
+
+534
+00:21:57,519 --> 00:21:59,039
+và toàn bộ là qua sự,
+
+535
+00:21:59,039 --> 00:22:00,839
+vì bản chất là chạy sim cloud server,
+
+536
+00:22:00,839 --> 00:22:04,119
+chạy sim cloud server bên trên hạ tầm của SIA, FGFactory,
+
+537
+00:22:04,119 --> 00:22:07,319
+thì mọi người sẽ không cần quan tâm về mặt là,
+
+538
+00:22:07,319 --> 00:22:10,639
+nảm bảo về kết nối về bang thông hay là về,
+
+539
+00:22:10,639 --> 00:22:11,839
+à,
+
+540
+00:22:12,359 --> 00:22:13,240
+mất điện,
+
+541
+00:22:13,279 --> 00:22:14,240
+mất,
+
+542
+00:22:14,240 --> 00:22:15,480
+gọi là app,
+
+543
+00:22:15,480 --> 00:22:16,960
+hoặc là tự nhiên mất mạng hay gì đấy,
+
+544
+00:22:16,960 --> 00:22:21,240
+kì toàn bộ những cái phần đấy là bên mình sẽ manage và có SIA,
+
+545
+00:22:21,240 --> 00:22:23,559
+có cái service agreement cho mọi người,
+
+546
+00:22:23,559 --> 00:22:25,720
+và mọi người có thể liên đọc là,
+
+547
+00:22:25,720 --> 00:22:29,160
+bên mình sẽ provide là sẽ uptime bao nhiêu phần trăm,
+
+548
+00:22:29,160 --> 00:22:30,759
+là hạ thần sẽ không,
+
+549
+00:22:30,759 --> 00:22:32,359
+hầu như là sẽ không bao giờ đau,
+
+550
+00:22:32,359 --> 00:22:34,400
+và luôn luôn cái application của mọi người sẽ nảm bảo là
+
+551
+00:22:34,400 --> 00:22:35,920
+không có khách hàng nào mà,
+
+552
+00:22:35,920 --> 00:22:37,920
+truy cập ở domain mà không dùng được,
+
+553
+00:22:37,920 --> 00:22:38,519
+đó,
+
+554
+00:22:38,519 --> 00:22:41,160
+khi 2 cái solution ở bên trên đấy,
+
+555
+00:22:41,200 --> 00:22:42,680
+là sẽ có khả năng là,
+
+556
+00:22:42,680 --> 00:22:44,440
+nhiều lúc là bị down time đi,
+
+557
+00:22:44,440 --> 00:22:45,080
+đó,
+
+558
+00:22:45,080 --> 00:22:46,000
+thì,
+
+559
+00:22:46,000 --> 00:22:47,880
+những khách hàng họ chạy vào mà không dùng được,
+
+560
+00:22:47,880 --> 00:22:49,480
+đấy là một cái rất là,
+
+561
+00:22:49,480 --> 00:22:51,759
+rất là đăng sợ đối với những người làm,
+
+562
+00:22:51,759 --> 00:22:53,240
+tính ný của service đúng không,
+
+563
+00:22:53,240 --> 00:22:54,920
+là,
+
+564
+00:22:54,920 --> 00:22:57,960
+chạy vào không dùng được là họ bỏng đi vính viễn không được phải lạ,
+
+565
+00:22:57,960 --> 00:23:01,880
+thì khi mà bắt đầu mình quan tâm đến việc là mình kiếm tiền từ service của mình,
+
+566
+00:23:01,880 --> 00:23:04,800
+đó, thì mọi người sẽ phải bỏ ra 1 phần ghi vĩ,
+
+567
+00:23:04,800 --> 00:23:06,000
+là ghi vĩ thuê,
+
+568
+00:23:06,000 --> 00:23:08,000
+1 cái VBS hay là cloud server,
+
+569
+00:23:09,000 --> 00:23:12,000
+thì đó là 3 cái level mà mình vừa nói,
+
+570
+00:23:15,000 --> 00:23:16,000
+ok,
+
+571
+00:23:19,000 --> 00:23:21,000
+khi với ở cái level 3 đi,
+
+572
+00:23:21,000 --> 00:23:25,000
+là với cái level mà mọi người đã quan tâm đến việc là kiếm tiền từ sản phẩm mình,
+
+573
+00:23:25,000 --> 00:23:29,000
+có nghĩa là mọi người đã thực sự là mọi người thuê server,
+
+574
+00:23:29,000 --> 00:23:31,000
+người thuê hạ tầm để hốt sản phẩm lên,
+
+575
+00:23:31,000 --> 00:23:34,000
+thì sẽ có những cái,
+
+576
+00:23:34,000 --> 00:23:37,000
+chở lại về những cái issue như sau,
+
+577
+00:23:37,000 --> 00:23:41,000
+là thứ nhất là làm thế nào để kiểm soát về chi phí,
+
+578
+00:23:41,000 --> 00:23:44,000
+bên mình thì trong cấp cung cấp là nếu mọi người tự hốt đi,
+
+579
+00:23:44,000 --> 00:23:47,000
+thì mọi người tự hốt cái,
+
+580
+00:23:47,000 --> 00:23:51,000
+tệ cái solution của mọi người lên mà dạng AI mà muốn bỏ mật đi,
+
+581
+00:23:51,000 --> 00:23:52,000
+thì dùng VBS,
+
+582
+00:23:52,000 --> 00:23:55,000
+có những cái con gắn vào là những con GPU to,
+
+583
+00:23:55,000 --> 00:23:59,000
+còn nếu mà mộ ẩm những cái dạng là mọi người đẹp,
+
+584
+00:23:59,000 --> 00:24:01,000
+app, agent đi,
+
+585
+00:24:01,000 --> 00:24:05,000
+thì mình bên FDAA Factory cung cấp 1 cái dịch vụ là serverless,
+
+586
+00:24:05,000 --> 00:24:08,000
+hay sắp tới thì còn gọi là token factory,
+
+587
+00:24:08,000 --> 00:24:12,000
+chắc là lá nữa thì mình sẽ để mô về cái token factory đấy,
+
+588
+00:24:12,000 --> 00:24:15,000
+thì đại loại là mình sẽ hốt sẵn lên,
+
+589
+00:24:15,000 --> 00:24:18,000
+những AI API,
+
+590
+00:24:18,000 --> 00:24:21,000
+AI LM API,
+
+591
+00:24:21,000 --> 00:24:23,000
+thì mọi người có thể cắm vào các con agent cái code,
+
+592
+00:24:23,000 --> 00:24:27,000
+để code hay là để chạy agent system hay là chạy board,
+
+593
+00:24:27,000 --> 00:24:30,000
+rơ rơ gì đó, thì bên mình cũng cung cấp cả những phần đấy đó,
+
+594
+00:24:30,000 --> 00:24:33,000
+thì khi mà mọi người bắt đầu là quan tâm đến việc là
+
+595
+00:24:33,000 --> 00:24:36,000
+sao cho khách hàng, mọi người phải kiểm soát vườn chi phí,
+
+596
+00:24:36,000 --> 00:24:39,000
+bởi vì nếu không đẩy ý là giả dụ nhỏ có những lúc mà
+
+597
+00:24:39,000 --> 00:24:41,000
+nó cao tải hay thấp tải đi,
+
+598
+00:24:41,000 --> 00:24:43,000
+có những lúc mà mấy chục người vào một lúc,
+
+599
+00:24:43,000 --> 00:24:44,000
+cùng gọi request,
+
+600
+00:24:44,000 --> 00:24:46,000
+nhưng mà có những lúc mà giả dụ nhờ đêm,
+
+601
+00:24:46,000 --> 00:24:48,000
+mà app của mọi người đi ploy ở Việt Nam,
+
+602
+00:24:48,000 --> 00:24:50,000
+thì đến đêm không ai gọi nữa,
+
+603
+00:24:50,000 --> 00:24:53,000
+thì lúc đấy nếu mà cứ bật nhiều instant lend để to lên
+
+604
+00:24:53,000 --> 00:24:55,000
+để phục vụ nhiều người dùng ấy,
+
+605
+00:24:55,000 --> 00:24:56,000
+thì nó lại phí,
+
+606
+00:24:56,000 --> 00:24:59,000
+thì cái về phần config này mọi người phải đẩy ý,
+
+607
+00:24:59,000 --> 00:25:02,000
+để ý về chi phí, để ý về rate limit,
+
+608
+00:25:02,000 --> 00:25:05,000
+cách 2 nữa là về phần date app privacy,
+
+609
+00:25:05,000 --> 00:25:08,000
+nếu là dạy ủy như là mọi người hốt,
+
+610
+00:25:08,000 --> 00:25:11,000
+mọi người deploy solution bằng n-group,
+
+611
+00:25:11,000 --> 00:25:13,000
+theo scale gì đó,
+
+612
+00:25:13,000 --> 00:25:18,000
+cầm cái đó đi demo hoặc đi yêu cầu cho khách hàng,
+
+613
+00:25:18,000 --> 00:25:22,000
+thì đặc biệt là các bế biến khách hàng là banh
+
+614
+00:25:22,000 --> 00:25:26,000
+hay là healthcare mà những bên quan tâm về dưới ở quán nhân ấy,
+
+615
+00:25:26,000 --> 00:25:29,000
+thì họ sẽ rất là quan tâm, họ sẽ dợp đẩy ý vào thế,
+
+616
+00:25:29,000 --> 00:25:30,000
+và sẽ không ok.
+
+617
+00:25:30,000 --> 00:25:31,000
+Và khi mà mọi người demo,
+
+618
+00:25:31,000 --> 00:25:35,000
+POC, trào hàng cho những bên mà yêu cầu dữ liệu,
+
+619
+00:25:35,000 --> 00:25:39,000
+thì nhập yêu cầu mà dữ liệu,
+
+620
+00:25:39,000 --> 00:25:42,000
+thì mọi người sẽ để ý về kiếp việc tọa mặt này.
+
+621
+00:25:42,000 --> 00:25:43,000
+Bằng cách là,
+
+622
+00:25:43,000 --> 00:25:45,000
+khi giả quyết phần này,
+
+623
+00:25:45,000 --> 00:25:50,000
+bằng cách là sẽ cần phải khó 1 cái isolate về hạ tâm thôi,
+
+624
+00:25:50,000 --> 00:25:53,000
+còn có thể là mình sẽ phải dùng hả mức level 3,
+
+625
+00:25:53,000 --> 00:25:54,000
+hả level 1, 2 thì,
+
+626
+00:25:54,000 --> 00:25:58,000
+nếu khách hàng họ không yêu cầu đi, thì ok.
+
+627
+00:25:58,000 --> 00:26:01,000
+Ở đây thì mình chờ lại cái level 1 chút đi.
+
+628
+00:26:01,000 --> 00:26:06,000
+Thế 3 cái level này không phải là che theo level level rep nhé.
+
+629
+00:26:06,000 --> 00:26:08,000
+Có nghĩa là dạ dụ như là mọi người biết ít,
+
+630
+00:26:08,000 --> 00:26:09,000
+thì mọi người dùng cái 1,
+
+631
+00:26:09,000 --> 00:26:10,000
+mọi người biết nhiều thì dùng cái 3,
+
+632
+00:26:10,000 --> 00:26:11,000
+mình thì mình không nghĩ vậy.
+
+633
+00:26:11,000 --> 00:26:13,000
+Có nghĩa là mọi người không nghĩa,
+
+634
+00:26:13,000 --> 00:26:16,000
+kiểu, nếu mà chuyên nghiệp thì và COT nhiều,
+
+635
+00:26:16,000 --> 00:26:17,000
+biết nhiều về công nghệ,
+
+636
+00:26:17,000 --> 00:26:19,000
+thì dùng từ level 1 đến level 3
+
+637
+00:26:19,000 --> 00:26:21,000
+là siễn nhất, thì cái đấy thì mình không đổ bị ít.
+
+638
+00:26:21,000 --> 00:26:23,000
+Bản thân mình hoặc là anh em,
+
+639
+00:26:23,000 --> 00:26:27,000
+dev bnfci, mọi người vẫn dùng
+
+640
+00:26:27,000 --> 00:26:28,000
+cái 3 thứ này.
+
+641
+00:26:28,000 --> 00:26:30,000
+Có nghĩa là về đơn giản,
+
+642
+00:26:30,000 --> 00:26:32,000
+nếu mà mọi người có những application
+
+643
+00:26:32,000 --> 00:26:33,000
+mà họ không yêu cầu về bản mật,
+
+644
+00:26:33,000 --> 00:26:35,000
+không yêu cầu về scale,
+
+645
+00:26:35,000 --> 00:26:37,000
+không yêu cầu về iSolution quá cao,
+
+646
+00:26:37,000 --> 00:26:39,000
+thì mình không cần phải tuyết cloud,
+
+647
+00:26:39,000 --> 00:26:40,000
+sâu, vô lần cả.
+
+648
+00:26:40,000 --> 00:26:43,000
+Mà đơn giản là mình để cho họ dùng thử
+
+649
+00:26:43,000 --> 00:26:46,000
+với cái scale của tâm đôi đấy 1 đôi 3 người
+
+650
+00:26:46,000 --> 00:26:47,000
+mà dùng thôi.
+
+651
+00:26:47,000 --> 00:26:48,000
+Và họ biết ý tưởng mình,
+
+652
+00:26:48,000 --> 00:26:50,000
+xong sau đấy bắt đầu phát triển sau,
+
+653
+00:26:50,000 --> 00:26:53,000
+thì mình có thể để dữ ở level 2 thởi mái.
+
+654
+00:26:53,000 --> 00:26:55,000
+Nhưng mà khi mà production họ đã yêu cầu
+
+655
+00:26:55,000 --> 00:26:59,000
+giả dữ các bên bắt, bên sở therasi diễn hạn,
+
+656
+00:26:59,000 --> 00:27:01,000
+bên mình có rất nhiều khách hàng,
+
+657
+00:27:01,000 --> 00:27:03,000
+họ cần bỏ mật dữ liệu,
+
+658
+00:27:03,000 --> 00:27:05,000
+và họ có một số lượng người dùng rất cao.
+
+659
+00:27:05,000 --> 00:27:07,000
+Lúc đấy mình bắt đầu quan tâm đến cái level 3.
+
+660
+00:27:07,000 --> 00:27:09,000
+Đấy là 1 cái remind.
+
+661
+00:27:12,000 --> 00:27:14,000
+Vấn đề thứ nhất mình nói vừa rồi,
+
+662
+00:27:14,000 --> 00:27:16,000
+kiểm soát bị chi phí này.
+
+663
+00:27:16,000 --> 00:27:18,000
+Cái thứ 2 là bỏ mật dữ liệu,
+
+664
+00:27:18,000 --> 00:27:20,000
+nếu mà serve cho các khách hàng
+
+665
+00:27:20,000 --> 00:27:23,000
+có dữ liệu cá nhân họ quan tâm về mật.
+
+666
+00:27:23,000 --> 00:27:25,000
+Và cái thứ 3 nữa,
+
+667
+00:27:25,000 --> 00:27:27,000
+nó cũng xem xem như ý hại một chút đi,
+
+668
+00:27:27,000 --> 00:27:32,000
+nhưng mà không chỉ là lời khuyên khi mà mọi người đi lo cho khách hàng nữa,
+
+669
+00:27:32,000 --> 00:27:34,000
+mà nó là lột pháp,
+
+670
+00:27:34,000 --> 00:27:37,000
+tóm lại là các trách hàng liên quan đến tài chính,
+
+671
+00:27:37,000 --> 00:27:39,000
+liên quan đến ngân hàng.
+
+672
+00:27:39,000 --> 00:27:42,000
+Giờ dữ cho mọi người demo một con app AI app đi,
+
+673
+00:27:42,000 --> 00:27:45,000
+mà hỏi đáp dữ liệu gì đấy liên quan đến tài chính,
+
+674
+00:27:45,000 --> 00:27:47,000
+mọi người demo cho F88, FE,
+
+675
+00:27:47,000 --> 00:27:51,000
+hay là Ben, Banking, Mb,
+
+676
+00:27:51,000 --> 00:27:53,000
+FB Bank gì đó trường hạn.
+
+677
+00:27:53,000 --> 00:27:58,000
+Hoặc là đơn giản là các có những ích cuộc thi mà được mở bởi các bên công ty,
+
+678
+00:27:58,000 --> 00:28:01,000
+các bên enterprise lớn chỗ đệ,
+
+679
+00:28:01,000 --> 00:28:05,000
+thì solution của mọi người cũng nên đảm bảo về mật dữ liệu và mật vời dữ liệu.
+
+680
+00:28:05,000 --> 00:28:07,000
+Có nghĩa là hạ tầng riêng.
+
+681
+00:28:07,000 --> 00:28:12,000
+Chứ mình không gọi thẳng API gọi sang nở,
+
+682
+00:28:12,000 --> 00:28:15,000
+Chrome hay là Gemini gì đó,
+
+683
+00:28:15,000 --> 00:28:18,000
+thì bên Ben, Banking họ sẽ không đồng ý việc được.
+
+684
+00:28:19,000 --> 00:28:23,000
+Ok, thì giải quyết những vấn đề này,
+
+685
+00:28:23,000 --> 00:28:27,000
+thì mình giới thiệu cho mọi người một chút về FET AI Factory.
+
+686
+00:28:27,000 --> 00:28:31,000
+Đây, thì mình có để slide này ở đây,
+
+687
+00:28:31,000 --> 00:28:33,000
+một chút đi mọi người thể quét slide này.
+
+688
+00:28:33,000 --> 00:28:37,000
+Bên mình thì đó, thì như vắt đầu mình đã giới thiệu là
+
+689
+00:28:37,000 --> 00:28:40,000
+nền tảng AI Cloud, mình cũng cấp hạ từng GPU,
+
+690
+00:28:40,000 --> 00:28:45,000
+và gần đây thì chúng mình AI Factory là partner chính thức
+
+691
+00:28:45,000 --> 00:28:47,000
+của Nvidia.
+
+692
+00:28:47,000 --> 00:28:50,000
+Cụ thể là tất cả những dòng GPU mới nhất tối tương nhất,
+
+693
+00:28:50,000 --> 00:28:52,000
+thì sẽ về bên mình chứ.
+
+694
+00:28:52,000 --> 00:28:54,000
+Đứng gặn như vậy.
+
+695
+00:28:54,000 --> 00:29:00,000
+Lợi thế của mình so với các bên,
+
+696
+00:29:00,000 --> 00:29:04,000
+như LRS, GCP đi, sẽ có một vài cái lợi thế nhỏ nhỏ.
+
+697
+00:29:04,000 --> 00:29:06,000
+Các bên đó thì họ rất là to rồi,
+
+698
+00:29:06,000 --> 00:29:10,000
+nhưng bên mình thì để tồn tại và để phục vụ được các khách hàng của mình,
+
+699
+00:29:10,000 --> 00:29:13,000
+thì sẽ có những lợi thế thứ nhất là bên mình khá là dễ sử dụng.
+
+700
+00:29:13,000 --> 00:29:17,000
+Lát nữa mình sẽ demo cái lên cái cổng sản phẩm,
+
+701
+00:29:17,000 --> 00:29:20,000
+tét phòng của mình để demo đi để dùng thứ trên đấy.
+
+702
+00:29:20,000 --> 00:29:23,000
+Mọi người sẽ có thể thấy là dùng khá dễ,
+
+703
+00:29:23,000 --> 00:29:27,000
+nhưng mình không cần phải có kiếm thức về tích quá là nhiều.
+
+704
+00:29:27,000 --> 00:29:31,000
+Nhưng là dạ đúng nhau mọi người chui dùng GCP,
+
+705
+00:29:31,000 --> 00:29:34,000
+hay là LRS thì cần biết là sớm vịt gì dùng cho cái gì.
+
+706
+00:29:34,000 --> 00:29:36,000
+Còn bên mình thì là đơn giản hạ từng AI,
+
+707
+00:29:36,000 --> 00:29:39,000
+mọi người sẽ có những sản phẩm, có những tét phòng như vậy,
+
+708
+00:29:39,000 --> 00:29:42,000
+chạy vào dùng thì nó khá dùng.
+
+709
+00:29:42,000 --> 00:29:44,000
+Cái thứ hai nữa là nếu mọi người là startup
+
+710
+00:29:44,000 --> 00:29:47,000
+hoặc là đang solution, mọi người muốn chào cho khách hàng trong nước,
+
+711
+00:29:47,000 --> 00:29:51,000
+thì chắc chắn là nó sẽ giải quyết cái vấn đề đến như trước đây,
+
+712
+00:29:51,000 --> 00:29:53,000
+mình để cập này, giải quyết cái vấn đề là đảm đảo với pháp luật.
+
+713
+00:29:53,000 --> 00:29:55,000
+Còn nghe đảm đảo với cái nghiệp định 13,
+
+714
+00:29:55,000 --> 00:30:02,000
+là bên mình thì đại tầm ở FDGFactory thì có hạ tầm ở Việt Nam và Nhật.
+
+715
+00:30:02,000 --> 00:30:04,000
+Thì nếu mọi người chào cho khách nhật đi,
+
+716
+00:30:04,000 --> 00:30:07,000
+thì mọi người có thể tự tin là mình hạ dùng hạ tầm của AI Factory,
+
+717
+00:30:07,000 --> 00:30:08,000
+mình có hợp phú được khách nhật,
+
+718
+00:30:08,000 --> 00:30:11,000
+mà không phải lo là dưới liệu bị gọi là ngoài.
+
+719
+00:30:11,000 --> 00:30:16,000
+Vì cái thứ ba nữa là một cái lợi thiết rất là mạnh của FDGFactory là về phần chi phí.
+
+720
+00:30:16,000 --> 00:30:17,000
+Đó.
+
+721
+00:30:20,000 --> 00:30:21,000
+Ok.
+
+722
+00:30:25,000 --> 00:30:27,000
+Trước khi mà vào cái mục tiếp theo đi,
+
+723
+00:30:27,000 --> 00:30:30,000
+nó về phần tốt cần và sát phát cái vòng đề phát triển thẩm phẩm đi,
+
+724
+00:30:30,000 --> 00:30:34,000
+thì mình sẽ demo về cái cổng sản phẩm AI Factory của mình,
+
+725
+00:30:34,000 --> 00:30:36,000
+nó sẽ gồm có những cái sơ biết gì.
+
+726
+00:30:37,000 --> 00:30:42,000
+Nãy giờ nói liên tục, thì mình cũng không chích chát rồi nào.
+
+727
+00:30:42,000 --> 00:30:45,000
+Mọi người có câu hỏi gì không?
+
+728
+00:30:46,000 --> 00:30:47,000
+Record này.
+
+729
+00:30:49,000 --> 00:30:50,000
+Ok.
+
+730
+00:30:51,000 --> 00:30:53,000
+Có rất nhiều câu hỏi và thấp mắc,
+
+731
+00:30:53,000 --> 00:30:56,000
+nhưng nãy giờ mình mà nói mình cũng không đọc chát lắm.
+
+732
+00:30:56,000 --> 00:30:57,000
+Ok.
+
+733
+00:30:57,000 --> 00:31:01,000
+Chắc là cái phần này thì ra nữa mình sẽ đi từ từ và hỏi sau.
+
+734
+00:31:02,000 --> 00:31:04,000
+Ok.
+
+735
+00:31:04,000 --> 00:31:06,000
+Mình sẽ share vào này một chút.
+
+736
+00:31:11,000 --> 00:31:16,000
+Anh Dien ơi, có một bạn đang dưa tay và có một bạn thì bạn có hỏi lần thứ 2 rồi.
+
+737
+00:31:16,000 --> 00:31:23,000
+Bạn hỏi rằng là good, bằng clou hay là hoặc python để truy cập data,
+
+738
+00:31:23,000 --> 00:31:25,000
+thì có được coi là lụn data không?
+
+739
+00:31:26,000 --> 00:31:28,000
+Thì bạn hỏi lần thứ 2 rồi,
+
+740
+00:31:28,000 --> 00:31:30,000
+cho nên là anh có thể chẳng lời cho bạn không ạ?
+
+741
+00:31:30,000 --> 00:31:31,000
+Đúng rồi.
+
+742
+00:31:31,000 --> 00:31:33,000
+Thế ổn đúng không?
+
+743
+00:31:33,000 --> 00:31:35,000
+Tổn ứng phớt.
+
+744
+00:31:35,000 --> 00:31:36,000
+Hảnh rồi ạ?
+
+745
+00:31:37,000 --> 00:31:38,000
+Ok.
+
+746
+00:31:40,000 --> 00:31:44,000
+Good, bằng clou, hoặc là python để truy cập data,
+
+747
+00:31:44,000 --> 00:31:47,000
+thì có như lụn data không?
+
+748
+00:31:48,000 --> 00:31:50,000
+Về câu hỏi này đi.
+
+749
+00:31:52,000 --> 00:31:56,000
+Good, bằng clou và python để truy cập data.
+
+750
+00:31:56,000 --> 00:32:00,000
+Không nghĩa là ý của bạn là cái ý là code bằng clou và python,
+
+751
+00:32:00,000 --> 00:32:02,000
+hay là ý về truy cập data?
+
+752
+00:32:02,000 --> 00:32:04,000
+Là sao vậy?
+
+753
+00:32:04,000 --> 00:32:06,000
+Già dụ như là code và python để truy cập data,
+
+754
+00:32:06,000 --> 00:32:09,000
+thì mình hiểu ở đây không phải là bạn dùng code và python,
+
+755
+00:32:09,000 --> 00:32:12,000
+sau đó bạn chuyển vào một trang web gì đấy ạ?
+
+756
+00:32:12,000 --> 00:32:16,000
+Sau đó nó sẽ trả lời lại một cái,
+
+757
+00:32:16,000 --> 00:32:20,000
+trả lại cho bạn các dòng code và thay đổi trên code bay của bạn đúng không?
+
+758
+00:32:20,000 --> 00:32:23,000
+Tóm lại là câu chuyện là về code bằng clou và python.
+
+759
+00:32:27,000 --> 00:32:30,000
+Thì tốt về là ý gì đi nữa đi.
+
+760
+00:32:30,000 --> 00:32:34,000
+Ok, nhập lệnh hàm tóm lại là cái...
+
+761
+00:32:35,000 --> 00:32:37,000
+Về code agent thì về bản chất,
+
+762
+00:32:37,000 --> 00:32:39,000
+agent là gì chắc là mọi người cũng biết rồi không?
+
+763
+00:32:39,000 --> 00:32:42,000
+Thì mình để nói lại một chút ở phần này về code agent đi là,
+
+764
+00:32:42,000 --> 00:32:45,000
+là có dạng mọi người dùng code, hay là anti-gravity,
+
+765
+00:32:45,000 --> 00:32:48,000
+thì bên trong đấy là cái ID về cả một vật chất mọi người,
+
+766
+00:32:48,000 --> 00:32:50,000
+đơn giản là cái ID,
+
+767
+00:32:50,000 --> 00:32:53,000
+là một cái môi trường mà con agent nó sẽ hoạt động,
+
+768
+00:32:53,000 --> 00:32:58,000
+agent nó sẽ vùng có rất là nhiều prompt, system prompt, agent prompt các thứ,
+
+769
+00:32:58,000 --> 00:33:03,000
+và nó có thể kiểu dùng tune, dùng các tune,
+
+770
+00:33:03,000 --> 00:33:06,000
+define, có rất là nhiều mcp đi,
+
+771
+00:33:06,000 --> 00:33:09,000
+thì đủ các loại thứ mà con agent nó có thể dùng,
+
+772
+00:33:09,000 --> 00:33:11,000
+thì bản chất là náu của con agent,
+
+773
+00:33:11,000 --> 00:33:13,000
+náu của mấy cái bọn code,
+
+774
+00:33:13,000 --> 00:33:16,000
+code, open code, anti-gravity,
+
+775
+00:33:16,000 --> 00:33:18,000
+náu của nó là những con L em,
+
+776
+00:33:18,000 --> 00:33:21,000
+náu của nó là mọi người dào thụ,
+
+777
+00:33:21,000 --> 00:33:24,000
+mọi người đi config mấy cái endpoint,
+
+778
+00:33:24,000 --> 00:33:27,000
+thì mọi người sẽ thấy là anthropic base URL,
+
+779
+00:33:27,000 --> 00:33:29,000
+hay là openAI base URL,
+
+780
+00:33:29,000 --> 00:33:34,000
+thì đấy là cái lúc mà con agent nó sẽ đợt lắp cái náu của nó vào,
+
+781
+00:33:34,000 --> 00:33:37,000
+mà cụ thể là những con môi muốn ưu lớn,
+
+782
+00:33:37,000 --> 00:33:39,000
+thì đó, đấy là về code agent,
+
+783
+00:33:39,000 --> 00:33:41,000
+khi mà,
+
+784
+00:33:41,000 --> 00:33:45,000
+khi mà con agent nó đã đọc code bay của bạn,
+
+785
+00:33:45,000 --> 00:33:47,000
+để mà nó ra được một output gì đấy,
+
+786
+00:33:47,000 --> 00:33:48,000
+nó cần hiểu code của bạn,
+
+787
+00:33:48,000 --> 00:33:51,000
+thì có nghĩa là nó đã lấy code bay của bạn để nó truyền,
+
+788
+00:33:51,000 --> 00:33:54,000
+truyền vào một cái đống prompt rất là to,
+
+789
+00:33:54,000 --> 00:33:56,000
+xong sau đấy là gửi lại về bên server,
+
+790
+00:33:56,000 --> 00:33:58,000
+thì toàn bộ cái phần đấy sẽ được inference,
+
+791
+00:33:58,000 --> 00:34:01,000
+sẽ được chạy forward qua L em,
+
+792
+00:34:01,000 --> 00:34:04,000
+thì về bản chất là đã lộ dữ liệu rồi.
+
+793
+00:34:04,000 --> 00:34:07,000
+Đó, nhưng mà các bên như clots hay là openAI,
+
+794
+00:34:07,000 --> 00:34:09,000
+họ có một cái cam kết,
+
+795
+00:34:09,000 --> 00:34:13,000
+là không lưu bất kì dữ liệu dữ liệu của mọi người,
+
+796
+00:34:13,000 --> 00:34:15,000
+và bên mình cũng vậy,
+
+797
+00:34:15,000 --> 00:34:18,000
+mình mèm tia factory nếu mọi người dùng gì cụ AI influence,
+
+798
+00:34:18,000 --> 00:34:20,000
+AI token này,
+
+799
+00:34:20,000 --> 00:34:24,000
+thì mình cũng là người ở trong AI factory,
+
+800
+00:34:24,000 --> 00:34:26,000
+và mình không thể nào lấy được quen đậm bạn,
+
+801
+00:34:26,000 --> 00:34:28,000
+cái đấy là lệnh,
+
+802
+00:34:28,000 --> 00:34:30,000
+cái đấy là một cái cam kết,
+
+803
+00:34:30,000 --> 00:34:32,000
+tất cả những cái gì ấy,
+
+804
+00:34:32,000 --> 00:34:33,000
+mà mình có thể trả về trong mọi người,
+
+805
+00:34:33,000 --> 00:34:35,000
+là mọi người dùng hết bao nhiêu token thôi,
+
+806
+00:34:35,000 --> 00:34:37,000
+còn đôi là đã chạy vào con L em,
+
+807
+00:34:37,000 --> 00:34:39,000
+là mình không biết là mọi người đang gọi gì cả,
+
+808
+00:34:39,000 --> 00:34:41,000
+thì mình không biết được là,
+
+809
+00:34:41,000 --> 00:34:43,000
+về bản chất là trong nước đi,
+
+810
+00:34:43,000 --> 00:34:45,000
+mình có thể cam kết được điều đấy,
+
+811
+00:34:45,000 --> 00:34:47,000
+và nhà nước mình có thể check được AI factory,
+
+812
+00:34:47,000 --> 00:34:49,000
+nhưng nếu mà clots đi,
+
+813
+00:34:49,000 --> 00:34:51,000
+giả tự nhiên là nó có lưu dữ liệu của mọi người,
+
+814
+00:34:51,000 --> 00:34:53,000
+thì mình không thể biết được,
+
+815
+00:34:53,000 --> 00:34:55,000
+nó không có một cái evidence cả,
+
+816
+00:34:55,000 --> 00:34:57,000
+thì luật của nhà nước mình,
+
+817
+00:34:57,000 --> 00:35:00,000
+là khi mà bên openAI hay là clots,
+
+818
+00:35:00,000 --> 00:35:03,000
+về bản chất là để nó chạy,
+
+819
+00:35:03,000 --> 00:35:05,000
+nó hoạt động được trên quốc bệ của bạn,
+
+820
+00:35:05,000 --> 00:35:07,000
+nó phải đọc quốc bệ của bạn rồi,
+
+821
+00:35:07,000 --> 00:35:10,000
+nó phải lấy quốc bệ của bạn để nó gửi về bên server của chúng nó,
+
+822
+00:35:10,000 --> 00:35:12,000
+thì về bản chất là lưu dữ liệu rồi,
+
+823
+00:35:12,000 --> 00:35:15,000
+là dữ liệu đã được gửi sang bên kia bên dưới rồi,
+
+824
+00:35:15,000 --> 00:35:17,000
+thì đối với các bên,
+
+825
+00:35:17,000 --> 00:35:19,000
+luật ở Việt Nam, gị định 13,
+
+826
+00:35:19,000 --> 00:35:21,000
+thì đã loại là liên quan đến truyền thông thông tin,
+
+827
+00:35:21,000 --> 00:35:23,000
+báo chí, banh kinh,
+
+828
+00:35:23,000 --> 00:35:26,000
+rồi một vài cái bên mà dữ,
+
+829
+00:35:26,000 --> 00:35:28,000
+tóm lại là sản phẩm công nghệ,
+
+830
+00:35:28,000 --> 00:35:32,000
+mà sử dụng dữ liệu khách hàng để hoạt động đấy,
+
+831
+00:35:32,000 --> 00:35:34,000
+mà những cái dữ liệu đấy,
+
+832
+00:35:34,000 --> 00:35:36,000
+kể cả là clots đi,
+
+833
+00:35:36,000 --> 00:35:38,000
+được truyền sang bên server bên nước ngoài,
+
+834
+00:35:38,000 --> 00:35:40,000
+được, đọc.
+
+835
+00:35:40,000 --> 00:35:44,000
+Thì đấy là các cái service mà cho các lĩnh vực,
+
+836
+00:35:44,000 --> 00:35:48,000
+nó nhạy cả, còn giả dụng như là application của bạn phục vụ về
+
+837
+00:35:48,000 --> 00:35:50,000
+giáo dục,
+
+838
+00:35:50,000 --> 00:35:52,000
+hay là về social gì đấy đi,
+
+839
+00:35:52,000 --> 00:35:54,000
+thì mọi người vẫn có thể dùng clots,
+
+840
+00:35:54,000 --> 00:35:56,000
+hay là gtd gì đấy.
+
+841
+00:35:58,000 --> 00:36:00,000
+Ok.
+
+842
+00:36:00,000 --> 00:36:04,000
+Các câu hỏi là làm sao để đảm bảo
+
+843
+00:36:04,000 --> 00:36:06,000
+FTT nhân viên không thể truy cập data,
+
+844
+00:36:06,000 --> 00:36:10,000
+và cái đấy thì mình bên mình sẽ có những certificate,
+
+845
+00:36:10,000 --> 00:36:13,000
+nếu mà bạn quan tâm ấy thì mình có thể gửi cho bạn
+
+846
+00:36:13,000 --> 00:36:15,000
+dương một cái service offering mình,
+
+847
+00:36:15,000 --> 00:36:17,000
+đưa ra những certificate đấy,
+
+848
+00:36:17,000 --> 00:36:19,000
+đó, và thế nào,
+
+849
+00:36:19,000 --> 00:36:22,000
+ở trong nước và nhà nước mình có phép mà,
+
+850
+00:36:22,000 --> 00:36:24,000
+thì ok thôi.
+
+851
+00:36:24,000 --> 00:36:27,000
+Mình nghĩ là câu trở lời đấy là đủ thẳm Ản rồi.
+
+852
+00:36:27,000 --> 00:36:29,000
+Ok, chắc mình sẽ đi tiếp thôi,
+
+853
+00:36:29,000 --> 00:36:31,000
+còn sắp cháy thời gian đến nơi rồi.
+
+854
+00:36:31,000 --> 00:36:33,000
+Mọi người có thể mà hình mình cũng được.
+
+855
+00:36:33,000 --> 00:36:35,000
+Chắc mình sẽ đi tiếp thôi.
+
+856
+00:36:35,000 --> 00:36:37,000
+Chắc mình sẽ đi tiếp thôi.
+
+857
+00:36:39,000 --> 00:36:42,000
+Cho mình hỏi là mình đang build sản phẩm
+
+858
+00:36:42,000 --> 00:36:44,000
+liên quan đến truy chút không gốc,
+
+859
+00:36:44,000 --> 00:36:46,000
+thì hiện tại mình đang scale trên Google và Private,
+
+860
+00:36:46,000 --> 00:36:48,000
+thì thấy là chỉ phí nó khá là cao,
+
+861
+00:36:48,000 --> 00:36:51,000
+cũng đang muốn tìm 1 scale
+
+862
+00:36:51,000 --> 00:36:53,000
+bỏ 1 chiếc liệu trong nước được cái thứ,
+
+863
+00:36:53,000 --> 00:36:55,000
+thì thì...
+
+864
+00:36:55,000 --> 00:36:57,000
+chắc mình sẽ đi đi học tịch của mình.
+
+865
+00:36:57,000 --> 00:36:59,000
+FTT,
+
+866
+00:36:59,000 --> 00:37:01,000
+Thật-vinh.
+
+867
+00:37:01,000 --> 00:37:05,219
+thì cái phần này chắc là lan nữa mình sẽ có một cái cộng đồng
+
+868
+00:37:05,219 --> 00:37:09,599
+và lan nữa mọi người sẽ chạy vào người quen và có thể liên hệ trực tiếp với chính mình và team mình
+
+869
+00:37:09,599 --> 00:37:12,840
+Đó, qua Discord hoặc là có thể liên hệ trực tiếp với mình luôn
+
+870
+00:37:12,840 --> 00:37:16,119
+Ok, mình sẽ xin phép đi tiếp nhá
+
+871
+00:37:16,119 --> 00:37:21,000
+cái này, cái phần này cũng khá là hay, nếu mà người có nhiều câu thực tế thì lan nữa mình sẽ nói tiếp
+
+872
+00:37:21,000 --> 00:37:25,239
+Ok, chắc là mọi người thấy màn hình của mình đúng không?
+
+873
+00:37:25,239 --> 00:37:26,840
+Thấy màn hình ở bên...
+
+874
+00:37:26,840 --> 00:37:29,440
+...tí cloud đúng không?
+
+875
+00:37:30,000 --> 00:37:37,159
+Ok, đây là bên hạ tầng ở FDF Factory thì mình có một cái cổng như thế này
+
+876
+00:37:37,159 --> 00:37:40,639
+Hiện tại thì nói là version 1 thì sắp tới sẽ lên một cái version tiếp theo nữa
+
+877
+00:37:40,639 --> 00:37:46,200
+cảm giác là nó sẽ chia kỷ hơn về organization, user, tên em thực kiếp
+
+878
+00:37:46,200 --> 00:37:48,920
+Hiện tại thì đang ở version 1
+
+879
+00:37:48,920 --> 00:37:56,320
+Các cái mình sẽ nói về các cái sơ vít chính mà FDF Factory offer
+
+880
+00:37:56,400 --> 00:38:02,080
+Và khi mà mọi người, các bạn là thí sinh
+
+881
+00:38:02,080 --> 00:38:05,280
+nếu mà sắp tới có ý linh thám dự AI Innovation Challenge
+
+882
+00:38:05,280 --> 00:38:08,120
+thì các bạn sẽ dùng trên hạ tầng này cho nên mình sẽ giới thiệu mọi người
+
+883
+00:38:08,120 --> 00:38:11,320
+H希望 mọi người để ý ký một chút về phần này
+
+884
+00:38:11,320 --> 00:38:14,519
+thì sau này dùng cho dễ thì
+
+885
+00:38:14,519 --> 00:38:19,680
+Đầu tiên là chúng mình chia ra có các cái sơ vít thứ nhất là GPU VM, GPU Container
+
+886
+00:38:19,680 --> 00:38:24,320
+GPU VM là mọi người có riêng một cái máy ảo
+
+887
+00:38:24,320 --> 00:38:28,240
+Mọi người tự setup về Security Group
+
+888
+00:38:28,240 --> 00:38:30,840
+Pellout truy cập từ đâu đến đâu
+
+889
+00:38:30,840 --> 00:38:39,240
+Còn GPU Container, ở dưới là hạ spron ra các con container của Kubernetes, Catameth
+
+890
+00:38:39,240 --> 00:38:45,519
+thì sẽ khá là viện cho mọi người khi mà deploy và open cái sản phẩm của mình cho user
+
+891
+00:38:45,519 --> 00:38:52,320
+Ngoài ra thì có một sản phẩm mà dựa trên GPU Container
+
+892
+00:38:52,320 --> 00:38:57,880
+Nó là AI Notebook, AI Notebook về bản chất là chúng mình cũng config trên một con GPU Container
+
+893
+00:38:57,880 --> 00:39:01,360
+Kì cái AI Notebook này nó giống như là go-collab
+
+894
+00:39:01,360 --> 00:39:04,320
+nhưng mà tuy nhiên go-collab thì nó sẽ limit mọi người rất là nhiều
+
+895
+00:39:04,320 --> 00:39:10,920
+Nó cũng khá là đắt, limit mọi người dùng như là mỗi ngày được bao nhiêu cái compil unit
+
+896
+00:39:10,920 --> 00:39:17,080
+và trí phí rất là cao, cùng lắm ngon thì được dùng A100 nếu mà bình thường thì dùng T4
+
+897
+00:39:17,199 --> 00:39:22,039
+Những GPU đời khá là cũ, thì bên mình serve, ở đây là bên mình serve những GPU mới nhất
+
+898
+00:39:22,039 --> 00:39:24,039
+thì chắc là mình sẽ đang nhập vào đây
+
+899
+00:39:28,039 --> 00:39:32,559
+Ok, đây mọi người có thể nhìn thấy balance của mọi người
+
+900
+00:39:32,559 --> 00:39:39,360
+Nếu mà đang mới nhập vào thì mọi người sẽ có 1 đô, con như là có thể thử đọc một vài cái service trong tiệp do đọc
+
+901
+00:39:39,360 --> 00:39:42,559
+Bên mình hiện tại là để mọi người sẽ để ý về total balance
+
+902
+00:39:43,519 --> 00:39:45,519
+Fricing này
+
+903
+00:39:45,519 --> 00:39:48,320
+Thì toàn bộ cái bảng giá, vừa nãy có bạn có câu hỏi
+
+904
+00:39:48,320 --> 00:39:52,159
+Nếu mà các bạn thấy đắt thì mình quay tâm về phần pricing
+
+905
+00:39:52,159 --> 00:39:56,320
+thì mình sẽ show đây là phần pricing, đây là mọi người thuê VM, giá như thế này
+
+906
+00:39:56,320 --> 00:39:58,320
+là bao nhiêu tiền 1 giờ
+
+907
+00:39:58,320 --> 00:40:03,320
+Location, AI, GPU container thì bao nhiêu tiền 1 giờ có hết ở đây
+
+908
+00:40:03,320 --> 00:40:06,799
+AI Studio, AI Influence
+
+909
+00:40:06,799 --> 00:40:11,840
+VN Influence thì lát nữa ở phần sau mình nói kỹ hơn, AI Influence là phần serverless
+
+910
+00:40:11,840 --> 00:40:13,840
+Mọi người sẽ hốt sẵn rất nhiều model này
+
+911
+00:40:13,840 --> 00:40:18,960
+Queen 2.5, PL Instruct, OCR, Gemma 4
+
+912
+00:40:18,960 --> 00:40:25,440
+Một đường mô hình mỗi lớn có rất nhiều mô hình mỗi lứa, khá mới, sâu ta như là DeepSync V4 Flash
+
+913
+00:40:25,440 --> 00:40:31,280
+Dùng cho cốt định Queen 3.627b
+
+914
+00:40:31,280 --> 00:40:35,440
+Mới ra gần đầy, rất là rẻ, vừa rẻ, vừa nhanh, dễ scale
+
+915
+00:40:35,440 --> 00:40:40,800
+Contact bọn mình nới limit để mọi người có thể dùng con model này cốt khá là hiệu quả
+
+916
+00:40:40,880 --> 00:40:45,440
+Nếu mọi người defy task tốt, con này execute khá là ok
+
+917
+00:40:45,440 --> 00:40:49,280
+Mọi người không nhớ thiết lúc nào phải chạy trên Opus hay là fabo của Cloud
+
+918
+00:40:49,280 --> 00:40:55,120
+Mọi người, nếu mà defy task của mọi người tốt và nó hợp lý, mọi người có thể dùng con này chạy
+
+919
+00:40:55,120 --> 00:40:57,920
+Đầu đến 1 triệu tốt kinh, chưa đến 8.000 đồng
+
+920
+00:40:57,920 --> 00:41:05,120
+Cái phần này sẽ là phần lát nữa, mình sẽ demo và mình sẽ cắm vào cốt engine của mình
+
+921
+00:41:05,120 --> 00:41:07,120
+Mình thực hiện là đẹp
+
+922
+00:41:07,440 --> 00:41:11,599
+Bởi GPU, virtual machine, GPU
+
+923
+00:41:11,599 --> 00:41:15,920
+Thế thời gian cũng không có nhiều, cho nên mình sẽ đi qua nhanh nhanh
+
+924
+00:41:15,920 --> 00:41:22,079
+Đã lọi là với container này, mọi người muốn tự hốt, mọi người serve cho banh đi
+
+925
+00:41:22,079 --> 00:41:26,159
+Banh thì họ sẽ yêu cầu là service của mọi người
+
+926
+00:41:26,159 --> 00:41:30,159
+Mọi người không được dùng Cloud hay GPU
+
+927
+00:41:30,239 --> 00:41:33,679
+Mọi người muốn đép 1 con engine gì đấy
+
+928
+00:41:33,679 --> 00:41:40,399
+Và dùng con Queen 3.623bb vừa rồi để influence
+
+929
+00:41:40,399 --> 00:41:45,759
+Mọi người có thể hốt, chọn hốt nó trên 1 con 1 100, 2 con 1 100 là thoải mái
+
+930
+00:41:45,759 --> 00:41:50,000
+Mọi người chào cho banh đi, tất nhiên là mọi người sẽ tốn 1 phần chi phí
+
+931
+00:41:50,000 --> 00:41:54,000
+Nhưng mà đơn giản là khi mình đi chào 2 hàng gọi vốn, mình cũng phải đầu thư cho nó
+
+932
+00:41:54,000 --> 00:41:57,679
+Mọi người có thể hốt các LLM trên những engine này
+
+933
+00:41:57,759 --> 00:41:59,759
+Đó
+
+934
+00:41:59,759 --> 00:42:02,799
+Và open demo cho khách hàng
+
+935
+00:42:02,799 --> 00:42:06,399
+Khách hàng banking hay là khách hàng cho truyền thông thông tin gì đó
+
+936
+00:42:06,399 --> 00:42:08,399
+Đây
+
+937
+00:42:08,399 --> 00:42:12,719
+Template của mọi người, mình sẽ để sẵn các template, đây là MaVLM
+
+938
+00:42:12,719 --> 00:42:18,719
+Nếu mọi người serve agent, serve LLM đi, thì thường dùng những cái template như VLM này
+
+939
+00:42:18,719 --> 00:42:20,719
+Mà bọn mình sẽ con fix sẵn
+
+940
+00:42:20,719 --> 00:42:25,839
+Và khi mà access được từ bọn nào bọn nào open application của mọi người ra
+
+941
+00:42:26,160 --> 00:42:28,160
+Và cho khách hàng access vào
+
+942
+00:42:28,160 --> 00:42:32,960
+Mọi người chọn được volume, ở đây là dist là bao nhiêu
+
+943
+00:42:32,960 --> 00:42:36,960
+Workspace, open sẽ mau vào con container đó
+
+944
+00:42:36,960 --> 00:42:38,960
+Là gì, đồng dẫn là gì
+
+945
+00:42:38,960 --> 00:42:40,079
+Đó
+
+946
+00:42:40,079 --> 00:42:43,200
+Và đây là environment variable
+
+947
+00:42:43,200 --> 00:42:48,000
+Mọi người serve LLM lên thì thường sẽ phải pull
+
+948
+00:42:48,000 --> 00:42:51,680
+Các con LLM từ thường HAPPING FACE
+
+949
+00:42:52,000 --> 00:42:56,639
+PULL nó về thì HAPPING FACE nó sẽ cần các biến môi trường mình sẽ chẳng vào đây
+
+950
+00:42:56,639 --> 00:42:57,599
+Value nó là gì
+
+951
+00:42:57,599 --> 00:43:00,960
+Kể đến lúc mà chạy application là pull một phát về luôn, rất là tiễng
+
+952
+00:43:00,960 --> 00:43:05,440
+Đó, tầm đây là các phần con fix API kia các kiểu
+
+953
+00:43:05,440 --> 00:43:07,440
+Và sẽ có giá ở đây
+
+954
+00:43:07,440 --> 00:43:09,440
+Đây thì mình sẽ chọn một cái
+
+955
+00:43:12,639 --> 00:43:14,639
+Chọn một instant đây
+
+956
+00:43:14,639 --> 00:43:16,639
+Một instant ở đây
+
+957
+00:43:17,679 --> 00:43:19,679
+Nốt book này
+
+958
+00:43:19,679 --> 00:43:23,679
+This ray mình sẽ cần vào quả
+
+959
+00:43:25,679 --> 00:43:27,679
+Chắc là click nhầm ở đâu đây
+
+960
+00:43:31,679 --> 00:43:33,679
+Con chó của mình đang hơi hơn đây một chút
+
+961
+00:43:35,679 --> 00:43:37,679
+Là một minh ít đi
+
+962
+00:43:39,679 --> 00:43:41,679
+Một không không không
+
+963
+00:43:41,679 --> 00:43:43,679
+Workspace
+
+964
+00:43:49,679 --> 00:43:51,679
+Một mục tiêu
+
+965
+00:43:57,679 --> 00:43:59,679
+Tên bộ những con fix này và có thiện trẳng giá ở đây
+
+966
+00:43:59,679 --> 00:44:01,679
+Nếu mà mình dùng một con h1 trăm
+
+967
+00:44:01,679 --> 00:44:03,679
+Đủ host 1 mô hình 3-i-b đi
+
+968
+00:44:03,679 --> 00:44:05,679
+Giá sẽ là như này
+
+969
+00:44:05,679 --> 00:44:07,679
+Khi mà mọi người demo cho banh đi
+
+970
+00:44:07,679 --> 00:44:09,679
+Giỏi vốn hay cháu hàng như thế
+
+971
+00:44:09,679 --> 00:44:13,679
+Và tất nhiên là sản phẩm mình sẽ phục vụ cho khách hàng thực tế
+
+972
+00:44:13,679 --> 00:44:15,679
+Và kiếm ra lợi dợn chẳng hạn
+
+973
+00:44:15,679 --> 00:44:19,679
+Vụ gọi vốn thì chứ không kiếm ra lợi dợn gì đấy
+
+974
+00:44:19,679 --> 00:44:21,679
+Nhưng mà mọi người sẽ cần sản phẩm mà nó chạy được
+
+975
+00:44:21,679 --> 00:44:23,679
+Và nàng bảo yêu cầu khách hàng
+
+976
+00:44:23,679 --> 00:44:25,679
+Thì đây sẽ giải phát cho mọi người
+
+977
+00:44:25,679 --> 00:44:27,679
+Hốt trên một cái GPcontainer
+
+978
+00:44:27,679 --> 00:44:31,679
+Thì ngoài ra có một phần sản phẩm quan trọng hơn
+
+979
+00:44:31,679 --> 00:44:33,679
+Là AI Influenci
+
+980
+00:44:33,679 --> 00:44:35,679
+Nó ở đây
+
+981
+00:44:35,679 --> 00:44:37,679
+Thì nó sẽ rào ra phần này
+
+982
+00:44:37,679 --> 00:44:39,679
+Giờ đây là nền tảng
+
+983
+00:44:39,679 --> 00:44:41,679
+Gần đây rất nhiều khách hàng mình quan tâm
+
+984
+00:44:41,679 --> 00:44:43,679
+Họ có nhu cầu burn token
+
+985
+00:44:43,679 --> 00:44:47,679
+Côp cấm vào open code
+
+986
+00:44:47,679 --> 00:44:51,679
+Thì bên mình có hốt sản mùa hình lớn
+
+987
+00:44:51,679 --> 00:44:53,679
+Mọi người có sẵn các ít vỏ có các con agent rồi
+
+988
+00:44:53,679 --> 00:44:55,679
+Cấm cái náu vào thôi
+
+989
+00:44:55,679 --> 00:44:59,679
+Náu cũng thể một trong mô đồ sản ở đây
+
+990
+00:44:59,679 --> 00:45:03,679
+GAM5.1 có GAM5.2 là mùa hình rất lớn
+
+991
+00:45:03,679 --> 00:45:07,679
+Hoàn thành những task khi mà đo so sánh với cloud sonet
+
+992
+00:45:07,679 --> 00:45:09,679
+Or cloud opposite
+
+993
+00:45:09,679 --> 00:45:11,679
+Thì nó performer cũng gần
+
+994
+00:45:11,679 --> 00:45:15,679
+Và mình cắp đoàn là càng lúc trong tương lai nó sẽ càng gần hơn
+
+995
+00:45:15,679 --> 00:45:17,679
+Mời mời sẽ cần để ý cái phần này
+
+996
+00:45:17,679 --> 00:45:19,679
+Thì cái đồ mình nó là marketlessfdcloud.com
+
+997
+00:45:19,679 --> 00:45:23,679
+Ok, thì đấy là cái phần giới thiệu sơ sơ
+
+998
+00:45:23,679 --> 00:45:27,679
+Cắp tới nếu mà mọi người sử dụng
+
+999
+00:45:27,679 --> 00:45:31,679
+Nếu mọi người tham gia challenge thì mọi người sẽ quan tâm phần credit
+
+1000
+00:45:31,679 --> 00:45:35,679
+Thì nếu mà các team tham gia thì bên mình sẽ là sponsor cho cuộc thi
+
+1001
+00:45:35,679 --> 00:45:37,679
+Sẽ là bên sponsor của cuộc thi
+
+1002
+00:45:37,679 --> 00:45:41,679
+Mọi người cho dùm vô chờ
+
+1003
+00:45:41,679 --> 00:45:45,679
+Sống up live sẽ được một credit
+
+1004
+00:45:45,679 --> 00:45:52,679
+Bây giờ mình sẽ công bố một cách chính thức
+
+1005
+00:45:52,679 --> 00:45:56,679
+Thì cách sử dụng mọi người chạy vào đây mọi người dụng thử
+
+1006
+00:45:56,679 --> 00:45:59,679
+Mọi người khi mà tóp áp lần đầu tiên nó có 1 usd
+
+1007
+00:45:59,679 --> 00:46:02,679
+Đủ để mọi người gọi ai in-furn, gọi LLM một chút
+
+1008
+00:46:02,679 --> 00:46:05,679
+Mặc là bật máy lên chạy thử
+
+1009
+00:46:05,679 --> 00:46:09,679
+Ok, mình sẽ stop phần này
+
+1010
+00:46:09,679 --> 00:46:13,679
+Chứ rồi, sắp hết thời gian mất rồi
+
+1011
+00:46:13,679 --> 00:46:17,679
+Mình sẽ đi nhanh vào phần demo của mình đi
+
+1012
+00:46:17,679 --> 00:46:21,679
+Trước khi demo được trở lại slide
+
+1013
+00:46:21,679 --> 00:46:27,679
+Ờ, đây
+
+1014
+00:46:35,679 --> 00:46:48,679
+Mình sẽ đề lại 1 lần nữa để cho mọi người dễ truy cập vào AI Factory
+
+1015
+00:46:48,679 --> 00:46:51,679
+Mình sẽ nói về vấn đề tiếp theo
+
+1016
+00:46:51,679 --> 00:46:54,679
+Trong vòng đối phát triển sản phẩm mọi người
+
+1017
+00:46:54,679 --> 00:46:57,679
+Mọi người sẽ luôn luôn cốt linh tục, cốt và deploy
+
+1018
+00:46:57,679 --> 00:47:01,679
+Với vấn đề 1, 2, 3
+
+1019
+00:47:01,679 --> 00:47:04,679
+Giữa nay, anh em đếp, nhưng mình không thể
+
+1020
+00:47:04,679 --> 00:47:07,679
+Anh em luôn luôn cầm trên tay làm cốt engine gì đó
+
+1021
+00:47:07,679 --> 00:47:10,679
+Có thể là cloud cốt hay open cốt
+
+1022
+00:47:10,679 --> 00:47:14,679
+Nếu mà anh em muốn truyết con engine mà nó thực hiện
+
+1023
+00:47:14,679 --> 00:47:17,679
+Luôn trên phai của máy cá nhân để dùng đến cô quốc
+
+1024
+00:47:17,679 --> 00:47:20,679
+Đó, để dùng đến cơ hội
+
+1025
+00:47:20,679 --> 00:47:22,679
+Các cơ hội của máy cá nhân
+
+1026
+00:47:22,679 --> 00:47:24,679
+Đó, để dùng cốt engine
+
+1027
+00:47:24,679 --> 00:47:27,679
+Thứ 2, là người dùng open cốt và hưu message
+
+1028
+00:47:27,679 --> 00:47:30,679
+Nó là những con fully autonomous agent
+
+1029
+00:47:30,679 --> 00:47:32,679
+Gần đây cũng khá là nổi
+
+1030
+00:47:32,679 --> 00:47:35,679
+Để thực hiện một vài tác vụ mà chạy suy ngề đêm
+
+1031
+00:47:35,679 --> 00:47:37,679
+Bên tức cần rất nhiều đi
+
+1032
+00:47:37,679 --> 00:47:39,679
+Thì cũng sẽ cần LEM API
+
+1033
+00:47:39,679 --> 00:47:41,679
+Thứ 3, là người cốt đoàn hình ệ
+
+1034
+00:47:41,679 --> 00:47:46,679
+Có thể có quyền truy cập vào một vài cái document
+
+1035
+00:47:46,679 --> 00:47:48,679
+Để tra lưu đoàn hình ệ
+
+1036
+00:47:48,679 --> 00:47:51,679
+Có thể có quyền truy cập vào một vài cái document
+
+1037
+00:47:51,679 --> 00:47:53,679
+Để tra lưu đoàn hình ệ
+
+1038
+00:47:53,679 --> 00:47:55,679
+Đó, và các hệ thống agent system
+
+1039
+00:47:55,679 --> 00:47:58,679
+Thì với 3 cái nhu cầu này
+
+1040
+00:47:58,679 --> 00:48:01,679
+Thì sẽ cần đến LEM API mà hốt
+
+1041
+00:48:01,679 --> 00:48:04,679
+Sẵn đi giả thủ như là bên GCP
+
+1042
+00:48:04,679 --> 00:48:07,679
+Hãy bên AWS, nếu có AWS là có bad rock
+
+1043
+00:48:07,679 --> 00:48:09,679
+Bên mình là có AI inference
+
+1044
+00:48:09,679 --> 00:48:11,679
+Và mình sẽ có những cái cạnh tranh
+
+1045
+00:48:11,679 --> 00:48:13,679
+Vì cái nhất là về giá, latency
+
+1046
+00:48:13,679 --> 00:48:14,679
+Gõ đến mình nhanh nhanh hơn
+
+1047
+00:48:14,679 --> 00:48:16,679
+Và cái thứ 3 nữa, cái mạnh nhất là
+
+1048
+00:48:16,679 --> 00:48:18,679
+Sẽ đảm bảo về cái bỏ mật dữ điệu
+
+1049
+00:48:18,679 --> 00:48:20,679
+Theo nghị định mình bảo
+
+1050
+00:48:20,679 --> 00:48:22,679
+Thì các cái bấn đề thường gặp ở đây là
+
+1051
+00:48:22,679 --> 00:48:24,679
+Ngèm khi mà đép thì thường sẽ bị hết tốc cận
+
+1052
+00:48:24,679 --> 00:48:27,679
+Giả dụ như là bên muốn sửa cốt đơn giản thôi chẳng hạn
+
+1053
+00:48:27,679 --> 00:48:29,679
+Một cái nhu cầu rất là đơn giản
+
+1054
+00:48:29,679 --> 00:48:31,679
+Rồi tập trí là dùng tay cũng được đi
+
+1055
+00:48:31,679 --> 00:48:32,679
+Nhưng mà nó hơi mất thời gian trình
+
+1056
+00:48:32,679 --> 00:48:34,679
+Và có thể là hơi lách cách bị bất một chút
+
+1057
+00:48:34,679 --> 00:48:36,679
+Một mướng dùng AI
+
+1058
+00:48:36,679 --> 00:48:38,679
+Những liquid dễ như thế
+
+1059
+00:48:38,679 --> 00:48:40,679
+Đơn giản và rất là rõ ràng như thế
+
+1060
+00:48:40,679 --> 00:48:42,679
+Một người vẫn gọi đến cả close level thì nó rất là đắt
+
+1061
+00:48:42,679 --> 00:48:45,679
+Và nó sẽ làm giảm cái rate
+
+1062
+00:48:45,679 --> 00:48:47,679
+Tóm lại là
+
+1063
+00:48:47,679 --> 00:48:49,679
+Càng lúc thì cái session mà mọi người bơn càng nhiều tốc cận đi
+
+1064
+00:48:49,679 --> 00:48:51,679
+Một cái record đơn giản mà vẫn dùng close level thì rất là phí
+
+1065
+00:48:51,679 --> 00:48:53,679
+Những cái thứ ba nữa
+
+1066
+00:48:53,679 --> 00:48:55,679
+Cái thứ 2 nữa là
+
+1067
+00:48:55,679 --> 00:48:57,679
+Khi mà trong lúc mà mọi người Chrome
+
+1068
+00:48:57,679 --> 00:48:59,679
+Để Chrome có cái hợp lý
+
+1069
+00:48:59,679 --> 00:49:02,679
+Mọi người phải để ý về tốc cận construction
+
+1070
+00:49:02,679 --> 00:49:04,679
+Để ý về Chrome
+
+1071
+00:49:04,679 --> 00:49:06,679
+Nó thật là rõ ràng đi
+
+1072
+00:49:06,679 --> 00:49:08,679
+Instruction nó cụ thể
+
+1073
+00:49:08,679 --> 00:49:10,679
+Có lẽ là nó sẽ kết địm rất nhiều
+
+1074
+00:49:10,679 --> 00:49:12,679
+Faced execution
+
+1075
+00:49:12,679 --> 00:49:14,679
+Trong lúc cốt dùng agent
+
+1076
+00:49:14,679 --> 00:49:16,679
+Nó sẽ có high-faced như là plan
+
+1077
+00:49:16,679 --> 00:49:18,679
+Plan của mọi người sẽ dùng con LLM to
+
+1078
+00:49:18,679 --> 00:49:20,679
+Kiểu GVM
+
+1079
+00:49:20,679 --> 00:49:22,679
+Cloth trường hạ
+
+1080
+00:49:22,679 --> 00:49:24,679
+Cloth Fable Cloth Opus
+
+1081
+00:49:24,679 --> 00:49:26,679
+Sau đó execution
+
+1082
+00:49:26,679 --> 00:49:28,679
+Phần plan mà nó cụ thể, nó clear
+
+1083
+00:49:28,679 --> 00:49:30,679
+Phần execution nó sẽ mượt
+
+1084
+00:49:30,679 --> 00:49:32,679
+Thêm nữa là khi mà mọi người Chrome dùng tiếng việt nhiều
+
+1085
+00:49:32,679 --> 00:49:34,679
+Bơn cất cận rất là đắt
+
+1086
+00:49:34,679 --> 00:49:36,679
+Mọi người nên dùng tiếng ngạch
+
+1087
+00:49:36,679 --> 00:49:38,679
+Thì sẽ có một vài trick
+
+1088
+00:49:38,679 --> 00:49:40,679
+Lát nữa mình sẽ để vào đây 1 cái link
+
+1089
+00:49:40,679 --> 00:49:42,679
+Nó gọi là code agent with modus
+
+1090
+00:49:42,679 --> 00:49:44,679
+Factorly sẽ có document hướng dẫn mọi người
+
+1091
+00:49:44,679 --> 00:49:46,679
+Cái lm ở bên mình
+
+1092
+00:49:46,679 --> 00:49:48,679
+Vào trình code của mọi người
+
+1093
+00:49:48,679 --> 00:49:50,679
+Để đẹp
+
+1094
+00:49:50,679 --> 00:49:52,679
+Mình sẽ share màn hình về
+
+1095
+00:49:52,679 --> 00:49:54,679
+Đây
+
+1096
+00:49:54,679 --> 00:49:56,679
+Chắc là thì mua nhanh một chút đi
+
+1097
+00:49:56,679 --> 00:49:58,679
+Thất nhất thời gian
+
+1098
+00:49:58,679 --> 00:50:00,679
+Mọi người đã thấy màn hình mình chợ
+
+1099
+00:50:00,679 --> 00:50:02,679
+Ờ
+
+1100
+00:50:02,679 --> 00:50:04,679
+Ờ
+
+1101
+00:50:04,679 --> 00:50:06,679
+Rồi ạ
+
+1102
+00:50:06,679 --> 00:50:08,679
+Ok
+
+1103
+00:50:08,679 --> 00:50:10,679
+Mình thường đi thịt
+
+1104
+00:50:10,679 --> 00:50:12,679
+Nếu mọi người dùng cloth
+
+1105
+00:50:12,679 --> 00:50:14,679
+Thì nó sẽ dạng kiểu như thế này đúng không?
+
+1106
+00:50:14,679 --> 00:50:16,679
+Nếu mà bình thường mọi người dùng giao diện đi
+
+1107
+00:50:16,679 --> 00:50:18,679
+Có 2 có vài kiểu dùng
+
+1108
+00:50:18,679 --> 00:50:20,679
+Thì kiểu dùng giao diện là mọi người sẽ gọi thẳng
+
+1109
+00:50:20,679 --> 00:50:22,679
+Nhắn thẳng trên giao diện như thế này
+
+1110
+00:50:22,679 --> 00:50:24,679
+Và có sẽ truy cập vào code bay của mọi người
+
+1111
+00:50:32,679 --> 00:50:34,679
+Đang một chút
+
+1112
+00:50:36,679 --> 00:50:38,679
+Có 2 cách đi 1 là mọi người
+
+1113
+00:50:38,679 --> 00:50:40,679
+Cá extension trên vết code
+
+1114
+00:50:40,679 --> 00:50:42,679
+Thường thì mình thấy bên mình
+
+1115
+00:50:42,679 --> 00:50:44,679
+Cá nhiều anh em dùng như vậy khi mọi cloth
+
+1116
+00:50:44,679 --> 00:50:46,679
+Mình hay dùng xe lấy y
+
+1117
+00:50:46,679 --> 00:50:48,679
+Nó kết dạng như thế này
+
+1118
+00:50:48,679 --> 00:50:50,679
+Đã
+
+1119
+00:50:50,679 --> 00:50:52,679
+Xe lấy y như thế này
+
+1120
+00:50:52,679 --> 00:50:54,679
+Con agent nó sẽ chạy luôn
+
+1121
+00:50:54,679 --> 00:50:56,679
+Trên giao diện dòng lệnh của mọi người
+
+1122
+00:50:56,679 --> 00:50:58,679
+Và
+
+1123
+00:50:58,679 --> 00:51:00,679
+Sẽ có các cái môi trường
+
+1124
+00:51:00,679 --> 00:51:02,679
+Gần đây nó có 1 cái khái niệm của 2ns
+
+1125
+00:51:02,679 --> 00:51:04,679
+Mọi người
+
+1126
+00:51:04,679 --> 00:51:06,679
+Con agent nó sẽ hoạt động trong các cái môi trường đó
+
+1127
+00:51:06,679 --> 00:51:08,679
+Cấp tuân rồi được
+
+1128
+00:51:08,679 --> 00:51:10,679
+Execute code
+
+1129
+00:51:10,679 --> 00:51:12,679
+Và môi trường sẽ được cài cắm
+
+1130
+00:51:12,679 --> 00:51:14,679
+Ở trong cái gọi cái hợp
+
+1131
+00:51:14,679 --> 00:51:16,679
+Kế vỏ đó
+
+1132
+00:51:16,679 --> 00:51:18,679
+Để không ảnh hưởng đến bên ngoài
+
+1133
+00:51:18,679 --> 00:51:20,679
+Thì cloth
+
+1134
+00:51:20,679 --> 00:51:22,679
+Thường mình sẽ dùng cloth xe lấy y như thế này
+
+1135
+00:51:22,679 --> 00:51:24,679
+Nếu mà dùng cloth xe lấy y thì
+
+1136
+00:51:24,679 --> 00:51:26,679
+Divergent cloth 2.1.1.8
+
+1137
+00:51:26,679 --> 00:51:28,679
+Và gọi đến open 4.8
+
+1138
+00:51:28,679 --> 00:51:30,679
+Mình có thể chọn mô đồ ở đây
+
+1139
+00:51:30,679 --> 00:51:32,679
+Ví dụ thế
+
+1140
+00:51:32,679 --> 00:51:34,679
+Có rất nhiều các cái lựa dọng
+
+1141
+00:51:34,679 --> 00:51:36,679
+Cái hợp nét
+
+1142
+00:51:36,679 --> 00:51:38,679
+Thì tuyệt theo nhu cầu mọi người sẽ chặn
+
+1143
+00:51:38,679 --> 00:51:40,679
+Nhưng mà tuy nhiên các cái phần này
+
+1144
+00:51:40,679 --> 00:51:42,679
+Nếu mà gọi đến open thì rất là đắt
+
+1145
+00:51:42,679 --> 00:51:44,679
+Và như mình nói bên trên
+
+1146
+00:51:44,679 --> 00:51:46,679
+Một cái request mà nó rất là rõ ràng
+
+1147
+00:51:46,679 --> 00:51:48,679
+Mà rất là clear rồi
+
+1148
+00:51:48,679 --> 00:51:50,679
+Mặc là có những cái ngày mà
+
+1149
+00:51:50,679 --> 00:51:52,679
+Mọi người chỉ fit bug thôi
+
+1150
+00:51:52,679 --> 00:51:54,679
+Mọi người biết cái bug như thế nào
+
+1151
+00:51:54,679 --> 00:51:56,679
+Mọi người rất là clear
+
+1152
+00:51:56,679 --> 00:51:58,679
+Mọi người dùng rất là clear rồi
+
+1153
+00:51:58,679 --> 00:52:00,679
+Thì không nhất thiết là mình phải gọi đến open 4.8
+
+1154
+00:52:00,679 --> 00:52:02,679
+Thì mình sẽ có 1 cái cách cài cho mọi người
+
+1155
+00:52:02,679 --> 00:52:04,679
+Đi gọi thẳng đến
+
+1156
+00:52:04,679 --> 00:52:06,679
+Anthropic nữa
+
+1157
+00:52:06,679 --> 00:52:08,679
+Mà sẽ có 1 cái trick khác
+
+1158
+00:52:08,679 --> 00:52:10,679
+Session này gọi là để mô trick đúng hợp
+
+1159
+00:52:12,679 --> 00:52:14,679
+Mình đã config cấm lại
+
+1160
+00:52:14,679 --> 00:52:16,679
+Là có 1 cái buscrim gọi đến hợp
+
+1161
+00:52:16,679 --> 00:52:18,679
+Đây, chạy từ đây
+
+1162
+00:52:20,679 --> 00:52:22,679
+Thì như mọi người có thể thấy
+
+1163
+00:52:22,679 --> 00:52:24,679
+Vẫn là cloth nhé
+
+1164
+00:52:24,679 --> 00:52:26,679
+Vẫn là cloth, xe lợi y nhé
+
+1165
+00:52:26,679 --> 00:52:28,679
+Nhưng mà gọi đến
+
+1166
+00:52:28,679 --> 00:52:30,679
+Quyên 3.2.2.b
+
+1167
+00:52:30,679 --> 00:52:32,679
+FTA
+
+1168
+00:52:32,679 --> 00:52:34,679
+Info của mình
+
+1169
+00:52:34,679 --> 00:52:36,679
+Thì đây là cái uc tình nhất
+
+1170
+00:52:36,679 --> 00:52:38,679
+Thì làm thế nào thì thưa kiện là cái việc đấy
+
+1171
+00:52:38,679 --> 00:52:40,679
+Thì mình có edit lại
+
+1172
+00:52:40,679 --> 00:52:42,679
+1 chút đi
+
+1173
+00:53:00,679 --> 00:53:02,679
+Thì mình có config lại 1 chút
+
+1174
+00:53:02,679 --> 00:53:04,679
+Với cái cloth mkp này
+
+1175
+00:53:06,679 --> 00:53:08,679
+Mình sẽ đổi các cái
+
+1176
+00:53:08,679 --> 00:53:10,679
+Mình đổi Anthropic Base URL
+
+1177
+00:53:10,679 --> 00:53:12,679
+Đổi Outlookin
+
+1178
+00:53:12,679 --> 00:53:14,679
+Mình sẽ nhập những cái thằng này vào
+
+1179
+00:53:14,679 --> 00:53:16,679
+Thì các cái biến môi trường
+
+1180
+00:53:16,679 --> 00:53:18,679
+Mình sẽ đổi về
+
+1181
+00:53:18,679 --> 00:53:20,679
+Endpoint của Market List
+
+1182
+00:53:20,679 --> 00:53:22,679
+MPT Cloud
+
+1183
+00:53:22,679 --> 00:53:24,679
+Hơi lỗ kìm 1 chút chắc là phải đổi kìm
+
+1184
+00:53:24,679 --> 00:53:26,679
+Ok
+
+1185
+00:53:26,679 --> 00:53:28,679
+Khi mà mình config như thế này
+
+1186
+00:53:28,679 --> 00:53:30,679
+Thì cái cloth xe lợi y nó sẽ gọi thẳng
+
+1187
+00:53:30,679 --> 00:53:32,679
+Về MPT Cloud
+
+1188
+00:53:32,679 --> 00:53:34,679
+Và gọi đến
+
+1189
+00:53:34,679 --> 00:53:36,679
+Món đồ rất là tiết kiệm
+
+1190
+00:53:36,679 --> 00:53:38,679
+Ví dụ như là Quyên 3.6.2.b
+
+1191
+00:53:38,679 --> 00:53:40,679
+1 triệu token mà
+
+1192
+00:53:40,679 --> 00:53:42,679
+Mà vẫn còn đúng khá là ngon lạnh
+
+1193
+00:53:42,679 --> 00:53:44,679
+Với những cái tác vụ mà rất là rõ ràng
+
+1194
+00:53:44,679 --> 00:53:46,679
+Đó
+
+1195
+00:53:46,679 --> 00:53:48,679
+Thì đây là cách dùng thứ nhất
+
+1196
+00:53:48,679 --> 00:53:50,679
+Đó dùng cloth
+
+1197
+00:53:50,679 --> 00:53:52,679
+Cám MPT Cloud
+
+1198
+00:53:52,679 --> 00:53:54,679
+Thế dùng thứ 2, nếu mọi người dùng open code
+
+1199
+00:53:54,679 --> 00:53:56,679
+Đi
+
+1200
+00:53:56,679 --> 00:53:58,679
+Cũng là 1 con code engine chạy
+
+1201
+00:53:58,679 --> 00:54:00,679
+Cũng là xe lợi y thôi
+
+1202
+00:54:00,679 --> 00:54:02,679
+Còn các bạn nhìn thấy ở đây đúng không
+
+1203
+00:54:02,679 --> 00:54:04,679
+Cọi đến Quyên 3.6.2.b
+
+1204
+00:54:04,679 --> 00:54:06,679
+Vendor là MPT
+
+1205
+00:54:06,679 --> 00:54:08,679
+Khi mà mình chọn mô đồ vào đây
+
+1206
+00:54:10,679 --> 00:54:12,679
+Đó
+
+1207
+00:54:12,679 --> 00:54:14,679
+Thì sẽ ra Vendor là MPT
+
+1208
+00:54:14,679 --> 00:54:16,679
+Và có 2 option là Quyên
+
+1209
+00:54:16,679 --> 00:54:18,679
+Vọc là vợ GeoM
+
+1210
+00:54:18,679 --> 00:54:20,679
+Thì vào tác vụ này
+
+1211
+00:54:20,679 --> 00:54:22,679
+Mọi người dùng GeoM
+
+1212
+00:54:22,679 --> 00:54:24,679
+Một người mô hình rất là lớn
+
+1213
+00:54:24,679 --> 00:54:26,679
+Cái cân trình với cái plan nó rất là clear
+
+1214
+00:54:26,679 --> 00:54:28,679
+Instruction rõ ràng, các step cẩn thận
+
+1215
+00:54:28,679 --> 00:54:30,679
+Mọi người sẽ execute bằng Quyên
+
+1216
+00:54:30,679 --> 00:54:32,679
+Chuyển năng Quyên cũng được
+
+1217
+00:54:32,679 --> 00:54:36,679
+Để mà kai được như thế này
+
+1218
+00:54:36,679 --> 00:54:38,679
+Mọi người chui vào trong open code
+
+1219
+00:54:38,679 --> 00:54:40,679
+Còn Quyên sẽ có 1 cái
+
+1220
+00:54:40,679 --> 00:54:42,679
+Nè
+
+1221
+00:54:42,679 --> 00:54:44,679
+Quyên
+
+1222
+00:54:44,679 --> 00:54:46,679
+Quyên 1 chút
+
+1223
+00:54:46,679 --> 00:54:48,679
+Đây, như mọi người có thể thấy là
+
+1224
+00:54:48,679 --> 00:54:50,679
+Mình config thêm
+
+1225
+00:54:50,679 --> 00:54:52,679
+Vì một đoạn mô đồ này gọi Quyên
+
+1226
+00:54:52,679 --> 00:54:54,679
+Và cho 2 vb
+
+1227
+00:54:54,679 --> 00:54:56,679
+Chỉnh thêm base world
+
+1228
+00:54:56,679 --> 00:54:58,679
+Cho API key và là ok
+
+1229
+00:54:58,679 --> 00:55:00,679
+Thì các phần config này
+
+1230
+00:55:00,679 --> 00:55:02,679
+Toàn bộ những trick này
+
+1231
+00:55:02,679 --> 00:55:04,679
+Mình sẽ gửi cho mọi người 1 cái link
+
+1232
+00:55:04,679 --> 00:55:06,679
+Là
+
+1233
+00:55:06,679 --> 00:55:08,679
+Đó của mình chính thức
+
+1234
+00:55:08,679 --> 00:55:10,679
+Mình cũng chính là người viết ra cái đó của mình
+
+1235
+00:55:10,679 --> 00:55:12,679
+Nè
+
+1236
+00:55:18,679 --> 00:55:20,679
+Mình sẽ stop cái
+
+1237
+00:55:20,679 --> 00:55:22,679
+Cái link này
+
+1238
+00:55:22,679 --> 00:55:24,679
+Mình sẽ quang luôn vào chát
+
+1239
+00:55:24,679 --> 00:55:26,679
+Mình để vào chát
+
+1240
+00:55:26,679 --> 00:55:28,679
+Nếu mà ai có nhu cầu dùng
+
+1241
+00:55:28,679 --> 00:55:30,679
+Các bạn có thể ngửi thử
+
+1242
+00:55:34,679 --> 00:55:36,679
+Đây là cách kải cắm
+
+1243
+00:55:36,679 --> 00:55:38,679
+step AI inference
+
+1244
+00:55:38,679 --> 00:55:40,679
+Vào trong việc cốt đình
+
+1245
+00:55:40,679 --> 00:55:42,679
+Thời gian có hạn
+
+1246
+00:55:42,679 --> 00:55:44,679
+Chứ mình cũng không demo được
+
+1247
+00:55:44,679 --> 00:55:46,679
+Chạy open code
+
+1248
+00:55:46,679 --> 00:55:48,679
+Bằng AI inference
+
+1249
+00:55:48,679 --> 00:55:50,679
+Chạy orgy mod
+
+1250
+00:55:50,679 --> 00:55:52,679
+Với FB
+
+1251
+00:55:52,679 --> 00:55:54,679
+Mình không đủ thời gian
+
+1252
+00:55:54,679 --> 00:55:56,679
+Mình sẽ demo cái use-tay gần đây
+
+1253
+00:55:56,679 --> 00:55:58,679
+Mình hay gặp nhiều khách hàng yêu cầu nhất
+
+1254
+00:55:58,679 --> 00:56:00,679
+Cốt agent mới mô đáp
+
+1255
+00:56:00,679 --> 00:56:02,679
+Mình sẽ
+
+1256
+00:56:02,679 --> 00:56:04,679
+Mình có viết về việc làm thế nào
+
+1257
+00:56:04,679 --> 00:56:06,679
+Để tận dụng cốt agent
+
+1258
+00:56:06,679 --> 00:56:08,679
+Kiểm soát loop
+
+1259
+00:56:08,679 --> 00:56:10,679
+Giờ chia nhỏ task các cái trick như thế nào
+
+1260
+00:56:10,679 --> 00:56:12,679
+Mọi người cắm vào code hay là open code
+
+1261
+00:56:12,679 --> 00:56:14,679
+Dùng cho nó hợp lý
+
+1262
+00:56:14,679 --> 00:56:16,679
+Có các option này dùng open code
+
+1263
+00:56:16,679 --> 00:56:18,679
+Các phần là
+
+1264
+00:56:18,679 --> 00:56:20,679
+Selene
+
+1265
+00:56:20,679 --> 00:56:22,679
+Rule code
+
+1266
+00:56:22,679 --> 00:56:24,679
+Cám hạ
+
+1267
+00:56:24,679 --> 00:56:26,679
+Thì toàn bộ
+
+1268
+00:56:26,679 --> 00:56:28,679
+Cái phần mình vừa sâu
+
+1269
+00:56:28,679 --> 00:56:30,679
+Mình thay đổi đến môi trường
+
+1270
+00:56:30,679 --> 00:56:32,679
+Thì toàn bộ nó sẽ ở đây hết
+
+1271
+00:56:32,679 --> 00:56:34,679
+Các instructions rõ ràng
+
+1272
+00:56:34,679 --> 00:56:36,679
+Mọi người có thể thử
+
+1273
+00:56:40,679 --> 00:56:42,679
+Trên uc tu
+
+1274
+00:56:42,679 --> 00:56:44,679
+Trên window
+
+1275
+00:56:44,679 --> 00:56:46,679
+Rất là dễ
+
+1276
+00:56:52,679 --> 00:56:54,679
+Thời gian
+
+1277
+00:56:54,679 --> 00:56:56,679
+Có vẻ còn nhiều
+
+1278
+00:57:08,679 --> 00:57:10,679
+Mình sẽ để trên màn hình
+
+1279
+00:57:10,679 --> 00:57:12,679
+Là
+
+1280
+00:57:12,679 --> 00:57:14,679
+Có rất nhiều bạn có
+
+1281
+00:57:14,679 --> 00:57:16,679
+Câu hỏi về
+
+1282
+00:57:16,679 --> 00:57:18,679
+Mọi người có thấy cái qr
+
+1283
+00:57:18,679 --> 00:57:20,679
+Trên màn hình không ả
+
+1284
+00:57:20,679 --> 00:57:22,679
+Thì toàn bộ phần vừa rồi
+
+1285
+00:57:22,679 --> 00:57:24,679
+Mình đã đi
+
+1286
+00:57:24,679 --> 00:57:26,679
+Hơi nhiều thời gian
+
+1287
+00:57:26,679 --> 00:57:28,679
+Ở đoạn
+
+1288
+00:57:28,679 --> 00:57:30,679
+Slide hơi hơi ít
+
+1289
+00:57:30,679 --> 00:57:32,679
+Thời gian ở phần demo 1 chút
+
+1290
+00:57:32,679 --> 00:57:34,679
+Chắc là mọi người cũng sẽ
+
+1291
+00:57:34,679 --> 00:57:36,679
+Có rất nhiều câu hỏi
+
+1292
+00:57:36,679 --> 00:57:38,679
+Mình chưa đọc hết đâu
+
+1293
+00:57:38,679 --> 00:57:40,679
+Mọi người muốn đặt thêm
+
+1294
+00:57:40,679 --> 00:57:42,679
+Mọi người có thể gọi vào community
+
+1295
+00:57:42,679 --> 00:57:44,679
+Trên discord
+
+1296
+00:57:44,679 --> 00:57:46,679
+Mình là mod discord
+
+1297
+00:57:46,679 --> 00:57:48,679
+Nó là admin luôn
+
+1298
+00:57:48,679 --> 00:57:50,679
+Hoạt động cũng khá nhiều trên này
+
+1299
+00:57:50,679 --> 00:57:52,679
+Bất kỳ câu hỏi nào
+
+1300
+00:57:52,679 --> 00:57:54,679
+Khi mọi người dùng dịch vụ của AI Factory
+
+1301
+00:57:54,679 --> 00:57:56,679
+Sắp tới sẽ có một cái cầu thi
+
+1302
+00:57:56,679 --> 00:57:58,679
+Mọi người tham gia cầu thi
+
+1303
+00:57:58,679 --> 00:58:00,679
+Có rất nhiều team
+
+1304
+00:58:00,679 --> 00:58:02,679
+Đổ vào dùng sớm viết của mình để đếp sản phẩm
+
+1305
+00:58:02,679 --> 00:58:04,679
+Nào là GPU VM
+
+1306
+00:58:04,679 --> 00:58:06,679
+VPS container
+
+1307
+00:58:06,679 --> 00:58:08,679
+Hay là dùng AI inference
+
+1308
+00:58:08,679 --> 00:58:10,679
+Mọi người sẽ dùng
+
+1309
+00:58:10,679 --> 00:58:12,679
+Và có lẽ là sẽ cần support
+
+1310
+00:58:12,679 --> 00:58:14,679
+Và cần giải thích một chút
+
+1311
+00:58:14,679 --> 00:58:16,679
+Từ bên mình
+
+1312
+00:58:16,679 --> 00:58:18,679
+Thì trực tiếp, mình sẽ là người trực tiếp
+
+1313
+00:58:18,679 --> 00:58:20,679
+Admin
+
+1314
+00:58:20,679 --> 00:58:22,679
+Ở trên cái kênh này
+
+1315
+00:58:22,679 --> 00:58:24,679
+Xin mọi người chụp vào
+
+1316
+00:58:24,679 --> 00:58:26,679
+Discord này đi
+
+1317
+00:58:26,679 --> 00:58:28,679
+Mình sẽ để đây một chút
+
+1318
+00:58:28,679 --> 00:58:30,679
+Mình cũng thấy rất nhiều câu hỏi
+
+1319
+00:58:32,679 --> 00:58:34,679
+Bên mình cũng khá là
+
+1320
+00:58:34,679 --> 00:58:36,679
+S picker ăn chơi quá
+
+1321
+00:58:36,679 --> 00:58:38,679
+Cái phần này
+
+1322
+00:58:38,679 --> 00:58:40,679
+Bạn yên tâm
+
+1323
+00:58:40,679 --> 00:58:42,679
+Mình Reboot cái kỳ này thôi
+
+1324
+00:58:42,679 --> 00:58:44,679
+Là cái kỳ đấy mình Reboot rồi
+
+1325
+00:58:44,679 --> 00:58:46,679
+Cho nên là
+
+1326
+00:58:46,679 --> 00:58:48,679
+Mọi người cứ thử thầm mái đi
+
+1327
+00:58:54,679 --> 00:58:56,679
+Vì trước lúc demo thì
+
+1328
+00:58:56,679 --> 00:58:58,679
+Mình cũng có quan tâm về
+
+1329
+00:58:58,679 --> 00:59:00,679
+API kỳ bị lộ rồi
+
+1330
+00:59:00,679 --> 00:59:02,679
+Nhưng mà
+
+1331
+00:59:02,679 --> 00:59:04,679
+Nếu đang demo xong xóa đi
+
+1332
+00:59:04,679 --> 00:59:06,679
+Mình với application mình đang chạy
+
+1333
+00:59:06,679 --> 00:59:08,679
+Thì thành ra nó lại
+
+1334
+00:59:12,679 --> 00:59:14,679
+Rồi Reboot hết lại
+
+1335
+00:59:16,679 --> 00:59:18,679
+Rất vâng
+
+1336
+00:59:18,679 --> 00:59:20,679
+Wow
+
+1337
+00:59:20,679 --> 00:59:22,679
+Cần 1 tiếng
+
+1338
+00:59:22,679 --> 00:59:24,679
+Các khách
+
+1339
+00:59:24,679 --> 00:59:26,679
+Đúng rồi 1 tiếng vừa rồi
+
+1340
+00:59:26,679 --> 00:59:28,679
+Nếu dạc chúng ta đã vô cùng nhật huyết
+
+1341
+00:59:28,679 --> 00:59:30,679
+Và
+
+1342
+00:59:30,679 --> 00:59:32,679
+Có những cái gì mà hay nhất
+
+1343
+00:59:32,679 --> 00:59:34,679
+Những cái gì mà
+
+1344
+00:59:34,679 --> 00:59:36,679
+Anh nghĩ
+
+1345
+00:59:36,679 --> 00:59:38,679
+Kinh nghiệm nhất thì đã mang ra
+
+1346
+00:59:38,679 --> 00:59:40,679
+Để có thể chia sẻ với tất cả các bạn
+
+1347
+00:59:40,679 --> 00:59:42,679
+Và xin cảm ơn phần chia sẻ vô cùng
+
+1348
+00:59:42,679 --> 00:59:44,679
+Thực chiến
+
+1349
+00:59:44,679 --> 00:59:46,679
+Cũng như là
+
+1350
+00:59:46,679 --> 00:59:48,679
+Một cái màn hình hướng dẫn rất là mượt
+
+1351
+00:59:48,679 --> 00:59:50,679
+Đến từ
+
+1352
+00:59:50,679 --> 00:59:52,679
+Anh
+
+1353
+00:59:52,679 --> 00:59:54,679
+Giữ giáo chúng ta
+
+1354
+00:59:54,679 --> 00:59:56,679
+Từ MBTI Factory
+
+1355
+00:59:56,679 --> 00:59:58,679
+Và chắc hẳn là
+
+1356
+00:59:58,679 --> 01:00:00,679
+Thì Thú Kinh hay bảo mật quan trọng như thế nào
+
+1357
+01:00:00,679 --> 01:00:02,679
+Rồi đúng không ạ
+
+1358
+01:00:02,679 --> 01:00:04,679
+Và bây giờ
+
+1359
+01:00:04,679 --> 01:00:06,679
+Chúng ta sẽ có 10 phút
+
+1360
+01:00:06,679 --> 01:00:08,679
+Để cùng nhau chia sẻ
+
+1361
+01:00:08,679 --> 01:00:10,679
+Cũng như là giải đáp cái thắc mắc
+
+1362
+01:00:10,679 --> 01:00:12,679
+Ngay trên cái vô của mình
+
+1363
+01:00:12,679 --> 01:00:14,679
+Thì các bạn có thể rơ tay
+
+1364
+01:00:14,679 --> 01:00:16,679
+Và giao liêu cùng với diễn giả
+
+1365
+01:00:16,679 --> 01:00:18,679
+Hoặc là gõ
+
+1366
+01:00:18,679 --> 01:00:20,679
+Cô hỏi là không chát
+
+1367
+01:00:20,679 --> 01:00:22,679
+Nhưng có lẽ các bạn có thể rơ tay
+
+1368
+01:00:22,679 --> 01:00:24,679
+Thì chúng ta sẽ có 10 phút thôi
+
+1369
+01:00:24,679 --> 01:00:26,679
+Nên là
+
+1370
+01:00:26,679 --> 01:00:28,679
+Diễn giả có thể trả lời câu hỏi không các bạn
+
+1371
+01:00:28,679 --> 01:00:30,679
+Không biết là các bạn có câu hỏi gì không
+
+1372
+01:00:30,679 --> 01:00:32,679
+Thì chúng ta có thể nhắn vào phần chat
+
+1373
+01:00:32,679 --> 01:00:34,679
+Cọc là rơ tay nhá
+
+1374
+01:00:34,679 --> 01:00:36,679
+Bởi câu shopping của chúng ta
+
+1375
+01:00:36,679 --> 01:00:38,679
+Từ khi mà
+
+1376
+01:00:38,679 --> 01:00:40,679
+Anh tiến trên sẻ thì có rất nhiều bạn
+
+1377
+01:00:40,679 --> 01:00:42,679
+Có những cái câu hỏi
+
+1378
+01:00:42,679 --> 01:00:44,679
+Vì phần chat và anh cũng đã
+
+1379
+01:00:44,679 --> 01:00:46,679
+Tiên dục trả lời rồi
+
+1380
+01:00:46,679 --> 01:00:48,679
+Có một bạn hỏi
+
+1381
+01:00:48,679 --> 01:00:50,679
+Em tạo tài khoản không được 1 đô
+
+1382
+01:00:50,679 --> 01:00:52,679
+Khi mà mình đang ký vào
+
+1383
+01:00:52,679 --> 01:00:54,679
+Nó có 1 đô
+
+1384
+01:00:54,679 --> 01:00:56,679
+Khi mà mình đang ký vào
+
+1385
+01:00:56,679 --> 01:00:58,679
+Và mọi người có lẽ nếu mà
+
+1386
+01:00:58,679 --> 01:01:00,679
+Chưa thấy 1 đô thì có thể là do
+
+1387
+01:01:00,679 --> 01:01:02,679
+Bạn chưa ác hẻ vào trong
+
+1388
+01:01:02,679 --> 01:01:04,679
+Vì là cần phải ác hẻ vào
+
+1389
+01:01:08,679 --> 01:01:10,679
+Có một bạn hỏi
+
+1390
+01:01:10,679 --> 01:01:12,679
+Nghĩ định 13 hết hạn
+
+1391
+01:01:12,679 --> 01:01:14,679
+Rồi lượt bảo vệ dữ liệu
+
+1392
+01:01:14,679 --> 01:01:16,679
+Cái nhân có hiểu lực từ ngày 1 tháng 1 năm 2006
+
+1393
+01:01:16,679 --> 01:01:18,679
+Code app thì học thôn mũi
+
+1394
+01:01:18,679 --> 01:01:20,679
+Python, Java hay type
+
+1395
+01:01:20,679 --> 01:01:22,679
+Mình non-tech
+
+1396
+01:01:22,679 --> 01:01:24,679
+Code, xin cảm ơn
+
+1397
+01:01:24,679 --> 01:01:26,679
+Có lẽ có hỏi này về cái nhé
+
+1398
+01:01:28,679 --> 01:01:30,679
+Bảo vệ dữ liệu cắn nhân
+
+1399
+01:01:30,679 --> 01:01:32,679
+OK, về cái phần
+
+1400
+01:01:32,679 --> 01:01:34,679
+Về cái phần này thì đúng rồi
+
+1401
+01:01:34,679 --> 01:01:36,679
+Của cái slide
+
+1402
+01:01:36,679 --> 01:01:38,679
+Mình ghi nó
+
+1403
+01:01:38,679 --> 01:01:40,679
+Hơn nghị định mới vãng
+
+1404
+01:01:40,679 --> 01:01:42,679
+Đi loại thì tóm lại là
+
+1405
+01:01:42,679 --> 01:01:44,679
+Theo loại pháp của mình thôi
+
+1406
+01:01:44,679 --> 01:01:46,679
+Mình luôn hỏi mình cũng không
+
+1407
+01:01:46,679 --> 01:01:48,679
+Đọc về phần này nhưng mà vần đây
+
+1408
+01:01:48,679 --> 01:01:50,679
+Mình hoạt động với các khách hàng như
+
+1409
+01:01:50,679 --> 01:01:52,679
+Cái vần đầu tiên thì
+
+1410
+01:01:52,679 --> 01:01:54,679
+Đây chắc là phần update thôi chứ
+
+1411
+01:01:54,679 --> 01:01:56,679
+Về bản chất mình cũng mủ hộ
+
+1412
+01:01:56,679 --> 01:01:58,679
+Tọa bộ dữ liệu khách hàng
+
+1413
+01:01:58,679 --> 01:02:00,679
+Không được gửi qua ngoài bên dưới
+
+1414
+01:02:02,679 --> 01:02:04,679
+Code app thì học một ngữ gì vậy
+
+1415
+01:02:04,679 --> 01:02:06,679
+Non-tech
+
+1416
+01:02:06,679 --> 01:02:08,679
+Câu hỏi cho các bạn trong độ
+
+1417
+01:02:08,679 --> 01:02:10,679
+Application
+
+1418
+01:02:10,679 --> 01:02:12,679
+Thật ra thì
+
+1419
+01:02:12,679 --> 01:02:14,679
+Nếu mà bạn đề mô đơn giản
+
+1420
+01:02:16,679 --> 01:02:18,679
+Gọi agent
+
+1421
+01:02:18,679 --> 01:02:20,679
+Gọi agent từ các bên
+
+1422
+01:02:20,679 --> 01:02:22,679
+Bạn chỉ có một phần ent thôi
+
+1423
+01:02:22,679 --> 01:02:24,679
+Chỉ có đúng một phần ent thôi
+
+1424
+01:02:24,679 --> 01:02:26,679
+Bạn không cần scale bạn chỉ đề mô thôi
+
+1425
+01:02:26,679 --> 01:02:28,679
+Thậm chí có vẻ vai cốt
+
+1426
+01:02:28,679 --> 01:02:30,679
+Cũng biết một chút về
+
+1427
+01:02:30,679 --> 01:02:32,679
+GF MetaScript của kết
+
+1428
+01:02:32,679 --> 01:02:34,679
+Còn
+
+1429
+01:02:34,679 --> 01:02:36,679
+Quân tâm đến backend thì có thể
+
+1430
+01:02:36,679 --> 01:02:38,679
+Vẫn là GF hoặc là Python
+
+1431
+01:02:38,679 --> 01:02:40,679
+Thì application thì
+
+1432
+01:02:40,679 --> 01:02:42,679
+Nếu mà về
+
+1433
+01:02:42,679 --> 01:02:44,679
+Mình nghĩ là mình chưa cần quân tâm
+
+1434
+01:02:44,679 --> 01:02:46,679
+Về phần ngôn ngữ
+
+1435
+01:02:46,679 --> 01:02:48,679
+Giao thức
+
+1436
+01:02:48,679 --> 01:02:50,679
+Redstone API
+
+1437
+01:02:50,679 --> 01:02:52,679
+Phản nén backend
+
+1438
+01:02:52,679 --> 01:02:54,679
+G gì vậy
+
+1439
+01:02:54,679 --> 01:02:56,679
+Đi từ những phần đệ
+
+1440
+01:02:56,679 --> 01:02:58,679
+Mình sẽ tùy vào nhu cầu
+
+1441
+01:02:58,679 --> 01:03:00,679
+Mình bắt đầu lựa chọn framework
+
+1442
+01:03:00,679 --> 01:03:02,679
+Để tụi quân ngôn ngữ gì
+
+1443
+01:03:02,679 --> 01:03:04,679
+Giảm mạnh hiểm yếu như thế nào
+
+1444
+01:03:04,679 --> 01:03:06,679
+Mình sẽ đi theo với chiều đấy
+
+1445
+01:03:06,679 --> 01:03:08,679
+Chứ mình chạy vào
+
+1446
+01:03:08,679 --> 01:03:10,679
+Mình học một giả dự học Python
+
+1447
+01:03:10,679 --> 01:03:12,679
+Cái cáo Python cũng vấn mề đi
+
+1448
+01:03:12,679 --> 01:03:14,679
+Cấu trúc dữ liệu giải thuật
+
+1449
+01:03:14,679 --> 01:03:16,679
+Chờ algorithm
+
+1450
+01:03:16,679 --> 01:03:18,679
+Thì thật sự nếu mà
+
+1451
+01:03:18,679 --> 01:03:20,679
+Nong-Tex thì có nghĩa là bạn không
+
+1452
+01:03:20,679 --> 01:03:22,679
+Quá học sâu về
+
+1453
+01:03:22,679 --> 01:03:24,679
+Không cần có học sâu về lập trình
+
+1454
+01:03:24,679 --> 01:03:26,679
+Thì bạn đi theo với chiều đấy thì hợp lý hơn
+
+1455
+01:03:26,679 --> 01:03:28,679
+Chạy vào học hoặc mốt ngôn ngữ luôn
+
+1456
+01:03:28,679 --> 01:03:30,679
+Mình thấy cũng không hợp lý lắm
+
+1457
+01:03:30,679 --> 01:03:32,679
+Mình sẽ đi theo cái bài
+
+1458
+01:03:32,679 --> 01:03:34,679
+Và từ thành dù ngôn ngữ nào đợi
+
+1459
+01:03:34,679 --> 01:03:36,679
+Thì ngôn ngữ này là một cái kèm theo
+
+1460
+01:03:36,679 --> 01:03:38,679
+Không phải là một cái strip
+
+1461
+01:03:38,679 --> 01:03:40,679
+Điều kiện
+
+1462
+01:03:40,679 --> 01:03:42,679
+Cam da đội ngũ AI Factory
+
+1463
+01:03:42,679 --> 01:03:44,679
+Mình sẽ đi theo với mình nhé
+
+1464
+01:03:44,679 --> 01:03:46,679
+Gần đây thì cũng có tuyển
+
+1465
+01:03:46,679 --> 01:03:48,679
+Chắc là mọi người có thể thăng để ý
+
+1466
+01:03:48,679 --> 01:03:50,679
+Trên cái
+
+1467
+01:03:50,679 --> 01:03:52,679
+Hấp truyền dụng của HPT
+
+1468
+01:03:56,679 --> 01:03:58,679
+Có một bạn đang ra tay
+
+1469
+01:03:58,679 --> 01:04:00,679
+Thì không biết bạn có câu hỏi gì
+
+1470
+01:04:00,679 --> 01:04:02,679
+Có thể bật mích và nói
+
+1471
+01:04:02,679 --> 01:04:04,679
+Bật mích và hỏi để anh Kiến
+
+1472
+01:04:04,679 --> 01:04:06,679
+Thì trả lời luôn
+
+1473
+01:04:06,679 --> 01:04:08,679
+Em chào các bạn đã chiện
+
+1474
+01:04:08,679 --> 01:04:10,679
+Có câu hỏi là
+
+1475
+01:04:10,679 --> 01:04:12,679
+Trong cái cộng kế
+
+1476
+01:04:12,679 --> 01:04:14,679
+DAIC rất tới
+
+1477
+01:04:14,679 --> 01:04:16,679
+Thì cái tuyển
+
+1478
+01:04:16,679 --> 01:04:18,679
+Factory nó làm công cụ bộ xung
+
+1479
+01:04:18,679 --> 01:04:20,679
+Hay là công cụ bất bộc
+
+1480
+01:04:20,679 --> 01:04:22,679
+Tại sử dụng chỉ được sử dụng trong cái cộng kế đấy
+
+1481
+01:04:26,679 --> 01:04:28,679
+Mọi người nghe giống mình nói không nhỉ
+
+1482
+01:04:28,679 --> 01:04:30,679
+Alo
+
+1483
+01:04:30,679 --> 01:04:32,679
+Đã khó
+
+1484
+01:04:32,679 --> 01:04:34,679
+Cộng kế
+
+1485
+01:04:36,679 --> 01:04:38,679
+Cộng kế này có mấy bên tài trợ
+
+1486
+01:04:38,679 --> 01:04:40,679
+Thật chí là có cả meta nếu mình không nhầm
+
+1487
+01:04:40,679 --> 01:04:42,679
+Thì tuy vào cái use scale
+
+1488
+01:04:42,679 --> 01:04:44,679
+Mọi người làm thì mọi người sẽ lựa chọn giả
+
+1489
+01:04:44,679 --> 01:04:46,679
+Đúng như là mọi người có solution
+
+1490
+01:04:46,679 --> 01:04:48,679
+Phục vụ cho tập khách hàng là enterprise
+
+1491
+01:04:48,679 --> 01:04:50,679
+Thì đối với mình mình thấy là
+
+1492
+01:04:50,679 --> 01:04:52,679
+Mọi người tự deploy, tự có vps
+
+1493
+01:04:52,679 --> 01:04:54,679
+Đàm bảo về mật bảo mật cũng như là scale
+
+1494
+01:04:54,679 --> 01:04:56,679
+Đi
+
+1495
+01:04:56,679 --> 01:04:58,679
+Để mọi người chinh bày cho gần giám khảo
+
+1496
+01:04:58,679 --> 01:05:00,679
+Thì đấy nó sẽ là một cái điểm cộng
+
+1497
+01:05:00,679 --> 01:05:02,679
+Đối với mình rất là lớn
+
+1498
+01:05:02,679 --> 01:05:04,679
+Nếu mà khách hàng của mọi người
+
+1499
+01:05:04,679 --> 01:05:06,679
+Tập khách hàng của mọi người là enterprise
+
+1500
+01:05:06,679 --> 01:05:08,679
+Có nghĩa là end user
+
+1501
+01:05:08,679 --> 01:05:10,679
+Mặc là các lĩnh vực
+
+1502
+01:05:10,679 --> 01:05:12,679
+Mà không cần phải quá quan tâm
+
+1503
+01:05:12,679 --> 01:05:14,679
+Về luật bảo vệ dư vêu cả nhân
+
+1504
+01:05:14,679 --> 01:05:16,679
+Mọi người dùng mọi người thể thử cắm
+
+1505
+01:05:16,679 --> 01:05:18,679
+AI inference
+
+1506
+01:05:18,679 --> 01:05:20,679
+Là AI inference là kiểu LM
+
+1507
+01:05:20,679 --> 01:05:22,679
+API vừa nãy mà
+
+1508
+01:05:22,679 --> 01:05:24,679
+Mình nói là có thể cắm vào code
+
+1509
+01:05:24,679 --> 01:05:26,679
+Và cắm vào open cloud
+
+1510
+01:05:26,679 --> 01:05:28,679
+Vì bên mình có
+
+1511
+01:05:28,679 --> 01:05:30,679
+Và tập trí bên meta họ cũng sẽ provide API
+
+1512
+01:05:30,679 --> 01:05:32,679
+Thì tuy vào cái
+
+1513
+01:05:32,679 --> 01:05:34,679
+Solution của bạn
+
+1514
+01:05:34,679 --> 01:05:36,679
+Có thể sử dụng nhưng mà không bắt buộc được
+
+1515
+01:05:36,679 --> 01:05:38,679
+Không bắt buộc gì cả
+
+1516
+01:05:38,679 --> 01:05:40,679
+Nhưng mà mình thấy là
+
+1517
+01:05:40,679 --> 01:05:42,679
+Với các FCI, FTA, factory
+
+1518
+01:05:42,679 --> 01:05:44,679
+Mình có tài trợ cho khá là nhiều cuộc thi
+
+1519
+01:05:44,679 --> 01:05:46,679
+Cái cả trong nước, cũng như là nước ngoài
+
+1520
+01:05:46,679 --> 01:05:48,679
+Thì cũng khá là nhiều người dùng
+
+1521
+01:05:48,679 --> 01:05:50,679
+Vì nó
+
+1522
+01:05:50,679 --> 01:05:52,679
+Về các bạn là vì nó tiện, nó dễ dùng
+
+1523
+01:05:52,679 --> 01:05:54,679
+Và đối với khách hàng enterprise
+
+1524
+01:05:54,679 --> 01:05:56,679
+Thì nó là một điểm cộng
+
+1525
+01:05:56,679 --> 01:05:58,679
+Thì tuy là bạn được chọn
+
+1526
+01:05:58,679 --> 01:06:00,679
+Câu trả lời đấy có bạn thấy có cần
+
+1527
+01:06:00,679 --> 01:06:02,679
+Rõ thêm gì không?
+
+1528
+01:06:02,679 --> 01:06:04,679
+Ok
+
+1529
+01:06:04,679 --> 01:06:06,679
+Ok
+
+1530
+01:06:06,679 --> 01:06:08,679
+Ok
+
+1531
+01:06:08,679 --> 01:06:10,679
+Ok
+
+1532
+01:06:10,679 --> 01:06:12,679
+Ok
+
+1533
+01:06:12,679 --> 01:06:14,679
+Ok
+
+1534
+01:06:14,679 --> 01:06:16,679
+Ok
+
+1535
+01:06:16,679 --> 01:06:18,679
+Mà xung hòi sẽ có rất là nhiều câu hỏi
+
+1536
+01:06:18,679 --> 01:06:20,679
+Mọi người có thể chơi trong Discord
+
+1537
+01:06:20,679 --> 01:06:22,679
+Nhắn mình
+
+1538
+01:06:22,679 --> 01:06:24,679
+Mọi người cần nhắn
+
+1539
+01:06:24,679 --> 01:06:26,679
+Cán nhân như thì cũng vấn đề
+
+1540
+01:06:26,679 --> 01:06:28,679
+Nếu cận, mình cũng sẽ overvalid
+
+1541
+01:06:28,679 --> 01:06:30,679
+Bởi vì là
+
+1542
+01:06:30,679 --> 01:06:32,679
+Thôi phục vụ công việc của mình cũng là trong sóc cộng đồng
+
+1543
+01:06:32,679 --> 01:06:34,679
+Nói ngoài
+
+1544
+01:06:34,679 --> 01:06:36,679
+Mó đồ AI, FTA, factory có cung cấp các framework
+
+1545
+01:06:36,679 --> 01:06:38,679
+Hỗ trợ cốt đình chất lượng cao
+
+1546
+01:06:38,679 --> 01:06:40,679
+Trên legacy codebase lớn
+
+1547
+01:06:40,679 --> 01:06:42,679
+Và phức tạp không
+
+1548
+01:06:42,679 --> 01:06:44,679
+Mó đồ AI
+
+1549
+01:06:44,679 --> 01:06:46,679
+Bên mình thì thật ra
+
+1550
+01:06:46,679 --> 01:06:48,679
+Bên mình về chuyên
+
+1551
+01:06:48,679 --> 01:06:50,679
+Mình
+
+1552
+01:06:50,679 --> 01:06:52,679
+Khi mà phát triển ai nó rất nhiều tầm
+
+1553
+01:06:52,679 --> 01:06:54,679
+Tầm hạ tầm
+
+1554
+01:06:54,679 --> 01:06:56,679
+Xong rồi đến
+
+1555
+01:06:56,679 --> 01:06:58,679
+Bắt đầu lên đến
+
+1556
+01:06:58,679 --> 01:07:00,679
+Nghĩa là từ phần cứng
+
+1557
+01:07:00,679 --> 01:07:02,679
+Xong rồi đến phần hạ tầm
+
+1558
+01:07:02,679 --> 01:07:04,679
+Xong rồi đến hạ tầm cho AI
+
+1559
+01:07:04,679 --> 01:07:06,679
+Xong tầm trên nữa là đến tầm application
+
+1560
+01:07:06,679 --> 01:07:08,679
+Thì bên mình sẽ không chuyên về
+
+1561
+01:07:08,679 --> 01:07:10,679
+Tầm application
+
+1562
+01:07:10,679 --> 01:07:12,679
+Có nghĩa là về use case của mọi người
+
+1563
+01:07:12,679 --> 01:07:14,679
+Mình sẽ không provide cái phần đậy
+
+1564
+01:07:14,679 --> 01:07:16,679
+Mà mình sẽ quan tâm về phần hạ tầm AI
+
+1565
+01:07:16,679 --> 01:07:18,679
+Đó
+
+1566
+01:07:18,679 --> 01:07:20,679
+Thì ở đây framework hỗ trợ cốt đình
+
+1567
+01:07:20,679 --> 01:07:22,679
+Đến bản thân mình thì mình cũng vùi uncloth
+
+1568
+01:07:22,679 --> 01:07:24,679
+Đó
+
+1569
+01:07:24,679 --> 01:07:26,679
+Bên mình thì không provide
+
+1570
+01:07:26,679 --> 01:07:28,679
+Cái framework để hỗ trợ cốt đình chất
+
+1571
+01:07:28,679 --> 01:07:30,679
+Lmroot
+
+1572
+01:07:30,679 --> 01:07:32,679
+Ví dụ có một cái ứng dụng
+
+1573
+01:07:32,679 --> 01:07:34,679
+Gần đây mình cũng có để mốt
+
+1574
+01:07:34,679 --> 01:07:36,679
+Đó là Lmroot
+
+1575
+01:07:36,679 --> 01:07:38,679
+Thì đại loại là
+
+1576
+01:07:38,679 --> 01:07:40,679
+Mọi người có thể cài cắm
+
+1577
+01:07:40,679 --> 01:07:42,679
+Mọi người có một cái chiến lược
+
+1578
+01:07:42,679 --> 01:07:44,679
+Mọi người xoay bài
+
+1579
+01:07:44,679 --> 01:07:46,679
+Phù hợp dựa trên task của mình
+
+1580
+01:07:46,679 --> 01:07:48,679
+Già dụ như trong 1 session
+
+1581
+01:07:48,679 --> 01:07:50,679
+Mọi người đang gọi cloth
+
+1582
+01:07:50,679 --> 01:07:52,679
+Trong code engine trong cloth
+
+1583
+01:07:52,679 --> 01:07:54,679
+Trong open code
+
+1584
+01:07:54,679 --> 01:07:56,679
+Nó sẽ luôn có 2 trái độ
+
+1585
+01:07:56,679 --> 01:07:58,679
+1 là trái độ plan
+
+1586
+01:07:58,679 --> 01:08:00,679
+2 là trái độ execution
+
+1587
+01:08:00,679 --> 01:08:02,679
+Đấy khi mà vai code
+
+1588
+01:08:02,679 --> 01:08:04,679
+Thường sẽ có 2 cái mốt đó
+
+1589
+01:08:04,679 --> 01:08:06,679
+Nên là quan trọng
+
+1590
+01:08:06,679 --> 01:08:08,679
+Khi mà plan đi, mọi người sẽ dùng glm
+
+1591
+01:08:08,679 --> 01:08:10,679
+Mọi người sẽ dùng cloth
+
+1592
+01:08:10,679 --> 01:08:12,679
+Mọi người dùng gbt 5.5
+
+1593
+01:08:12,679 --> 01:08:14,679
+Hay là minimak m3
+
+1594
+01:08:14,679 --> 01:08:16,680
+Hay là glm 5.2
+
+1595
+01:08:16,680 --> 01:08:18,680
+Mọi người có mẫu hình
+
+1596
+01:08:18,680 --> 01:08:20,680
+Mọi người có lấy thêm tùm tùm
+
+1597
+01:08:20,680 --> 01:08:22,680
+Mọi người có đất nữa không
+
+1598
+01:08:22,680 --> 01:08:24,680
+Để sinh ra được 1 cái plan
+
+1599
+01:08:24,680 --> 01:08:26,680
+Thì đây là cái trick
+
+1600
+01:08:26,680 --> 01:08:28,680
+Những phần trick đấy
+
+1601
+01:08:28,680 --> 01:08:30,680
+Trong cái link mình gửi cho mọi người
+
+1602
+01:08:30,680 --> 01:08:32,680
+Thì đại loại ở đây
+
+1603
+01:08:32,680 --> 01:08:34,680
+Về phần framework
+
+1604
+01:08:34,680 --> 01:08:36,680
+Mọi người không chủ động cung cấp 1 frame
+
+1605
+01:08:36,680 --> 01:08:38,680
+Mà hoàn toàn bây giờ
+
+1606
+01:08:38,680 --> 01:08:40,680
+Trang vai code
+
+1607
+01:08:40,680 --> 01:08:42,680
+Tên là toàn cầu
+
+1608
+01:08:42,680 --> 01:08:44,680
+Tên trên ghiếp
+
+1609
+01:08:44,680 --> 01:08:46,680
+Ghiếp tháp
+
+1610
+01:08:46,680 --> 01:08:48,680
+Mọi người có thể cầu bảo vệ
+
+1611
+01:08:48,680 --> 01:08:50,680
+Các cái skill
+
+1612
+01:08:50,680 --> 01:08:52,680
+Harness
+
+1613
+01:08:52,680 --> 01:08:54,680
+Các kiểu hất kiểu
+
+1614
+01:08:54,680 --> 01:08:56,680
+Cho việc code chất lượng cao
+
+1615
+01:08:56,680 --> 01:08:58,680
+Cô chất lượng tốt hơn, tiết kiểm tốt cơn hơn
+
+1616
+01:08:58,680 --> 01:09:00,680
+Cộng đồng open-suột đã quá mạnh rộng
+
+1617
+01:09:00,680 --> 01:09:02,680
+Mình thấy cộng đồng
+
+1618
+01:09:02,680 --> 01:09:04,680
+Với cộng đồng open-suột phát triển hàng ngày
+
+1619
+01:09:04,680 --> 01:09:06,680
+Là đủ
+
+1620
+01:09:06,680 --> 01:09:08,680
+Còn cái phần riêng biệt của chúng mình
+
+1621
+01:09:08,680 --> 01:09:10,680
+Chúng mình cung cấp về phần hạ tộc
+
+1622
+01:09:12,680 --> 01:09:14,680
+Gần đây
+
+1623
+01:09:14,680 --> 01:09:16,680
+Chí xẻ một chút
+
+1624
+01:09:16,680 --> 01:09:18,680
+Mình có
+
+1625
+01:09:18,680 --> 01:09:20,680
+Làm việc với
+
+1626
+01:09:20,680 --> 01:09:22,680
+Một số khách hàng rất lớn
+
+1627
+01:09:22,680 --> 01:09:24,680
+Có cả bánh
+
+1628
+01:09:24,680 --> 01:09:26,680
+Thì họ có nhu cầu mà họ code
+
+1629
+01:09:26,680 --> 01:09:28,680
+Sử dụng
+
+1630
+01:09:28,680 --> 01:09:30,680
+Local LM của họ
+
+1631
+01:09:30,680 --> 01:09:32,680
+Thì họ thêm hạ tầm 1 bánh mình
+
+1632
+01:09:32,680 --> 01:09:34,680
+Họ tự hút 1 con minimap
+
+1633
+01:09:34,680 --> 01:09:36,680
+Họ tự hút 1 con GOM lên
+
+1634
+01:09:36,680 --> 01:09:38,680
+Để cho các depth
+
+1635
+01:09:38,680 --> 01:09:40,680
+Đôi đến là 1 thằng nghiên depth
+
+1636
+01:09:40,680 --> 01:09:42,680
+Họ gọi đến họ sử dụng
+
+1637
+01:09:42,680 --> 01:09:44,680
+Họ không muốn dùng
+
+1638
+01:09:44,680 --> 01:09:46,680
+Họ là enterprise vì chất họ không muốn dùng
+
+1639
+01:09:46,680 --> 01:09:48,680
+Cái thứ 2 theo luận không được dùng
+
+1640
+01:09:48,680 --> 01:09:50,680
+Vì đã làm cho bánh
+
+1641
+01:09:50,680 --> 01:09:52,680
+Thì không được gọi đến vender thứ 3
+
+1642
+01:09:52,680 --> 01:09:54,680
+Thì họ thêm hạ tầm 1 mình
+
+1643
+01:09:54,680 --> 01:09:56,680
+Và chúng mình sẽ hỗ trợ họ
+
+1644
+01:09:56,680 --> 01:09:58,680
+Hút những con mò đồ LM đó lên
+
+1645
+01:10:08,680 --> 01:10:10,680
+Từ 1 dự án pie-code để lên
+
+1646
+01:10:10,680 --> 01:10:12,680
+Production thì cần thêm những tiêu chí
+
+1647
+01:10:12,680 --> 01:10:14,680
+Chi tiết nào ạ
+
+1648
+01:10:14,680 --> 01:10:16,680
+Lên 1 production
+
+1649
+01:10:16,680 --> 01:10:18,680
+Ở đây thì cái cái này nó sẽ
+
+1650
+01:10:18,680 --> 01:10:20,680
+Với có
+
+1651
+01:10:20,680 --> 01:10:22,680
+Cái quãng đường này nó rất là dài
+
+1652
+01:10:22,680 --> 01:10:24,680
+Từ 1 cái dự án pie-code
+
+1653
+01:10:24,680 --> 01:10:26,680
+Chạy trên local-hút
+
+1654
+01:10:26,680 --> 01:10:28,680
+Dài đến production mình mình nói nhiều
+
+1655
+01:10:28,680 --> 01:10:30,680
+Đó ở đầu ấy
+
+1656
+01:10:30,680 --> 01:10:32,680
+Có nghĩa là
+
+1657
+01:10:32,680 --> 01:10:34,680
+Phải qua được cái việc
+
+1658
+01:10:34,680 --> 01:10:36,680
+Solution của các bạn có ít
+
+1659
+01:10:36,680 --> 01:10:38,680
+Cho khách hàng không
+
+1660
+01:10:38,680 --> 01:10:40,680
+Sau đó thì bắt đầu đến việc thực thi
+
+1661
+01:10:40,680 --> 01:10:42,680
+Thì AI Factory mình sẽ quan tâm đến việc thực thi
+
+1662
+01:10:42,680 --> 01:10:44,680
+Còn tâm đến việc đưa ra hạ tầm
+
+1663
+01:10:44,680 --> 01:10:46,680
+Để mọi người có thể cầm
+
+1664
+01:10:46,680 --> 01:10:48,680
+Và giao trực tiếp cho khách hàng
+
+1665
+01:10:48,680 --> 01:10:50,680
+Cho khách hàng truy cầu được
+
+1666
+01:10:50,680 --> 01:10:52,680
+Với 1 skill lớn
+
+1667
+01:10:52,680 --> 01:10:54,680
+Từ 1 dự án pie-code thì việc đầu tiên là cái ý tưởng
+
+1668
+01:10:54,680 --> 01:10:56,680
+Mọi người phải giải quyết được cái vấn đề gì đấy
+
+1669
+01:10:56,680 --> 01:10:58,680
+Đã
+
+1670
+01:10:58,680 --> 01:11:00,680
+Sau đó thì khi mà giải quyết được
+
+1671
+01:11:00,680 --> 01:11:02,680
+Khả khi
+
+1672
+01:11:02,680 --> 01:11:04,680
+Và nó có thể tạo ra 1 cái lợi ít
+
+1673
+01:11:04,680 --> 01:11:06,680
+1 cái lợi những gì đấy cho bản thân và cho những nhời thương vệ khác
+
+1674
+01:11:06,680 --> 01:11:08,680
+Với khác thì bắt đầu mình sẽ quan tâm đến việc
+
+1675
+01:11:08,680 --> 01:11:10,680
+Điploi lên production
+
+1676
+01:11:10,680 --> 01:11:12,680
+Thì lúc đấy là mình sẽ
+
+1677
+01:11:12,680 --> 01:11:14,680
+Khả năng 1 dự án pie-code
+
+1678
+01:11:14,680 --> 01:11:16,680
+Khi theo quan hiểm cảnh mình đi
+
+1679
+01:11:16,680 --> 01:11:18,680
+Mọi người sẽ được redacted lại hết
+
+1680
+01:11:18,680 --> 01:11:20,680
+Mọi người sẽ đép ra 1 cái thiết kế lại
+
+1681
+01:11:20,680 --> 01:11:22,680
+Sở phí thiết kế ra pháp tình và design
+
+1682
+01:11:22,680 --> 01:11:24,680
+Lại 1 cái sản phẩm
+
+1683
+01:11:24,680 --> 01:11:26,680
+Giá hoặc là da hình production
+
+1684
+01:11:26,680 --> 01:11:28,680
+Tuy nhiên nếu mà production
+
+1685
+01:11:28,680 --> 01:11:30,680
+Mọi người thực sự
+
+1686
+01:11:30,680 --> 01:11:32,680
+Nó chạm được đến khách hàng hết
+
+1687
+01:11:32,680 --> 01:11:34,680
+Và cái skill mà mọi người chỉ phục vụ các ông CEO
+
+1688
+01:11:34,680 --> 01:11:36,680
+Và chỉ phục vụ bán ngày
+
+1689
+01:11:36,680 --> 01:11:38,680
+Khách hàng chỉ có khoảng tầm 10 người đi
+
+1690
+01:11:38,680 --> 01:11:40,680
+Nhưng mà họ sẵn sàng họ chẳng rất nhiều tiền
+
+1691
+01:11:40,680 --> 01:11:42,680
+Cho cái product của mọi người
+
+1692
+01:11:42,680 --> 01:11:44,680
+Thì có khi cũng không cần
+
+1693
+01:11:44,680 --> 01:11:46,680
+Quang tâm về lại, không cần thiết kế lại
+
+1694
+01:11:46,680 --> 01:11:48,680
+Không cần skill quá nhiều, không cần tươi hợp tầm to
+
+1695
+01:11:48,680 --> 01:11:50,680
+Đó, thì đấy là 1 cái use case
+
+1696
+01:11:50,680 --> 01:11:52,680
+Còn use case thứ 2 là
+
+1697
+01:11:52,680 --> 01:11:54,680
+Active user môi tháng từ 25.000
+
+1698
+01:11:54,680 --> 01:11:56,680
+Tổng số lượng user 1 triệu
+
+1699
+01:11:56,680 --> 01:11:58,680
+Conquering user
+
+1700
+01:11:58,680 --> 01:12:00,680
+Conquering request quá nhiều
+
+1701
+01:12:00,680 --> 01:12:02,680
+Thì lúc đấy là khả năng từ pie-code
+
+1702
+01:12:02,680 --> 01:12:04,680
+Nên mà không để ý về phần thiết kế từ đầu
+
+1703
+01:12:04,680 --> 01:12:06,680
+Thì khả năng phải review lại hết
+
+1704
+01:12:06,680 --> 01:12:08,680
+Sau sau đấy thì bắt đầu mình đi
+
+1705
+01:12:08,680 --> 01:12:10,680
+Tối yêu từng cái engine 1
+
+1706
+01:12:10,680 --> 01:12:12,680
+Micro service
+
+1707
+01:12:12,680 --> 01:12:14,680
+Rồi phần nvac n tác kiểu
+
+1708
+01:12:14,680 --> 01:12:16,680
+Tối yêu để phong khách hàng họ dùng muật
+
+1709
+01:12:16,680 --> 01:12:18,680
+Và tăng tải lên thì vẫn ok
+
+1710
+01:12:18,680 --> 01:12:20,680
+Nó có rất là nhiều thứ
+
+1711
+01:12:20,680 --> 01:12:22,680
+Thì mình cái phần quý đầu mình nói về skill
+
+1712
+01:12:22,680 --> 01:12:24,680
+Lên sản phẩm đấy
+
+1713
+01:12:24,680 --> 01:12:26,680
+Mình chỉ nói về việc
+
+1714
+01:12:26,680 --> 01:12:28,680
+Scale lên quý hạ tầm như thế nào thôi
+
+1715
+01:12:28,680 --> 01:12:30,680
+Thì theo chi chấm điểm 1 thì
+
+1716
+01:12:30,680 --> 01:12:32,680
+Ở các phần này chắc là nhờ bạn
+
+1717
+01:12:32,680 --> 01:12:34,680
+Bạn thuộc chữ giúp mình tới
+
+1718
+01:12:34,680 --> 01:12:36,680
+Có cách nào để tiết kiệm quota
+
+1719
+01:12:36,680 --> 01:12:38,680
+Thì như cái link mà mình có gửi bên trên
+
+1720
+01:12:38,680 --> 01:12:40,680
+Cái link mình có gửi bên trên đấy
+
+1721
+01:12:40,680 --> 01:12:42,680
+Là trong đó
+
+1722
+01:12:42,680 --> 01:12:44,680
+Thì
+
+1723
+01:12:44,680 --> 01:12:46,680
+Tiết kiệm quota ở đây thì
+
+1724
+01:12:46,680 --> 01:12:48,680
+Qua quota mình chia thành mấy loại
+
+1725
+01:12:48,680 --> 01:12:50,680
+Qua quota cho GPU VM
+
+1726
+01:12:50,680 --> 01:12:52,680
+GPU container cũng là quota
+
+1727
+01:12:52,680 --> 01:12:54,680
+Qua quota cho
+
+1728
+01:12:54,680 --> 01:12:56,680
+AI inference
+
+1729
+01:12:56,680 --> 01:12:58,680
+Sắp tới thì chúng mình sẽ đổi
+
+1730
+01:12:58,680 --> 01:13:00,680
+Gọi là token factory
+
+1731
+01:13:00,680 --> 01:13:02,680
+Nha máy xinh token cho mọi người
+
+1732
+01:13:02,680 --> 01:13:04,680
+Mình bán mình đón ngoài cho là một cái nhà máy
+
+1733
+01:13:04,680 --> 01:13:06,680
+Đẹp token cho mọi người
+
+1734
+01:13:06,680 --> 01:13:08,680
+Rùng token hợp lý có rất nhiều cách
+
+1735
+01:13:08,680 --> 01:13:10,680
+Prom, tối yêu Prom
+
+1736
+01:13:10,680 --> 01:13:12,680
+Chọn model hợp lý
+
+1737
+01:13:12,680 --> 01:13:14,680
+Tiêu tác, phân tác, một cách cụ thể rõ ràng
+
+1738
+01:13:16,680 --> 01:13:18,680
+Có rất nhiều trick mình có ghi ở trong đó của mình
+
+1739
+01:13:18,680 --> 01:13:20,680
+Khi mà Prom
+
+1740
+01:13:20,680 --> 01:13:22,680
+Khi mà Coding thì mọi người để ý những phần đấy
+
+1741
+01:13:22,680 --> 01:13:24,680
+Rồi lũy như là
+
+1742
+01:13:24,680 --> 01:13:26,680
+Một cái rất là đơn giản đi là
+
+1743
+01:13:26,680 --> 01:13:28,680
+Mọi người Prom thì cố gắng Prom một tiếng Anh
+
+1744
+01:13:28,680 --> 01:13:30,680
+Thì số lượng token người đến con LM
+
+1745
+01:13:30,680 --> 01:13:32,680
+Thì giả dự như là 1 token tiếng Việt
+
+1746
+01:13:32,680 --> 01:13:34,680
+Sẽ tính mằng mấy token
+
+1747
+01:13:34,680 --> 01:13:36,680
+Quả model
+
+1748
+01:13:36,680 --> 01:13:38,680
+Thong khi token tiếng Anh thì nó là ít hơn
+
+1749
+01:13:38,680 --> 01:13:40,680
+Tính là số lượng token là ít hơn
+
+1750
+01:13:40,680 --> 01:13:42,680
+Mọi người cần để ý phần đấy
+
+1751
+01:13:48,680 --> 01:13:50,680
+Chờ lại với cơ hỏi của anh
+
+1752
+01:13:50,680 --> 01:13:52,680
+Bạn
+
+1753
+01:13:52,680 --> 01:13:54,920
+Bạn People
+
+1754
+01:13:54,920 --> 01:13:58,140
+manual
+
+1755
+01:13:58,140 --> 01:13:59,500
+bảo vệ brilliant
+
+1756
+01:13:59,500 --> 01:14:00,680
+N셔야 hợp ph технологi
+
+1757
+01:14:00,680 --> 01:14:02,600
+Vì th👵
+
+1758
+01:14:02,600 --> 01:14:02,720
+kratosureee
+
+1759
+01:14:02,720 --> 01:14:05,680
+Add
+
+1760
+01:14:05,680 --> 01:14:07,680
+Qu nomination
+
+1761
+01:14:07,680 --> 01:14:09,119
+để nhắm go
+
+1762
+01:14:09,119 --> 01:14:11,079
+n sollte
+
+1763
+01:14:11,079 --> 01:14:15,920
+1
+
+1764
+01:14:15,920 --> 01:14:17,619
+دا
+
+1765
+01:14:17,619 --> 01:14:18,159
+Même là
+
+1766
+01:14:18,159 --> 01:14:19,159
+DIRECTOR
+
+1767
+01:14:19,159 --> 01:14:20,300
+đặc biệt
+
+1768
+01:14:20,300 --> 01:14:20,800
+S sacrificing
+
+1769
+01:14:20,800 --> 01:14:23,600
+Cái cú cũng là open, mọi người có thể contribute vào.
+
+1770
+01:14:23,600 --> 01:14:26,960
+Mình nói về việc là nên chọn model gì cho tác gì.
+
+1771
+01:14:26,960 --> 01:14:36,960
+Thứ nhất là nó sẽ phụ thuộc vào việc cách dùng và trình độ sử dụng của mỗi người, mỗi người platform như thế nào.
+
+1772
+01:14:36,960 --> 01:14:38,560
+Đó.
+
+1773
+01:14:38,560 --> 01:14:43,360
+Đây là cái thứ 1. Cái thứ 2 nữa là khi mà cái cách dùng đấy nó ổn định rồi,
+
+1774
+01:14:43,360 --> 01:14:45,600
+thì mình nên chọn model gì cho tác gì,
+
+1775
+01:14:45,920 --> 01:14:49,760
+thì mình có, gần đây mình có để một vài cái benchmark.
+
+1776
+01:14:49,760 --> 01:14:53,120
+Tự mọi người có thể kiểu clone về.
+
+1777
+01:14:53,120 --> 01:14:56,000
+Nó là apt-bench trên apt-github.
+
+1778
+01:14:56,000 --> 01:15:00,560
+Mới thì clone về và nó sẽ đẹp, vừa vừa mình đẹp ra một cái CLI,
+
+1779
+01:15:00,560 --> 01:15:02,000
+một cái giao diện dòng lệnh.
+
+1780
+01:15:02,000 --> 01:15:04,000
+Mọi người chọn cái report của mọi người,
+
+1781
+01:15:04,000 --> 01:15:06,160
+chọn các cái comic của mọi người.
+
+1782
+01:15:06,160 --> 01:15:11,840
+Xong sau đấy thì sẽ có một vài cái bài đó là giả dụng cho mọi người từ gọi Clots on App
+
+1783
+01:15:11,840 --> 01:15:14,880
+và mọi người gọi DeepSync fast của apt-v.
+
+1784
+01:15:15,199 --> 01:15:17,199
+Thì nó khác nhau như thế nào.
+
+1785
+01:15:17,199 --> 01:15:19,359
+Số lượng tung clone, số lượng token,
+
+1786
+01:15:19,359 --> 01:15:23,600
+số lượng cách, về latency, về throughput token,
+
+1787
+01:15:23,600 --> 01:15:25,600
+về chất lượng code nữa.
+
+1788
+01:15:25,600 --> 01:15:27,600
+Nó xót được so sánh với nhau như thế nào.
+
+1789
+01:15:27,600 --> 01:15:29,600
+Thì từ đấy mọi người có một cái lựa chọn phù hợp,
+
+1790
+01:15:29,600 --> 01:15:32,000
+là mọi người lựa chọn model ở bên.
+
+1791
+01:15:32,000 --> 01:15:36,239
+Thứt party ngoài hay là mọi người dùng fbtf3 thì
+
+1792
+01:15:36,239 --> 01:15:38,239
+cái nào tiết kiện hơn, cái nào thông bình hơn,
+
+1793
+01:15:38,239 --> 01:15:40,239
+thì để ở những benchmark mọi người dùng.
+
+1794
+01:15:41,440 --> 01:15:44,239
+Ờ, thế như thế này. Mình vấy để đấy thôi.
+
+1795
+01:15:44,319 --> 01:15:46,319
+Ngần nay cũng chưa có thời gian để nền tên nó,
+
+1796
+01:15:46,319 --> 01:15:48,319
+thì vọng lại em, nếu mà quan tâm đấy thì
+
+1797
+01:15:48,319 --> 01:15:53,359
+bởi vì các lựa chọn model này nó rất là phụ thuộc vào mỗi người.
+
+1798
+01:15:53,359 --> 01:15:57,599
+Có thể là có những người mà họ sẽ thích luôn luôn cứ dùng Clots thôi.
+
+1799
+01:15:57,599 --> 01:16:02,399
+Họ không bao giờ chịu chuyển sang một model khác và họ thưa tiền token được hạn.
+
+1800
+01:16:02,399 --> 01:16:04,399
+Thì họ lại không quan tâm đến đây nè.
+
+1801
+01:16:04,399 --> 01:16:06,399
+Nhưng về thực tế mình thấy trong trang nghiệp thì không.
+
+1802
+01:16:06,399 --> 01:16:08,399
+Gần đây mọi người quan tâm về việc.
+
+1803
+01:16:08,399 --> 01:16:10,399
+Vì ai cũng vai code rồi cho nên mọi người quan tâm về
+
+1804
+01:16:10,399 --> 01:16:12,399
+số lượng token, giá, cả cái thứ rất là nhiều.
+
+1805
+01:16:14,239 --> 01:16:16,239
+Các bạn có thể nhận ra một câu hỏi nữa rồi.
+
+1806
+01:16:16,239 --> 01:16:22,239
+Mỗi xin viên ngày ngay ai hiện tại thì những project production and research sẽ có lợi cho sau này.
+
+1807
+01:16:26,239 --> 01:16:28,239
+Ờ.
+
+1808
+01:16:28,239 --> 01:16:32,239
+Cái này, cái này chắc là trước đây mình cũng có chạy qua.
+
+1809
+01:16:32,239 --> 01:16:34,239
+Câu hỏi của bạn chật mình mình thì
+
+1810
+01:16:34,239 --> 01:16:36,239
+các bạn có thể nhận ra một câu hỏi nữa.
+
+1811
+01:16:36,239 --> 01:16:38,239
+Các bạn có thể nhận ra một câu hỏi nữa thôi.
+
+1812
+01:16:38,239 --> 01:16:40,239
+Các bạn có thể nhận ra một câu hỏi nữa thôi.
+
+1813
+01:16:40,239 --> 01:16:42,239
+Cái này chắc là trước đây mình cũng có chạy qua.
+
+1814
+01:16:42,239 --> 01:16:44,239
+Câu hỏi của bạn chật mình mình thì
+
+1815
+01:16:44,239 --> 01:16:46,239
+mình sẽ rap trả lời nốt câu hỏi này còn lại.
+
+1816
+01:16:46,239 --> 01:16:50,239
+Thì anh em hãy đi thu vào trong discord và nhấn thông mình nhe.
+
+1817
+01:16:50,239 --> 01:16:56,239
+Xinh liền ngành ai hiện tại project reproduction and research.
+
+1818
+01:16:56,239 --> 01:16:58,239
+Ừ.
+
+1819
+01:16:58,239 --> 01:17:02,239
+Mình nghĩ là research thì cuối cùng mục tiêu thì cũng research.
+
+1820
+01:17:02,239 --> 01:17:06,239
+Nếu mà chứa khi các bạn làm những cái research như kiểu là clinic hay là health
+
+1821
+01:17:06,239 --> 01:17:08,239
+hay là về con người đi.
+
+1822
+01:17:08,239 --> 01:17:12,880
+con người thì nó sẽ là các cái í mô hơn đi.
+
+1823
+01:17:12,880 --> 01:17:15,359
+Còn đó trong công nghệ cũng chỉ là AI,
+
+1824
+01:17:15,359 --> 01:17:18,880
+thì research cuối cùng Skyc Outlook sẽ là ODAF Production.
+
+1825
+01:17:18,880 --> 01:17:23,399
+Thì trước đây mình gặp cái trường hợp, trước đây mình base là từ research.
+
+1826
+01:17:23,399 --> 01:17:28,239
+Xong rồi sau đấy thì mình thấy research giúp tỷ phần nhiều,
+
+1827
+01:17:28,239 --> 01:17:30,199
+đi hội nghị nhiều,
+
+1828
+01:17:30,199 --> 01:17:36,199
+xong rồi nó có nãy là về cá nhân thì mình thấy lúc đấy nó hơi boring, nó hơi chăn cháp,
+
+1829
+01:17:36,679 --> 01:17:38,399
+thì mình lại,
+
+1830
+01:17:38,399 --> 01:17:41,239
+sau khi mà mình học cả học xong thì mình lại chạy xong production,
+
+1831
+01:17:41,239 --> 01:17:43,000
+mình đi làm setup,
+
+1832
+01:17:43,000 --> 01:17:46,840
+xong sau là xong mình lại nhảy research, research xong mình lại nhảy về production.
+
+1833
+01:17:46,840 --> 01:17:49,519
+Thì cái việc mà làm AI nó sẽ,
+
+1834
+01:17:49,519 --> 01:17:53,800
+đặc biệt là khi mà cái khái niệm giữa AI Engineer và AI Researcher,
+
+1835
+01:17:53,800 --> 01:17:57,199
+thì nó chỉ khác nhau ở chỗ là AI Researcher, output là báo,
+
+1836
+01:17:57,199 --> 01:18:02,920
+còn AI Engineer, output là product là cách làm bấy thằng API, lm API trưởng hạn,
+
+1837
+01:18:03,000 --> 01:18:06,840
+thì nó khác nhau ở chỗ đấy nhưng về bản chất này là trong quán trình của lại làm đúng nhau.
+
+1838
+01:18:06,840 --> 01:18:09,359
+Thì mình thấy là,
+
+1839
+01:18:09,359 --> 01:18:14,039
+từ vào cái việc mà bạn muốn đi làm cop và muốn,
+
+1840
+01:18:14,039 --> 01:18:17,480
+thấp chí là cá nhân các bạn muốn lượng thu nhập như thế nào,
+
+1841
+01:18:17,480 --> 01:18:20,239
+muốn cái sự nghiệp của mình sau này là mình muốn output là paper,
+
+1842
+01:18:20,239 --> 01:18:22,880
+hay là output là làm cho Google,
+
+1843
+01:18:22,880 --> 01:18:24,800
+hay là làm track ID hay gì đấy,
+
+1844
+01:18:24,800 --> 01:18:27,440
+thì từ vào việc đấy là mình chắc định cho con đường.
+
+1845
+01:18:27,440 --> 01:18:31,359
+Chánh như mình ngày xưa thì mình sẽ switch khá là nhiều hai bên,
+
+1846
+01:18:31,359 --> 01:18:34,039
+ngày trước database mình làm AI, mình làm sửa ví về tiếng nó,
+
+1847
+01:18:34,039 --> 01:18:35,039
+thì mình làm research,
+
+1848
+01:18:35,039 --> 01:18:36,759
+xong sau đấy thì mình truyền về production,
+
+1849
+01:18:36,759 --> 01:18:39,759
+bây giờ thì chạy với đây làm vừa đẹp và vừa làm các cộng đồng,
+
+1850
+01:18:39,759 --> 01:18:41,759
+tiếp xúc, trực tiếp với cách hàng cũng nhờ,
+
+1851
+01:18:41,759 --> 01:18:43,519
+trực tiếp với anh em đẹp ở đây nở,
+
+1852
+01:18:43,519 --> 01:18:45,000
+thì đấy có sự kiện khác kiểu,
+
+1853
+01:18:45,000 --> 01:18:47,839
+thì đấy là cái con đường cá nhân của mình,
+
+1854
+01:18:47,839 --> 01:18:51,839
+h希望 là bạn có thì có một cái insight gì đấy.
+
+1855
+01:18:55,279 --> 01:18:57,599
+Dạ, và...
+
+1856
+01:18:57,599 --> 01:18:59,759
+Ok, chắc là sẽ phép trở nên,
+
+1857
+01:18:59,760 --> 01:19:02,840
+chả lời nó có hỏi đấy thôi, mình cũng hết thời gian mà tự.
+
+1858
+01:19:02,840 --> 01:19:07,239
+Cũng đúng cái thời lượng của Q&A đã hết rồi ạ,
+
+1859
+01:19:07,239 --> 01:19:11,119
+và một lần nữa thì bao giờ trước cũng như tất cả các bạn,
+
+1860
+01:19:11,119 --> 01:19:11,920
+thêm là tất cả các bạn,
+
+1861
+01:19:11,920 --> 01:19:16,520
+xin cảm ơn anh Tiến vì đã có một phần chia sẻ cũng như là giải đáp,
+
+1862
+01:19:16,520 --> 01:19:18,520
+vô cùng là tận tâm luôn.
+
+1863
+01:19:18,520 --> 01:19:23,960
+Và anh Tiến ơi, buổi hô shop bố này thì như em cũng có nói từ bắt đầu,
+
+1864
+01:19:23,960 --> 01:19:28,000
+đó là một cái buổi hô shop rất là quan trọng bởi các bạn học viên,
+
+1865
+01:19:28,039 --> 01:19:34,319
+thì không biết rằng là trước khi chia tay anh có thể có một xíu lời nhó nhỏ
+
+1866
+01:19:34,319 --> 01:19:37,720
+để tiếp xức cho các bạn trong khoảng thời gian sắp tới
+
+1867
+01:19:37,720 --> 01:19:44,119
+và các bạn sẽ tham gia vào buổi Việt Nam AI Innovation Challenge, các bạn.
+
+1868
+01:19:44,119 --> 01:19:46,119
+Anh có lời gì muốn chia sẻ các bạn không?
+
+1869
+01:19:49,680 --> 01:19:53,359
+Thì chắc là sắp tới ngày tổ chức sẽ là ngày bao nhiêu,
+
+1870
+01:19:53,359 --> 01:19:54,319
+cụ thể là ngày bao nhiêu ta,
+
+1871
+01:19:54,319 --> 01:19:56,319
+khả năng mình sẽ có mặt ở đấy.
+
+1872
+01:19:56,319 --> 01:19:58,319
+Thì ngày 17, ngày 19, tháng 7 ạ.
+
+1873
+01:20:00,000 --> 01:20:03,000
+Ngày 17, ngày 19, khả năng mình cũng chạy ra hoàn lạc với mọi người,
+
+1874
+01:20:03,000 --> 01:20:05,000
+thì chắc là các bạn gặp mọi người,
+
+1875
+01:20:05,000 --> 01:20:08,000
+các bạn có muốn hỏi trực tiếp mình thì chắc là mình sẽ có mặt ở đấy thôi.
+
+1876
+01:20:08,000 --> 01:20:15,519
+Lời khuyên thì chắc là trong vòng 4-8 giờ sẽ là khá là căng và khá là nhiều đội thi làm.
+
+1877
+01:20:15,519 --> 01:20:20,799
+Cho nên là mình, nếu được thì mình chỉ nhắc,
+
+1878
+01:20:20,799 --> 01:20:24,079
+rất là mình thật ra mình có khi nhiều bạn ở đây, nhiều bạn đép,
+
+1879
+01:20:24,079 --> 01:20:25,599
+có thể là tay to hơn mình đi thôi,
+
+1880
+01:20:25,680 --> 01:20:27,680
+có thể là các bạn có thể có kinh nghiệm tham gia các cụ thi còn nhiều hơn cả mình.
+
+1881
+01:20:27,680 --> 01:20:29,680
+Cho nên là đối với mình đi thì chia sẻ cá nhân.
+
+1882
+01:20:29,680 --> 01:20:30,680
+Mình thấy là,
+
+1883
+01:20:30,680 --> 01:20:33,680
+việc đầu tiên là mình xác định, thật là kỹ,
+
+1884
+01:20:33,680 --> 01:20:35,680
+thật, thực sự, cực kì cực kỹ,
+
+1885
+01:20:35,680 --> 01:20:37,680
+có thể là cái câu này mọi người cũng nghe thấy nhiều rồi.
+
+1886
+01:20:37,680 --> 01:20:39,680
+Nhưng mà chắc là mình lại nói lại đi,
+
+1887
+01:20:39,680 --> 01:20:41,680
+là kỹ là thực sự là mình muốn,
+
+1888
+01:20:41,680 --> 01:20:43,680
+mình nhắm vào giải quyết vấn đề gì đấy.
+
+1889
+01:20:43,680 --> 01:20:45,680
+Giải quyết đúng một vấn đề đấy thôi.
+
+1890
+01:20:45,680 --> 01:20:49,680
+Và có thể là mọi người sẽ giải quyết một cái mảnh kép vào trong một cái bức tranh to to.
+
+1891
+01:20:49,680 --> 01:20:52,680
+Bức tranh to ở đây cũng là một cái ngành gì đấy.
+
+1892
+01:20:52,680 --> 01:20:54,680
+Nhưng mà khi mà chùa trong cái ngành đấy,
+
+1893
+01:20:54,680 --> 01:20:56,680
+thì mọi người nhìn ra, mọi người đi theo bế hướng là
+
+1894
+01:20:56,680 --> 01:20:58,680
+thứ nhất là tìm ra issue,
+
+1895
+01:20:58,680 --> 01:21:00,680
+và giải quyết đúng cạn kẽ với issue đấy.
+
+1896
+01:21:00,680 --> 01:21:02,680
+Vì cục thi này đối với mình,
+
+1897
+01:21:02,680 --> 01:21:04,680
+mình thấy là nó không chỉ là đơn giản,
+
+1898
+01:21:04,680 --> 01:21:06,680
+là kiểu demo chơi chơi nữa rồi đúng không?
+
+1899
+01:21:06,680 --> 01:21:10,680
+Mà đây là một cục thi mà mọi người hướng đến solution,
+
+1900
+01:21:10,680 --> 01:21:12,680
+hướng đến production thực tế.
+
+1901
+01:21:12,680 --> 01:21:14,680
+Cho nên là đi rất nhiều bởi quốc xố,
+
+1902
+01:21:14,680 --> 01:21:16,680
+vấn luyện mọi người về tự ý tưởng,
+
+1903
+01:21:16,680 --> 01:21:18,680
+rồi đến production như thế nào,
+
+1904
+01:21:18,680 --> 01:21:20,680
+dùng hạ tầng như thế nào,
+
+1905
+01:21:20,680 --> 01:21:22,680
+nên dùng như thế nào trong hợp lý mà
+
+1906
+01:21:22,680 --> 01:21:24,680
+hôm nay mình nói cả nhiều đến việc là
+
+1907
+01:21:24,680 --> 01:21:26,680
+tiết kiệm cost, tiết kiệm chi phí nữa rồi.
+
+1908
+01:21:26,680 --> 01:21:28,680
+Thì cái solution của mọi người,
+
+1909
+01:21:28,680 --> 01:21:30,680
+mình đoán là mọi người sẽ rất là muốn
+
+1910
+01:21:30,680 --> 01:21:32,680
+cầm solution để cho khách hàng,
+
+1911
+01:21:32,680 --> 01:21:34,680
+thực sự là khách hàng của mình.
+
+1912
+01:21:34,680 --> 01:21:36,680
+Mọi người cố gắng là nhắm được
+
+1913
+01:21:36,680 --> 01:21:38,680
+đúng cái tập khách hàng đấy.
+
+1914
+01:21:38,680 --> 01:21:40,680
+Bởi vì là có thể là solution
+
+1915
+01:21:40,680 --> 01:21:42,680
+và có thể là chính các bạn thôi,
+
+1916
+01:21:42,680 --> 01:21:44,680
+chính các bạn là những nguyên nhân lực đấy.
+
+1917
+01:21:44,680 --> 01:21:46,680
+Sau cục thi này sẽ rất là nhiều bên,
+
+1918
+01:21:46,680 --> 01:21:48,680
+sẽ tham hỏi,
+
+1919
+01:21:48,680 --> 01:21:50,680
+sẽ chào và sẽ tham hỏi có thể là
+
+1920
+01:21:50,680 --> 01:21:52,680
+sẽ thâu tóm cái solution,
+
+1921
+01:21:52,680 --> 01:21:54,680
+thâu tóm chính các bạn luôn.
+
+1922
+01:21:54,680 --> 01:21:56,680
+Thì mọi người hãy nhắm tận kỹ
+
+1923
+01:21:56,680 --> 01:21:58,680
+đến cái người mà mình
+
+1924
+01:21:58,680 --> 01:22:00,680
+tạo rết
+
+1925
+01:22:00,680 --> 01:22:02,680
+thì giải quyết
+
+1926
+01:22:02,680 --> 01:22:04,680
+đúng cái vấn đề của họ.
+
+1927
+01:22:04,680 --> 01:22:06,680
+Thì từ đấy thì
+
+1928
+01:22:06,680 --> 01:22:08,680
+toàn bộ cái bước sau nó sẽ dễ hơn.
+
+1929
+01:22:08,680 --> 01:22:10,680
+Chứ mình không cố gắng
+
+1930
+01:22:10,680 --> 01:22:12,680
+giải quyết những cái thứ mà nó vĩ mô
+
+1931
+01:22:12,680 --> 01:22:14,680
+là gì cả.
+
+1932
+01:22:14,680 --> 01:22:16,680
+Mình sẽ đi từ từ.
+
+1933
+01:22:16,680 --> 01:22:18,680
+Đấy là cái của mình.
+
+1934
+01:22:18,680 --> 01:22:20,680
+Đấy là cái ý của mình.
+
+1935
+01:22:20,680 --> 01:22:22,680
+Mình cũng nghe từ rất là
+
+1936
+01:22:22,680 --> 01:22:24,680
+mình đi trước thì cũng nhiều anh nói lắm rồi,
+
+1937
+01:22:24,680 --> 01:22:26,680
+nhưng mà lúc đến mình cũng chưa hiểu.
+
+1938
+01:22:26,680 --> 01:22:28,680
+Đấy đến gần đây thì mình hiểu hơn.
+
+1939
+01:22:28,680 --> 01:22:30,680
+Mình nhắn vào cụ thể 1 cái bài tán thì đấy.
+
+1940
+01:22:30,680 --> 01:22:32,680
+Đúng cái tên poi đấy.
+
+1941
+01:22:32,680 --> 01:22:34,680
+Mình giải quyết xong nó, thì chắc chắn là cái của mình nó sẽ đành công.
+
+1942
+01:22:38,680 --> 01:22:40,680
+Và hãy nhớ là xưa vào trong discord này nhé.
+
+1943
+01:22:42,680 --> 01:22:44,680
+Dạ, vâng ạ.
+
+1944
+01:22:44,680 --> 01:22:46,680
+Xin cảm ơn những cái lời,
+
+1945
+01:22:46,680 --> 01:22:48,680
+lời chúc không phải là
+
+1946
+01:22:48,680 --> 01:22:50,680
+lời dẫn giò vô cùng
+
+1947
+01:22:50,680 --> 01:22:52,680
+là ý nghĩa đến từ anh Tiến.
+
+1948
+01:22:52,680 --> 01:22:54,680
+Cả nhà mình ơi, chúng ta có thể thả
+
+1949
+01:22:54,680 --> 01:22:56,680
+thật là nhiều tim hoa
+
+1950
+01:22:56,680 --> 01:22:58,680
+pháo hoa
+
+1951
+01:22:58,680 --> 01:23:00,680
+và không chát để cảm ơn anh Tiến.
+
+1952
+01:23:00,680 --> 01:23:02,680
+Cũng như 3 tổ chức và các anh chỉnh y tột viên
+
+1953
+01:23:02,680 --> 01:23:04,680
+của FBT và AFVN được không bạn?
+
+1954
+01:23:08,680 --> 01:23:10,680
+Cảm ơn mọi người dồ ạ.
+
+1955
+01:23:10,680 --> 01:23:12,680
+Nếu mà ai có câu hỏi
+
+1956
+01:23:12,680 --> 01:23:14,680
+thì mọi người có đạt trong discord
+
+1957
+01:23:14,680 --> 01:23:16,680
+hoặc là nếu mà muốn nhắn riêng cho mình đi
+
+1958
+01:23:16,680 --> 01:23:18,680
+mọi người có thể kiểu nhắn riêng cho mình cũng được.
+
+1959
+01:23:20,680 --> 01:23:22,680
+Chắc là có thể yêu cầu 3 tổ chức
+
+1960
+01:23:22,680 --> 01:23:24,680
+quan tâm của mình
+
+1961
+01:23:24,680 --> 01:23:26,680
+hay là quan 1 cái nhóm chung gì đấy.
+
+1962
+01:23:26,680 --> 01:23:28,680
+Mọi người có thể liên hệ trực tiếp với mình
+
+1963
+01:23:28,680 --> 01:23:30,680
+nếu mọi người cần.
+
+1964
+01:23:30,680 --> 01:23:32,680
+Mặc là ở trong này có ai đấy là
+
+1965
+01:23:32,680 --> 01:23:34,680
+1 khách hàng muốn sử dụng sơ vết ở bên mình
+
+1966
+01:23:34,680 --> 01:23:36,680
+thì các bạn vừa đấy mình nhớ là có 1 bạn có
+
+1967
+01:23:36,680 --> 01:23:38,680
+câu hỏi về sơ vết ở bên mình
+
+1968
+01:23:38,680 --> 01:23:40,680
+là làm nào để tiết kiệm hơn
+
+1969
+01:23:40,680 --> 01:23:42,680
+và dự dụng hợp lý hơn, lệnh gì tốt hơn
+
+1970
+01:23:42,680 --> 01:23:44,680
+thì mình sẽ
+
+1971
+01:23:44,680 --> 01:23:46,680
+được tiếp là support các bạn.
+
+1972
+01:23:48,680 --> 01:23:50,680
+Cảm ơn mọi người.
+
+1973
+01:23:50,680 --> 01:23:52,680
+Cảm ơn ạ.
+
+1974
+01:23:52,680 --> 01:23:54,680
+Cảm ơn tất cả các bạn
+
+1975
+01:23:54,680 --> 01:23:56,680
+và lời cuối cùng
+
+1976
+01:23:56,680 --> 01:23:58,680
+3 tổ chức cũng như là diễn giả
+
+1977
+01:23:58,680 --> 01:24:00,680
+và Hà Phương xin
+
+1978
+01:24:00,680 --> 01:24:02,680
+cảm ơn tất cả các bạn đã dành thời gian
+
+1979
+01:24:02,680 --> 01:24:04,680
+quỷ báo để tham gia cái bởi workshop
+
+1980
+01:24:06,680 --> 01:24:08,680
+từ tư lần này.
+
+1981
+01:24:08,680 --> 01:24:10,680
+Và các bạn sẽ có 1 thời gian sắp tới quốc thật em
+
+1982
+01:24:10,680 --> 01:24:12,680
+và sẽ thành công dự dỡ
+
+1983
+01:24:12,680 --> 01:24:14,680
+cũng như là giữ 1 tinh thần thật cháy cho 2 workshop
+
+1984
+01:24:14,680 --> 01:24:16,680
+cuối cùng sắp tới nha.
+
+1985
+01:24:16,680 --> 01:24:18,680
+Cảm ơn các bạn và hẹn gặp lại các bạn
+
+1986
+01:24:18,680 --> 01:24:20,680
+và những buổi workshop tiếp theo.
+
+1987
+01:24:20,680 --> 01:24:22,680
+Và rất là cảm ơn
+
+1988
+01:24:22,680 --> 01:24:24,680
+anh diễn giả
+
+1989
+01:24:24,680 --> 01:24:26,680
+của FBTI Factory ạ. Xin cảm ơn tất cả mọi người.
+
+1990
+01:24:26,680 --> 01:24:28,680
+Chúc mọi người 1 buổi tối rất là vui vẻ nha.
+
+1991
+01:24:28,680 --> 01:24:30,680
+Thank you.
+
+1992
+01:24:30,680 --> 01:24:32,680
+Hẹn gặp lại các bạn và những
+

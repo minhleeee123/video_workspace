@@ -1,0 +1,20 @@
+# Video files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.mpg
+*.mpeg
+*.3gp
+*.ts
+*.m3u8
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
